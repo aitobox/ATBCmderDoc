@@ -102,5 +102,20 @@
   "pricing_feat_3": "Acquisto unico, licenza a vita — Nessun abbonamento ricorrente; tutti gli aggiornamenti futuri inclusi",
   "pricing_feat_4": "Autorizzazione multi-dispositivo — Utilizzabile su tutti i tuoi Mac con lo stesso ID Apple e 'In famiglia'",
   "pricing_btn_cta": "Ottieni ATBCmder Pro su Mac App Store",
-  "pricing_guarantee_note": "Pagamento sicuro tramite Apple · Attivazione immediata · Supporta 'In famiglia'"
+  "pricing_guarantee_note": "Pagamento sicuro tramite Apple · Attivazione immediata · Supporta 'In famiglia'",
+  "who_needs_badge": "4 Scenari Principali",
+  "who_needs_title": "Chi ha davvero bisogno di ATBCmder?",
+  "who_needs_desc": "Se usi il Mac solo per navigare sul web o ascoltare musica, il Finder di sistema è più che sufficiente. Ma se ti riconosci in uno di questi casi, ATBCmder ti farà risparmiare moltissimo tempo ogni giorno:",
+  "who_card_1_title": "Veterani di Total Commander e doppio pannello",
+  "who_card_1_desc": "Addio a Wine e X11. L’autentico flusso da tastiera F1–F12 a doppio pannello in un’esperienza macOS nativa, subito pronta all’uso.",
+  "who_card_1_link": "Scopri il doppio pannello →",
+  "who_card_2_title": "Utenti intensivi di file e cartelle",
+  "who_card_2_desc": "Navighi ogni giorno in cartelle profonde e percorsi ricorrenti? Le operazioni dirette «Origine ➔ Destinazione» eliminano i trascinamenti imprecisi col mouse.",
+  "who_card_2_link": "Scopri segnalibri e ricerca rapida →",
+  "who_card_3_title": "Maniaci dell’ordine e della precisione",
+  "who_card_3_desc": "Rinomina multipla con regex, vista piatta delle sottocartelle e confronto affiancato per archiviare ogni file in modo impeccabile.",
+  "who_card_3_link": "Scopri sincronizzazione e strumenti →",
+  "who_card_4_title": "Gestori multi-storage",
+  "who_card_4_desc": "Dischi locali, NAS (Samba/WebDAV), server (SFTP) e cloud (Google Drive/Dropbox) sparsi ovunque? Una sola app per gestirli e trasferire file ad alta velocità.",
+  "who_card_4_link": "Scopri connessioni remote e cloud →"
 }

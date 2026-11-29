@@ -102,5 +102,20 @@
   "pricing_feat_3": "Compra única, licença vitalícia — Sem mensalidades recorrentes; inclui futuras atualizações",
   "pricing_feat_4": "Autorização para vários Macs — Válido em todos os seus computadores sob o mesmo ID Apple e Compartilhamento Familiar",
   "pricing_btn_cta": "Obter ATBCmder Pro na Mac App Store",
-  "pricing_guarantee_note": "Pagamento seguro pela Apple · Ativação imediata · Compatível com Compartilhamento Familiar"
+  "pricing_guarantee_note": "Pagamento seguro pela Apple · Ativação imediata · Compatível com Compartilhamento Familiar",
+  "who_needs_badge": "4 Cenários Principais",
+  "who_needs_title": "Quem mais precisa do ATBCmder?",
+  "who_needs_desc": "Se você usa o Mac apenas para navegar na web ou ouvir música, o Finder nativo já dá conta do recado. Mas se você se encaixa em qualquer um destes cenários, o ATBCmder vai poupar muito tempo e frustração todos os dias:",
+  "who_card_1_title": "Veteranos do Total Commander e painel duplo",
+  "who_card_1_desc": "Esqueça a emulação com Wine e o X11. Tenha o autêntico fluxo de teclado F1–F12 em painel duplo com experiência nativa no macOS, sem curva de adaptação.",
+  "who_card_1_link": "Ver fluxo de painel duplo →",
+  "who_card_2_title": "Operadores intensivos de arquivos",
+  "who_card_2_desc": "Entra e sai o dia todo de pastas profundas e caminhos fixos? As operações direcionais “Origem ➔ Destino” dispensam arrastar arquivos no escuro com o mouse.",
+  "who_card_2_link": "Ver favoritos e navegação rápida →",
+  "who_card_3_title": "Perfeccionistas da organização",
+  "who_card_3_desc": "Renomeação em lote com regex, visão plana de subpastas (Branch View) e comparação lado a lado para manter cada arquivo impecavelmente arquivado.",
+  "who_card_3_link": "Ver sincronização e ferramentas →",
+  "who_card_4_title": "Mestres em múltiplos armazenamentos",
+  "who_card_4_desc": "Discos locais, NAS (Samba/WebDAV), servidores (SFTP) e nuvens (Google Drive/Dropbox) espalhados por todo lado? Um único app unifica gestão e transferências rápidas.",
+  "who_card_4_link": "Ver conexões remotas e nuvem →"
 }

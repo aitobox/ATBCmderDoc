@@ -102,5 +102,20 @@
   "pricing_feat_3": "一度の購入で永久ライセンス — 月額課金なし。将来のアップデートもそのまま永久にご利用可能",
   "pricing_feat_4": "複数台のMacを認証可能 — 同じApple IDを使用するすべてのMacおよびファミリー共有に対応",
   "pricing_btn_cta": "Mac App Store で ATBCmder Pro を入手",
-  "pricing_guarantee_note": "Apple公式の安全な決済 · 即時アクティベーション · ファミリー共有対応"
+  "pricing_guarantee_note": "Apple公式の安全な決済 · 即時アクティベーション · ファミリー共有対応",
+  "who_needs_badge": "4つの代表的な活用シーン",
+  "who_needs_title": "ATBCmder が最も役立つのはこんな方",
+  "who_needs_desc": "Web閲覧や音楽再生がメインなら、macOS 標準の Finder で十分です。しかし、次のいずれかに当てはまるなら、ATBCmder が毎日の煩わしいファイル作業を大幅に短縮します：",
+  "who_card_1_title": "Total Commander / 2画面ファイラー愛用者",
+  "who_card_1_desc": "重い Wine や X11 とはお別れ。王道の F1〜F12 フルキーボード操作をネイティブ macOS で再現し、初日から違和感なく使えます。",
+  "who_card_1_link": "2画面キーボード操作を見る →",
+  "who_card_2_title": "ヘビーなファイル操作を行う方",
+  "who_card_2_desc": "深い階層を行き来し、定番フォルダへ何度も移動していませんか？「転送元 ➔ 転送先」の明確な2画面操作で、マウスによるドラッグミスや探す手間を解消します。",
+  "who_card_2_link": "ブックマークと高速移動を見る →",
+  "who_card_3_title": "整理整頓にこだわる完璧主義者",
+  "who_card_3_desc": "正規表現による一括リネーム、ネスト構造のフラット展開、2画面差分比較で、あらゆるファイルを寸分の狂いなくアーカイブできます。",
+  "who_card_3_link": "同期・整理ツールを見る →",
+  "who_card_4_title": "複数ストレージを横断管理する方",
+  "who_card_4_desc": "ローカルディスク、NAS (Samba/WebDAV)、サーバー (SFTP)、クラウド (Google Drive/Dropbox) に散らばったファイルも、1つのアプリで統合管理＆高速コピー。",
+  "who_card_4_link": "リモート・クラウド連携を見る →"
 }

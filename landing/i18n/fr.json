@@ -102,5 +102,20 @@
   "pricing_feat_3": "Achat unique, licence à vie — Aucun abonnement récurrent ; toutes les futures mises à jour incluses",
   "pricing_feat_4": "Autorisation multi-postes — Valable sur tous vos Mac avec le même identifiant Apple et le partage familial",
   "pricing_btn_cta": "Obtenir ATBCmder Pro sur le Mac App Store",
-  "pricing_guarantee_note": "Paiement sécurisé via Apple · Activation immédiate · Partage familial pris en charge"
+  "pricing_guarantee_note": "Paiement sécurisé via Apple · Activation immédiate · Partage familial pris en charge",
+  "who_needs_badge": "4 Scénarios Clés",
+  "who_needs_title": "Qui a le plus besoin d’ATBCmder ?",
+  "who_needs_desc": "Si vous utilisez votre Mac uniquement pour naviguer sur le web ou écouter de la musique, le Finder intégré suffit largement. Mais si vous vous reconnaissez dans l’un de ces profils, ATBCmder vous fera gagner un temps précieux chaque jour :",
+  "who_card_1_title": "Habitués de Total Commander & du double panneau",
+  "who_card_1_desc": "Oubliez l’émulation Wine et X11. Retrouvez l’authentique flux clavier F1–F12 en double panneau dans une expérience macOS native, sans temps d’adaptation.",
+  "who_card_1_link": "Voir le double panneau →",
+  "who_card_2_title": "Utilisateurs intensifs de fichiers",
+  "who_card_2_desc": "Vous naviguez sans cesse dans des arborescences profondes et des dossiers récurrents ? Le modèle classique « Source ➔ Cible » élimine les glisser-déposer hasardeux.",
+  "who_card_2_link": "Voir signets et navigation rapide →",
+  "who_card_3_title": "Maniaques de l’organisation",
+  "who_card_3_desc": "Renommage par lots avec expressions régulières, vue à plat des sous-dossiers et comparaison côte à côte pour un archivage irréprochable.",
+  "who_card_3_link": "Voir synchronisation et outils →",
+  "who_card_4_title": "Gestionnaires multi-stockage",
+  "who_card_4_desc": "Disques locaux, NAS (Samba/WebDAV), serveurs (SFTP) et clouds (Google Drive/Dropbox) éparpillés ? Une seule app pour tout centraliser et transférer à haute vitesse.",
+  "who_card_4_link": "Voir connexions distantes et cloud →"
 }

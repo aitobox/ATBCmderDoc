@@ -102,5 +102,20 @@
   "pricing_feat_3": "Compra única, licencia perpetua — Sin cuotas mensuales recurrentes; incluye actualizaciones futuras",
   "pricing_feat_4": "Autorización para múltiples equipos — Válido en todos tus Mac con el mismo Apple ID y En familia",
   "pricing_btn_cta": "Obtener ATBCmder Pro en el Mac App Store",
-  "pricing_guarantee_note": "Pago seguro a través de Apple · Activación instantánea · Compatible con En familia"
+  "pricing_guarantee_note": "Pago seguro a través de Apple · Activación instantánea · Compatible con En familia",
+  "who_needs_badge": "4 Escenarios Clave",
+  "who_needs_title": "¿Quién necesita más ATBCmder?",
+  "who_needs_desc": "Si solo usas tu Mac para navegar por la web o escuchar música, el Finder integrado es más que suficiente. Pero si encajas en alguno de estos casos, ATBCmder te ahorrará horas de frustración cada semana:",
+  "who_card_1_title": "Veteranos de Total Commander y doble panel",
+  "who_card_1_desc": "Olvídate de Wine y X11. Disfruta del auténtico flujo de teclado F1–F12 en doble panel con experiencia nativa en macOS y adaptación inmediata.",
+  "who_card_1_link": "Ver flujo de doble panel →",
+  "who_card_2_title": "Usuarios intensivos de archivos",
+  "who_card_2_desc": "¿Entras y sales a diario de carpetas profundas y rutas fijas? Las operaciones clásicas «Origen ➔ Destino» eliminan el arrastre a ciegas con el ratón.",
+  "who_card_2_link": "Ver marcadores y navegación rápida →",
+  "who_card_3_title": "Amantes del orden y la precisión",
+  "who_card_3_desc": "Renombrado masivo con expresiones regulares, vista plana de subcarpetas y comparación lado a lado para mantener cada archivo perfectamente organizado.",
+  "who_card_3_link": "Ver sincronización y herramientas →",
+  "who_card_4_title": "Expertos en múltiples almacenamientos",
+  "who_card_4_desc": "¿Archivos repartidos entre discos locales, NAS (Samba/WebDAV), servidores (SFTP) y nubes (Google Drive/Dropbox)? Unifica gestión y transferencias rápidas en una sola app.",
+  "who_card_4_link": "Ver conexiones remotas y nube →"
 }

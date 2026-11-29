@@ -102,5 +102,20 @@
   "pricing_feat_3": "One-Time Purchase, Lifetime License — Buy once and own forever; all future updates included without monthly fees",
   "pricing_feat_4": "Multi-Machine Authorization — Run on all your Mac computers under the same Apple ID and Family Sharing",
   "pricing_btn_cta": "Get ATBCmder Pro on Mac App Store",
-  "pricing_guarantee_note": "Secure checkout through Apple · Instant activation · Family Sharing supported"
+  "pricing_guarantee_note": "Secure checkout through Apple · Instant activation · Family Sharing supported",
+  "who_needs_badge": "4 Core Scenarios",
+  "who_needs_title": "Who Needs ATBCmder Most?",
+  "who_needs_desc": "If you only use your Mac to browse the web or listen to music, Apple’s built-in Finder is more than enough. But if any of these sound like you, ATBCmder will save you hours of frustration every week:",
+  "who_card_1_title": "Total Commander & Dual-Panel Veterans",
+  "who_card_1_desc": "Ditch clunky Wine wrappers and X11 ports. Enjoy authentic F1–F12 keyboard-driven dual-panel workflows built natively for macOS—zero friction from day one.",
+  "who_card_1_link": "Explore Dual-Panel Workflow →",
+  "who_card_2_title": "Heavy File Operators",
+  "who_card_2_desc": "Constantly diving into deep folder trees or jumping between fixed paths? Classic “Source ➔ Target” directional operations eliminate blind mouse dragging and endless hunting.",
+  "who_card_2_link": "Explore Bookmarks & Fast Navigation →",
+  "who_card_3_title": "Organizers & Precision Perfectionists",
+  "who_card_3_desc": "Batch regex renaming, flat Branch View across nested folders, and side-by-side folder diff keep every archive spotless and structured.",
+  "who_card_3_link": "Explore Sync & Cleanup Tools →",
+  "who_card_4_title": "Multi-Storage Power Users",
+  "who_card_4_desc": "Files scattered across local drives, NAS (Samba/WebDAV), servers (SFTP), and cloud drives (Google Drive/Dropbox)? Manage and transfer across all of them at full speed in one app.",
+  "who_card_4_link": "Explore Remote & Cloud Mounts →"
 }

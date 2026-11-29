@@ -102,5 +102,20 @@
   "pricing_feat_3": "Einmaliger Kauf, lebenslange Lizenz — Keine monatlichen Gebühren; inklusive aller künftigen Funktionsupdates",
   "pricing_feat_4": "Multi-Geräte-Autorisierung — Auf allen Ihren Macs unter derselben Apple-ID und via Familienfreigabe nutzbar",
   "pricing_btn_cta": "ATBCmder Pro im Mac App Store holen",
-  "pricing_guarantee_note": "Sichere Zahlung über Apple · Sofortige Aktivierung · Familienfreigabe unterstützt"
+  "pricing_guarantee_note": "Sichere Zahlung über Apple · Sofortige Aktivierung · Familienfreigabe unterstützt",
+  "who_needs_badge": "4 Kern-Anwendungsfälle",
+  "who_needs_title": "Wer braucht ATBCmder am meisten?",
+  "who_needs_desc": "Wenn Sie Ihren Mac nur gelegentlich zum Surfen oder Musikhören nutzen, reicht der integrierte Finder völlig aus. Trifft jedoch einer der folgenden Punkte auf Sie zu, spart Ihnen ATBCmder täglich viel Zeit und Nerven:",
+  "who_card_1_title": "Total Commander- & Zweifenster-Veteranen",
+  "who_card_1_desc": "Schluss mit Wine-Emulation und X11. Authentischer F1–F12-Tastatur-Workflow im klassischen Zweifenster-Stil, nativ für macOS entwickelt – sofort vertraut.",
+  "who_card_1_link": "Doppelpaneel-Workflow ansehen →",
+  "who_card_2_title": "Power-User mit intensiver Datei-Arbeit",
+  "who_card_2_desc": "Täglich tief in verschachtelten Ordnern unterwegs? Klassische „Quelle ➔ Ziel“-Steuerung ersetzt blindes Maus-Ziehen und spart wertvolle Suchzeit.",
+  "who_card_2_link": "Lesezeichen & Schnellnavigation →",
+  "who_card_3_title": "Ordnungsliebhaber & Perfektionisten",
+  "who_card_3_desc": "Mehrfach-Umbenennung per Regex, flache Verzeichnisansicht (Branch View) und direkter Ordnervergleich halten jedes Archiv makellos strukturiert.",
+  "who_card_3_link": "Sync- & Aufräumtools ansehen →",
+  "who_card_4_title": "Multi-Storage-Profis",
+  "who_card_4_desc": "Lokale Laufwerke, NAS (Samba/WebDAV), Server (SFTP) und Cloud-Dienste (Google Drive/Dropbox) überall verstreut? Eine einzige App vereint Verwaltung und schnelle Transfers.",
+  "who_card_4_link": "Remote- & Cloud-Verbindungen →"
 }

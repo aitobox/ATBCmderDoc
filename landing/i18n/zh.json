@@ -102,5 +102,20 @@
   "pricing_feat_3": "一经购买，永久授权 — 终身享有 Pro 权益与后续功能更新，告别令人厌烦的按月循环扣费",
   "pricing_feat_4": "支持多台设备授权 — 同一 Apple ID 下的所有 Mac 设备均可通用，并完全支持家人共享",
   "pricing_btn_cta": "在 Mac App Store 获取专业版",
-  "pricing_guarantee_note": "经由 Apple 官方安全结算 · 即买即用 · 支持家人共享"
+  "pricing_guarantee_note": "经由 Apple 官方安全结算 · 即买即用 · 支持家人共享",
+  "who_needs_badge": "四大核心适用场景",
+  "who_needs_title": "谁最需要 ATBCmder？",
+  "who_needs_desc": "如果你日常用 Mac 只是偶尔看看网页、听听歌，系统自带的 Finder（访达）确实够用；但如果你符合以下任意一种情况，ATBCmder 能帮你每天省下大量抓狂的时间：",
+  "who_card_1_title": "Total Commander / 双栏老用户",
+  "who_card_1_desc": "告别 Wine 模拟与 X11，原汁原味的 F1~F12 纯正双栏键盘流，原生 macOS 体验，无缝上手。",
+  "who_card_1_link": "查看纯键盘双面板 →",
+  "who_card_2_title": "重度文件操作者",
+  "who_card_2_desc": "深层目录天天进出、固定路径频繁跳转？经典双栏“源 ➔ 目标”定向操作，不靠鼠标盲拖，大幅节省翻找时间。",
+  "who_card_2_link": "查看书签与极速导航 →",
+  "who_card_3_title": "整理洁癖 / 秩序控",
+  "who_card_3_desc": "支持批量正则重命名、扁平化平铺展开、双栏差异比对，把一切归档得严丝合缝。",
+  "who_card_3_link": "查看同步与整理工具 →",
+  "who_card_4_title": "多存储管理狂人",
+  "who_card_4_desc": "本地磁盘、NAS (Samba/WebDAV)、服务器 (SFTP)、网盘 (Google Drive/Dropbox) 散落各处？一个 App 统一收纳管理与高速互拷。",
+  "who_card_4_link": "查看远程与云盘直连 →"
 }

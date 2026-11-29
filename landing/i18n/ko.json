@@ -102,5 +102,20 @@
   "pricing_feat_3": "1회 구매, 평생 영구 소장 — 매달 결제되는 구독료 없이 향후 기능 업데이트까지 지속 제공",
   "pricing_feat_4": "다중 기기 인증 지원 — 동일한 Apple ID로 로그인된 모든 Mac 기기 및 가족 공유 지원",
   "pricing_btn_cta": "Mac App Store에서 ATBCmder Pro 다운로드",
-  "pricing_guarantee_note": "Apple 공식 보안 결제 · 즉각 활성화 · 가족 공유 지원"
+  "pricing_guarantee_note": "Apple 공식 보안 결제 · 즉각 활성화 · 가족 공유 지원",
+  "who_needs_badge": "4가지 핵심 활용 시나리오",
+  "who_needs_title": "ATBCmder가 가장 필요한 사람은?",
+  "who_needs_desc": "Mac으로 가끔 웹 서핑이나 음악 감상만 한다면 기본 Finder로도 충분합니다. 하지만 아래 중 하나라도 해당된다면 ATBCmder가 매일 답답한 파일 작업 시간을 크게 줄여줍니다:",
+  "who_card_1_title": "Total Commander / 듀얼 패널 베테랑",
+  "who_card_1_desc": "무거운 Wine 에뮬레이션과 X11은 이제 안녕. 정통 F1~F12 듀얼 패널 키보드 워크플로우를 네이티브 macOS 경험으로 즉시 이어가세요.",
+  "who_card_1_link": "듀얼 패널 워크플로우 보기 →",
+  "who_card_2_title": "헤비 파일 작업자",
+  "who_card_2_desc": "깊은 폴더를 매일 드나들고 자주 쓰는 경로를 반복 이동하시나요? 클래식 “원본 ➔ 대상” 방향성 조작으로 마우스 드래그 없이 탐색 시간을 대폭 단축합니다.",
+  "who_card_2_link": "북마크 및 빠른 탐색 보기 →",
+  "who_card_3_title": "정리 완벽주의자 / 질서 추구형",
+  "who_card_3_desc": "정규식 일괄 이름 바꾸기, 하위 폴더 평면 펼치기(Branch View), 듀얼 패널 비교 기능으로 모든 파일을 빈틈없이 정리하세요.",
+  "who_card_3_link": "동기화 및 정리 도구 보기 →",
+  "who_card_4_title": "멀티 스토리지 파워 유저",
+  "who_card_4_desc": "로컬 디스크, NAS(Samba/WebDAV), 서버(SFTP), 클라우드(Google Drive/Dropbox)에 파일이 흩어져 있나요? 하나의 앱에서 통합 관리하고 고속 전송하세요.",
+  "who_card_4_link": "원격 및 클라우드 연결 보기 →"
 }
