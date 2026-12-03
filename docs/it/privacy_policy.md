@@ -24,4 +24,4 @@ Questa politica viene fornita per chiarire le nostre pratiche relative ai dati i
 
 ## Contattaci
 
-In caso di domande o dubbi sulla presente Informativa sulla privacy o sulla modalità di gestione dei tuoi dati, contattaci all'indirizzo: [cmder@aitobox.com](mailto:cmder@aitobox.com) o contatta il nostro [Forum della community](https://github.com/aitobox/ATBCmderDoc/discussions).
+In caso di domande o dubbi sulla presente Informativa sulla privacy o sulla modalità di gestione dei tuoi dati, contattaci all'indirizzo: [aitobox@outlook.com](mailto:aitobox@outlook.com) o contatta il nostro [Forum della community](https://www.reddit.com/r/AIToBox/).

@@ -24,4 +24,4 @@ ATBCmder によって行われるネットワーク接続 (FTP、SFTP、WebDAV�
 
 ## お問い合わせ
 
-このプライバシー ポリシーやデータの処理方法についてご質問や懸念がある場合は、[cmder@aitobox.com](mailto:cmder@aitobox.com) までご連絡いただくか、[コミュニティ フォーラム](https://github.com/aitobox/ATBCmderDoc/discussions) までお問い合わせください。
+このプライバシー ポリシーやデータの処理方法についてご質問や懸念がある場合は、[aitobox@outlook.com](mailto:aitobox@outlook.com) までご連絡いただくか、[コミュニティ フォーラム](https://www.reddit.com/r/AIToBox/) までお問い合わせください。

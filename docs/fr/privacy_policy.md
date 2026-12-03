@@ -24,4 +24,4 @@ Cette politique est fournie pour clarifier nos pratiques en matière de données
 
 ## Contactez-nous
 
-Si vous avez des questions ou des préoccupations concernant cette politique de confidentialité ou la manière dont vos données sont traitées, veuillez nous contacter à : [cmder@aitobox.com](mailto:cmder@aitobox.com) ou contactez-nous sur notre [Forum communautaire](https://github.com/aitobox/ATBCmderDoc/discussions).
+Si vous avez des questions ou des préoccupations concernant cette politique de confidentialité ou la manière dont vos données sont traitées, veuillez nous contacter à : [aitobox@outlook.com](mailto:aitobox@outlook.com) ou contactez-nous sur notre [Forum communautaire](https://www.reddit.com/r/AIToBox/).

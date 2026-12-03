@@ -24,4 +24,4 @@ Diese Richtlinie wird bereitgestellt, um unsere Datenpraktiken gemäß den Apple
 
 ## Kontaktieren Sie uns
 
-Wenn Sie Fragen oder Bedenken zu dieser Datenschutzrichtlinie oder zum Umgang mit Ihren Daten haben, kontaktieren Sie uns bitte unter: [cmder@aitobox.com](mailto:cmder@aitobox.com) oder kontaktieren Sie unser [Community-Forum](https://github.com/aitobox/ATBCmderDoc/discussions).
+Wenn Sie Fragen oder Bedenken zu dieser Datenschutzrichtlinie oder zum Umgang mit Ihren Daten haben, kontaktieren Sie uns bitte unter: [aitobox@outlook.com](mailto:aitobox@outlook.com) oder kontaktieren Sie unser [Community-Forum](https://www.reddit.com/r/AIToBox/).

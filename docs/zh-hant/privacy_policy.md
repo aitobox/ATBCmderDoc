@@ -20,4 +20,4 @@ ATBCmder 發起的任何網路連線（如 FTP、SFTP、WebDAV 或 Samba 共享�
 本政策根據 Apple App Store 開發者指南制定並公佈。由於我們對使用者資料實行完全零收集策略，因此不存在任何可被共享、出售或刪除的資料。
 
 ## 聯絡我們
-如對本隱私政策或資料處理方式有任何疑問，歡迎隨時聯絡：[cmder@aitobox.com](mailto:cmder@aitobox.com)，或訪問我們的 [社群討論區](https://github.com/aitobox/ATBCmderDoc/discussions)。
+如對本隱私政策或資料處理方式有任何疑問，歡迎隨時聯絡：[aitobox@outlook.com](mailto:aitobox@outlook.com)，或訪問我們的 [社群討論區](https://www.reddit.com/r/AIToBox/)。

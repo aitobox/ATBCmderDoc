@@ -95,7 +95,7 @@ ATBCmderDoc/
 - Header includes a dynamic language switcher button:
   - On `/en/` pages, displays a `中文` button linking to the corresponding `/zh/` page.
   - On `/zh/` pages, displays an `English` button linking to the corresponding `/en/` page.
-- Also includes header links for **Contact** (`mailto:cmder@aitobox.com`) and **Forum** (GitHub Discussions).
+- Also includes header links for **Contact** (`mailto:aitobox@outlook.com`) and **Forum** (`https://www.reddit.com/r/AIToBox/`).
 - Remembers manual user preference in `localStorage.preferred_language`.
 
 ### 2. Automatic Browser Language Routing (`javascripts/language-detector.js` & `root_index.html`)

@@ -24,4 +24,4 @@ ATBCmder에서 만든 모든 네트워크 연결(예: FTP, SFTP, WebDAV 또는 S
 
 ## 문의하기
 
-본 개인정보 보호정책 또는 귀하의 데이터 처리 방법에 대해 질문이나 우려 사항이 있는 경우 [cmder@aitobox.com](mailto:cmder@aitobox.com)으로 문의하거나 [커뮤니티 포럼](https://github.com/aitobox/ATBCmderDoc/discussions)에 문의하세요.
+본 개인정보 보호정책 또는 귀하의 데이터 처리 방법에 대해 질문이나 우려 사항이 있는 경우 [aitobox@outlook.com](mailto:aitobox@outlook.com)으로 문의하거나 [커뮤니티 포럼](https://www.reddit.com/r/AIToBox/)에 문의하세요.
