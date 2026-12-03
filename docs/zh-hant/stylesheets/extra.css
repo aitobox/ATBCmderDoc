@@ -120,6 +120,7 @@ body {
   font-family: var(--atb-font-sans);
   background-color: var(--atb-page-bg);
   position: relative;
+  isolation: isolate;
   min-height: 100vh;
 }
 
@@ -133,17 +134,15 @@ body::before {
   height: 380px;
   background: radial-gradient(ellipse 90% 50% at 50% -10%, rgba(186, 230, 253, 0.4) 0%, rgba(224, 242, 254, 0.12) 50%, transparent 100%);
   pointer-events: none;
-  z-index: 0;
+  z-index: -1;
 }
 
 [data-md-color-scheme="slate"] body::before {
   background: radial-gradient(ellipse 90% 50% at 50% -10%, rgba(14, 165, 233, 0.18) 0%, rgba(15, 23, 42, 0.2) 60%, transparent 100%);
 }
 
-.md-main {
-  position: relative;
-  z-index: 1;
-}
+/* Do NOT set z-index on .md-main: creating a stacking context here traps
+   .md-sidebar--primary behind .md-overlay when the mobile drawer opens. */
 
 /* --------------------------------------------------------------------------
    5. Apple Glassmorphic Header
@@ -157,7 +156,7 @@ body::before {
   color: var(--md-default-fg-color);
   position: sticky;
   top: 0;
-  z-index: 100;
+  z-index: 4;
   transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
@@ -758,30 +757,72 @@ kbd {
 /* --------------------------------------------------------------------------
    15. Mobile Drawer & Header Actions in Drawer
    -------------------------------------------------------------------------- */
+@media screen and (max-width: 76.234375em) {
+  .md-overlay {
+    background-color: rgba(15, 23, 42, 0.35);
+    z-index: 5;
+  }
+
+  [data-md-color-scheme="slate"] .md-overlay {
+    background-color: rgba(2, 6, 23, 0.6);
+  }
+
+  .md-sidebar--primary {
+    background-color: rgba(255, 255, 255, 0.96);
+    border: 1px solid var(--atb-header-border);
+    z-index: 6;
+  }
+
+  [data-md-color-scheme="slate"] .md-sidebar--primary {
+    background-color: rgba(17, 29, 61, 0.96);
+    border: 1px solid var(--atb-header-border);
+  }
+}
+
 .md-nav__source .atb-header-actions {
-  padding: 0.75rem 1rem;
+  padding: 0.55rem 0.65rem;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: 0.35rem;
   background: rgba(2, 132, 199, 0.04);
   border-radius: 8px;
-  margin: 0.5rem 0.8rem;
+  margin: 0.3rem;
 }
 
 [data-md-color-scheme="slate"] .md-nav__source .atb-header-actions {
   background: rgba(56, 189, 248, 0.06);
 }
 
+.md-nav__source .atb-header-action {
+  margin: 0;
+}
+
+.md-nav__source .atb-header-action span,
+.md-nav__source .atb-lang-current {
+  display: inline;
+  max-width: none;
+}
+
 .md-nav__source .atb-lang-dropdown {
+  display: block;
   width: 100%;
+}
+
+.md-nav__source .atb-lang-summary {
+  box-sizing: border-box;
+  margin: 0;
+  width: 100% !important;
+  justify-content: space-between;
 }
 
 .md-nav__source .atb-lang-menu {
   position: static;
   box-shadow: none;
+  min-width: 0;
   width: 100%;
+  max-height: 240px;
   border-radius: 6px;
-  margin-top: 4px;
+  margin-top: 6px;
 }
 
 /* --------------------------------------------------------------------------
