@@ -35,6 +35,13 @@ ATBCmder é uma ferramenta de gerenciamento de arquivos e requer permissões exp
 
 ## Notas de versão
 
+### 3.2.0 (06/12/2026)
+
+- Listagem nativa macOS com `getattrlistbulk` e monitoramento incremental `FSEvents`: Alternada a listagem de pastas para `getattrlistbulk` do macOS com ordenação de nomes em string única para carregamentos drasticamente mais rápidos de diretórios extensos, normalizando timestamps negativos `tv_nsec` do APFS anteriores a 1970 (Fixes #409); substituído o polling pelo monitoramento nativo `FSEvents`, atualizações incrementais por entrada e limpeza de temporizadores obsoletos na visualização plana/recarregamento (Fixes #403, #404)
+- Pacotes DMG/PKG menores, inicialização mais rápida e liberação de recursos ociosos: Reduzido o tamanho dos instaladores DMG e App Store PKG migrando WebDAV para `webdavclient3` e removendo `google-genai` não utilizado (Fixes #406), além de definir `LSMinimumSystemVersion 13.0` para PKGs arm64 da App Store; acelerada a inicialização com carregamento tardio do worker de cópia em fluxo e cache de correções de contraste (Fixes #407); liberados memória GPU de vídeo, páginas do alocador e ciclos de painel ao fechar o visualizador (Fixes #408) e interrompido o processo de monitoramento de status `atbsys` quando nenhuma interface de status está visível
+- Reprodução de áudio na mini-barra F3 e correções no visualizador/editor: Pressionar `F3` em arquivos de áudio agora adiciona no início e reproduz imediatamente mantendo a mini-barra ativa em segundo plano; adiada a restauração da geometria do visualizador até a construção da janela com proteções `changeEvent`; redefinido `QFileSystemWatcher` ao parar quando `kqueue` do macOS retém caminhos obsoletos e restaurada a entrada Preferências no menu Configuração junto ao menu do app macOS
+- Fortalecimento de protocolos VFS e testes baseados em propriedades: Preservada a exigência de `verify_ssl` no WebDAV e habilitada a montagem de arquivos compactados encadeados via SMB; adicionados testes baseados em propriedades para correções históricas, revelando e resolvendo cinco bugs sutis de casos extremos (Fixes #405)
+
 ### 3.1.0 (02/12/2026)
 
 - Reformulação em três fases do visualizador F3 e editor F4: Concluídas as fases 0–2 da modernização do visualizador universal e do editor de texto, elevando a estabilidade, a consistência visual e a completude de recursos (Epics #363, #370, #377, Fixes #385, #399, #402); corrigido o problema em que o editor F4 copiava seleções de texto inadvertidamente para a área de transferência do sistema (Fixes #360, #362)

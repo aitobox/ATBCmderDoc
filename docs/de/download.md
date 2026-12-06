@@ -35,6 +35,13 @@ ATBCmder ist ein Dateiverwaltungstool und erfordert vom Benutzer explizite Berec
 
 ## Versionshinweise
 
+### 3.2.0 (06.12.2026)
+
+- Natives macOS `getattrlistbulk`-Listing & inkrementelles FSEvents-Watching: Ordnerauflistung auf macOS `getattrlistbulk` mit Ein-String-Namenssortierung umgestellt für deutlich schnelleres Laden großer Verzeichnisse, inklusive Normalisierung negativer APFS-`tv_nsec`-Zeitstempel vor 1970 (Fixes #409); Ordnerüberwachung auf natives `FSEvents` mit gezielter Einzel-Eintrag-Aktualisierung umgestellt und veraltete Timer in Flachansicht/Neuladen gestoppt (Fixes #403, #404)
+- Kleinere DMG/PKG-Pakete, schnellerer Start & Leerlauf-Ressourcenfreigabe: DMG- und App-Store-PKG-Größe durch Migration von WebDAV auf `webdavclient3` und Entfernen von `google-genai` deutlich reduziert (Fixes #406) sowie `LSMinimumSystemVersion 13.0` für arm64 App Store PKGs gesetzt; Start durch verzögertes Laden des Stream-Copy-Workers und gecachte Kontrastkorrekturen beschleunigt (Fixes #407); Video-GPU-Speicher, Allocator-Pages und Panel-Zyklen beim Schließen des Viewers freigegeben (Fixes #408) und `atbsys`-Statusüberwachung bei unsichtbarer Status-UI gestoppt
+- F3-Audio-Mini-Bar & Viewer/Editor-Stabilität: `F3` auf Audiodateien stellt den Titel nun voran und startet sofort die Wiedergabe bei aktiver Hintergrund-Mini-Bar; Geometrie-Wiederherstellung des Viewers bis zum Aufbau der Oberfläche verzögert und `changeEvent` abgesichert; `QFileSystemWatcher` bei veralteten macOS-`kqueue`-Pfaden zurückgesetzt und „Einstellungen“ im Konfigurationsmenü wiederhergestellt
+- VFS-Protokollhärtung & Property-Based-Tests: `verify_ssl`-Prüfung für WebDAV beibehalten und Einhängen verketteter Archive über SMB ermöglicht; Property-Based-Tests für frühere Fixes ergänzt, wodurch fünf subtile Randfehler entdeckt und behoben wurden (Fixes #405)
+
 ### 3.1.0 (02.12.2026)
 
 - Dreistufige Modernisierung von F3-Viewer & F4-Editor: Phasen 0–2 der Überarbeitung von Universal-Viewern und Texteditor abgeschlossen, wodurch Stabilität, UI-Konsistenz und Funktionsumfang deutlich gesteigert wurden (Epics #363, #370, #377, Fixes #385, #399, #402); unerwünschtes automatisches Kopieren von Textauswahlen in die Zwischenablage im F4-Editor behoben (Fixes #360, #362)
