@@ -1,7 +1,7 @@
 # ATBCmder User Guide & Documentation Portal
 
 [![macOS](https://img.shields.io/badge/platform-macOS%2012%2B-blue.svg)](download.md)
-[![Architecture](https://img.shields.io/badge/arch-Universal%20(ARM64%20%7C%20x86__64)-blue.svg)](download.md)
+[![Architecture](https://img.shields.io/badge/arch-ARM64%20%7C%20x86__64-blue.svg)](download.md)
 [![Release](https://img.shields.io/badge/release-latest-green.svg)](download.md)
 [![Privacy](https://img.shields.io/badge/telemetry-zero%20tracking-brightgreen.svg)](privacy_policy.md)
 
@@ -179,7 +179,7 @@ Comprehensive dual-matrix shortcut reference guide comparing native macOS shortc
 Practical, step-by-step walkthroughs for common real-world tasks: synchronizing directory backups, batch renaming camera photo libraries with timestamps, mounting network NAS drives, updating configuration files inside remote archives, and diagnosing macOS sandbox permission errors or auto-refresh issues.
 
 ### 📥 [Chapter 11: Download & Installation](download.md)
-Installation options for macOS 12.0+ Monterey through Sequoia. Download directly from the Mac App Store or grab standalone DMG installer packages natively built with universal dual-architecture support for Apple Silicon (M1/M2/M3/M4, ARM64) and Intel (x86_64) Macs.
+Complete installation options for macOS 12.0+ Monterey through Sequoia. Starting with v3.2.0, the Mac App Store edition targets Apple Silicon (`arm64`) on macOS 13.0+, while separate native `arm64` and `x86_64` (Intel) standalone DMG installers support macOS 12.0+.
 
 ---
 

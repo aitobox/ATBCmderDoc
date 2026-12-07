@@ -1,25 +1,36 @@
 # Chapter 11: Download & Installation
 
-Thank you for your interest in ATBCmder! We provide two different download and installation methods to suit your needs.
+Thank you for your interest in ATBCmder! We provide two download and installation options—the Mac App Store edition and standalone DMG installers. Choose the option that matches your Mac chip architecture and macOS version.
 
 > [!IMPORTANT]
-> **System & Architecture Requirements**  
+> **System & Architecture Requirements (v3.2.0+)**  
 >
-> - **Operating System**: macOS 12.0 (Monterey) or later (including macOS 13 Ventura, macOS 14 Sonoma, and macOS 15 Sequoia).  
-> - **Supported Hardware Architecture**: **Universal (Apple Silicon ARM64 & Intel x86_64)**.  
-> - **Intel (x86_64) Compatibility**: Fully supported via universal binaries and dual-architecture packaging.
+> - **Mac App Store Edition**: Starting with **v3.2.0**, the Mac App Store release ships exclusively for **Apple Silicon (`arm64`)** and requires **macOS 13.0 (Ventura) or later** (including macOS 14 Sonoma and macOS 15 Sequoia).  
+> - **Standalone DMG Installers**: Provided as separate native **`arm64` DMG** (Apple Silicon) and **`x86_64` DMG** (Intel) packages, both supporting **macOS 12.0 (Monterey) or later**.
+
+| Your Mac Configuration | Recommended Option | Minimum OS |
+| :--- | :--- | :--- |
+| **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 13.0 or later | **Mac App Store** (Recommended) or `arm64` DMG | macOS 13.0 (App Store) / macOS 12.0 (DMG) |
+| **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 12 (Monterey) | Standalone **`arm64` DMG** | macOS 12.0 |
+| **Intel (`x86_64`)** + macOS 12.0 or later | Standalone **`x86_64` DMG** | macOS 12.0 |
+
+*Tip: Not sure which chip or macOS version you have? Click ** > About This Mac** in the top-left corner to check your Chip/Processor and macOS version.*
 
 ## 1. Mac App Store (Recommended)
 
-This is the recommended way to install ATBCmder. **ATBCmder is now officially available on the Mac App Store!** Downloading through the official Mac App Store ensures you get seamless automatic updates, native macOS sandbox protection, and the best system integration.
+This is the recommended installation method for **Apple Silicon (M1 / M2 / M3 / M4) Macs running macOS 13.0 or later**. Downloading through the official Mac App Store gives you seamless automatic updates, native macOS App Sandbox protection, and the tightest system integration.
 
-- **Mac App Store**: [Download ATBCmder on the Mac App Store](https://apps.apple.com/app/atbcmder/id6792398333)
+- **Mac App Store**: [Download ATBCmder on the Mac App Store](https://apps.apple.com/app/atbcmder/id6792398333) *(v3.2.0+: Apple Silicon `arm64` & macOS 13.0+ only)*
+
+*Note: If you use an **Intel (`x86_64`) Mac** or run **macOS 12 (Monterey)**—including existing Mac App Store users on v3.1.0 or earlier who want to upgrade to v3.2.0+—please install the matching standalone DMG below.*
 
 ## 2. DMG Installer Download
 
-If you cannot access the Mac App Store or prefer direct downloads, we provide standalone DMG installer packages built natively for macOS with dual-architecture support (Universal / ARM64 & Intel x86_64).
+If you use an **Intel (`x86_64`) Mac**, run **macOS 12 (Monterey)**, or prefer direct standalone downloads outside the Mac App Store, open our download directory below and pick the native DMG package matching your Mac architecture (both packages support **macOS 12.0 or later**):
 
-- **DMG Download Link**: [Click here to download ATBCmder DMG](https://storage.aitobox.com/@s/atbcenter/ATBCmder) *(Universal: Apple Silicon & Intel x86_64)*
+- **DMG Download Directory**: [Click here to download ATBCmder DMG](https://storage.aitobox.com/@s/atbcenter/ATBCmder)
+  - **`arm64` DMG**: For Apple Silicon (M1 / M2 / M3 / M4) Macs (macOS 12.0+)
+  - **`x86_64` DMG**: For Intel (`x86_64`) Macs (macOS 12.0+)
 
 *Note: When installing via DMG, macOS security features might require you to explicitly allow the application in "System Settings > Privacy & Security" the first time you open it.*
 

@@ -1,25 +1,36 @@
 # Kapitel 11: Download & Installation
 
-Vielen Dank für Ihr Interesse an ATBCmder! Wir bieten zwei verschiedene Download- und Installationsmethoden an, um Ihren Anforderungen gerecht zu werden. 
+Vielen Dank für Ihr Interesse an ATBCmder! Wir bieten zwei Installationswege an—die Mac App Store-Version und eigenständige DMG-Installationspakete. Wählen Sie die Option, die zu Ihrer Mac-Chiparchitektur und macOS-Version passt.
 
-> [!IMPORTANT] 
-> **System- und Architekturanforderungen** 
-> 
-> - **Betriebssystem**: macOS 12.0 (Monterey) oder höher (einschließlich macOS 13 Ventura, macOS 14 Sonoma und macOS 15 Sequoia). 
-> - **Unterstützte Hardware-Architektur**: **Universal (Apple Silicon ARM64 & Intel x86_64)**. Vollständige Unterstützung für Apple Silicon (M1 / M2 / M3 / M4) und Intel-basierte Mac-Computer.  
-> - **Intel (x86_64)-Kompatibilität**: Ab Version 1.8.0 über Universal-Binärdateien vollständig unterstützt.
+> [!IMPORTANT]
+> **System- und Architekturanforderungen (ab v3.2.0)**  
+>
+> - **Mac App Store-Version**: Ab **Version 3.2.0** erscheint der Mac App Store-Build ausschließlich für **Apple Silicon (`arm64`)** und erfordert mindestens **macOS 13.0 (Ventura)** (einschließlich macOS 14 Sonoma und macOS 15 Sequoia).  
+> - **Eigenständige DMG-Pakete**: Bereitgestellt als separate native **`arm64`-DMG** (Apple Silicon) und **`x86_64`-DMG** (Intel), die beide **macOS 12.0 (Monterey) oder höher** unterstützen.
+
+| Ihre Mac-Konfiguration | Empfohlene Option | Minimale macOS-Version |
+| :--- | :--- | :--- |
+| **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 13.0 oder neuer | **Mac App Store** (empfohlen) oder `arm64`-DMG | macOS 13.0 (App Store) / macOS 12.0 (DMG) |
+| **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 12 (Monterey) | Eigenständiges **`arm64`-DMG** | macOS 12.0 |
+| **Intel (`x86_64`)** + macOS 12.0 oder neuer | Eigenständiges **`x86_64`-DMG** | macOS 12.0 |
+
+*Tipp: Nicht sicher, welchen Chip oder welche macOS-Version Sie nutzen? Klicken Sie oben links auf ** > Über diesen Mac**, um Chip/Prozessor und macOS-Version zu prüfen.*
 
 ## 1. Mac App Store (empfohlen)
 
-Dies ist die empfohlene Methode zur Installation von ATBCmder. **ATBCmder ist jetzt offiziell im Mac App Store erhältlich!** Durch das Herunterladen über den offiziellen Mac App Store erhalten Sie nahtlose automatische Updates, nativen macOS-Sandbox-Schutz und die beste Systemintegration. 
+Dies ist die empfohlene Installationsmethode für **Apple Silicon Macs (M1 / M2 / M3 / M4) mit macOS 13.0 oder neuer**. Der Download über den offiziellen Mac App Store bietet automatische Updates im Hintergrund, nativen macOS-Sandbox-Schutz und nahtlose Systemintegration.
 
-- **Mac App Store**: [ATBCmder im Mac App Store herunterladen](https://apps.apple.com/app/atbcmder/id6792398333)
+- **Mac App Store**: [ATBCmder im Mac App Store herunterladen](https://apps.apple.com/app/atbcmder/id6792398333) *(ab v3.2.0 nur für Apple Silicon `arm64` & macOS 13.0+)*
+
+*Hinweis: Wenn Sie einen **Intel-Mac (`x86_64`)** oder **macOS 12 (Monterey)** verwenden—einschließlich bestehender Mac App Store-Nutzer mit v3.1.0 oder älter, die auf v3.2.0+ aktualisieren möchten—laden Sie bitte das passende eigenständige DMG-Paket unten herunter.*
 
 ## 2. DMG-Installationsprogramm herunterladen
 
-Wenn Sie nicht auf den Mac App Store zugreifen können oder direkte Downloads bevorzugen, stellen wir eigenständige DMG-Installationspakete mit Dual-Architektur-Unterstützung (Universal / ARM64 & Intel x86_64) bereit.
+Wenn Sie einen **Intel-Mac (`x86_64`)** oder **macOS 12 (Monterey)** nutzen oder den direkten Download außerhalb des Mac App Store bevorzugen, öffnen Sie das Download-Verzeichnis unten und wählen Sie das zu Ihrer Architektur passende native DMG-Paket (beide unterstützen **macOS 12.0 oder höher**):
 
-- **DMG-Download-Link**: [Klicken Sie hier, um das ATBCmder-DMG herunterzuladen](https://storage.aitobox.com/@s/atbcenter/ATBCmder) *(Universal: Apple Silicon & Intel x86_64)*
+- **DMG-Download-Verzeichnis**: [Klicken Sie hier, um ATBCmder DMG herunterzuladen](https://storage.aitobox.com/@s/atbcenter/ATBCmder)
+  - **`arm64`-DMG**: Für Apple Silicon Macs (M1 / M2 / M3 / M4, macOS 12.0+)
+  - **`x86_64`-DMG**: Für Intel-Macs (`x86_64`, macOS 12.0+)
 
 *Hinweis: Bei der Installation über DMG erfordern die Sicherheitsfunktionen von macOS möglicherweise, dass Sie die Anwendung beim ersten Öffnen unter „Systemeinstellungen > Datenschutz und Sicherheit“ explizit zulassen.*
 

@@ -1,7 +1,7 @@
 # ATBCmder 에 오신 것을 환영합니다
 
 [![macOS](https://img.shields.io/badge/platform-macOS%2012%2B-blue.svg)](download.md) 
-[![Architecture](https://img.shields.io/badge/arch-Universal%20(ARM64%20%7C%20x86__64)-blue.svg)](download.md) 
+[![Architecture](https://img.shields.io/badge/arch-ARM64%20%7C%20x86__64-blue.svg)](download.md) 
 [![Release](https://img.shields.io/badge/release-latest-green.svg)](download.md) 
 [![Privacy](https://img.shields.io/badge/telemetry-zero%20tracking-brightgreen.svg)](privacy_policy.md) 
 
@@ -189,7 +189,7 @@ ATBCmder는 투박한 X11, 와인 래퍼 또는 유지 관리되지 않는 레�
 
 ### 📥 [제11장: 다운로드 및 설치 가이드](download.md)
 
-macOS 12.0+ Monterey부터 Sequoia까지의 설치 가이드. Mac App Store에서 직접 다운로드하거나 Apple Silicon(M1/M2/M3/M4, ARM64) 및 Intel(x86_64) 듀얼 아키텍처를 기본 지원하는 독립형 DMG 설치 패키지를 다운로드하세요.
+macOS 12.0+ Monterey부터 Sequoia까지의 설치 가이드. v3.2.0부터 Mac App Store 버전은 macOS 13.0+ 환경의 Apple Silicon(`arm64`)을 대상으로 하며, macOS 12.0+를 지원하는 별도의 기본 `arm64` 및 `x86_64`(Intel) 독립형 DMG 설치 패키지도 제공합니다.
 
 ---
 

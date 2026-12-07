@@ -1,25 +1,36 @@
 # 第 11 章：軟體下載與安裝指南
 
-感謝您對 ATBCmder 的關注與支援！我們提供兩種便捷的安裝方式，滿足不同的使用偏好與場景需求。
+感謝您對 ATBCmder 的關注與支援！我們提供 Mac App Store 商店版與獨立 DMG 安裝包兩種獲取方式，請根據您的 Mac 晶片架構與 macOS 系統版本選擇合適的安裝渠道。
 
 > [!IMPORTANT]
-> **系統與硬體晶片要求**  
+> **系統與硬體架構要求（v3.2.0 起）**  
 >
-> - **支援系統**：macOS 12.0 (Monterey) 及更高版本（全面相容 macOS 13 Ventura、macOS 14 Sonoma 與 macOS 15 Sequoia）。  
-> - **硬體架構支援**：**Universal 通用雙架構（Apple Silicon ARM64 與 Intel x86_64）**。全面支援 Apple Silicon (M1 / M2 / M3 / M4) 與 Intel 架構 Mac 電腦。  
-> - **Intel (x86_64) 架構說明**：自 1.8.0 版本起已全面原生支援 Intel (x86_64) 架構。
+> - **Mac App Store 商店版**：自 **3.2.0 版本**起預設僅發佈 **Apple Silicon (`arm64`)** 版本，最低系統要求 **macOS 13.0 (Ventura) 及更高版本**（支援 macOS 13 Ventura、macOS 14 Sonoma、macOS 15 Sequoia 及更新系統）。  
+> - **獨立 DMG 安裝包**：按晶片架構拆分為獨立的 **`arm64` DMG**（Apple Silicon）與 **`x86_64` DMG**（Intel）安裝包，均支援 **macOS 12.0 (Monterey) 及更高版本**。
+
+| 您的 Mac 配置 | 推薦安裝方式 | 最低系統要求 |
+| :--- | :--- | :--- |
+| **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 13.0 及以上 | **Mac App Store 商店版**（首選）或 `arm64` DMG | macOS 13.0（商店版）/ macOS 12.0（DMG） |
+| **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 12 (Monterey) | 獨立 **`arm64` DMG** 安裝包 | macOS 12.0 |
+| **Intel (`x86_64`)** + macOS 12.0 及以上 | 獨立 **`x86_64` DMG** 安裝包 | macOS 12.0 |
+
+*提示：不確定您的晶片或系統版本？點選螢幕左上角 ** > 關於本機** 即可檢視「晶片 / 處理器」和「macOS 版本」。*
 
 ## 1. Mac App Store 商店版（推薦）
 
-這是最推薦普通使用者選擇的安裝方式。**ATBCmder 現已正式上架 Mac App Store！** 透過官方商店下載，可享受全自動後臺靜默更新、原生 macOS 應用沙盒安全保護以及最深度的系統級整合。
+對於使用 **Apple Silicon 晶片（M1 / M2 / M3 / M4）且執行 macOS 13.0 及更高版本**的使用者，這是最推薦的安裝方式。透過官方商店下載，可享受全自動後臺靜默更新、原生 macOS 應用沙盒安全保護以及最深度的系統級整合。
 
-- **Mac App Store 官方下載**：[在 Mac App Store 中下載 ATBCmder](https://apps.apple.com/app/atbcmder/id6792398333)
+- **Mac App Store 官方下載**：[在 Mac App Store 中下載 ATBCmder](https://apps.apple.com/app/atbcmder/id6792398333)（自 v3.2.0 起僅支援 Apple Silicon `arm64` 與 macOS 13.0+）
+
+*注意：如果您使用的是 **Intel (`x86_64`) Mac** 或系統版本為 **macOS 12 (Monterey)**（包括此前透過 App Store 安裝 3.1.0 及更早版本的老使用者），請透過下方的獨立 DMG 安裝包獲取 3.2.0 及後續版本。*
 
 ## 2. 獨立 DMG 安裝包下載
 
-若您無法訪問 Mac App Store，或偏好直接使用獨立分發版本，我們同時提供支援 Universal 雙架構（Apple Silicon ARM64 與 Intel x86_64）原生構建的 DMG 磁碟映像安裝包。
+若您使用 **Intel (`x86_64`) Mac**、系統版本為 **macOS 12 (Monterey)**，或無法訪問 Mac App Store / 偏好獨立分發版本，請前往下方下載目錄，按您的 Mac 晶片架構選擇對應的獨立 DMG 磁碟映像安裝包（兩個架構版本均支援 **macOS 12.0 及更高版本**）：
 
-- **DMG 安裝包直接下載**：[點選下載最新版 ATBCmder DMG 映象](https://storage.aitobox.com/@s/atbcenter/ATBCmder)（Universal 通用雙架構：Apple Silicon 與 Intel x86_64）
+- **DMG 安裝包下載目錄**：[點選前往 ATBCmder DMG 下載目錄](https://storage.aitobox.com/@s/atbcenter/ATBCmder)
+  - **`arm64` DMG**：適用於 Apple Silicon (M1 / M2 / M3 / M4) 晶片 Mac（macOS 12.0+）
+  - **`x86_64` DMG**：適用於 Intel (`x86_64`) 晶片 Mac（macOS 12.0+）
 
 *注意：透過 DMG 首次開啟應用時，macOS 安全機制可能會提示“無法開啟或未驗證的應用”。只需前往 **系統設定 > 隱私與安全性**，點選“仍要開啟”即可正常執行。*
 

@@ -1,7 +1,7 @@
 # ATBCmder へようこそ
 
 [![macOS](https://img.shields.io/badge/platform-macOS%2012%2B-blue.svg)](download.md)
- [![Architecture](https://img.shields.io/badge/arch-Universal%20(ARM64%20%7C%20x86__64)-blue.svg)](download.md)
+ [![Architecture](https://img.shields.io/badge/arch-ARM64%20%7C%20x86__64-blue.svg)](download.md)
  [![Release](https://img.shields.io/badge/release-latest-green.svg)](download.md)
  [![Privacy](https://img.shields.io/badge/telemetry-zero%20tracking-brightgreen.svg)](privacy_policy.md)
 
@@ -189,7 +189,7 @@ ATBCmder を自分の作業スタイルに合わせて構成します。 リア�
 
 ### 📥 [第11章：ダウンロードとインストール](download.md)
 
-macOS 12.0+ Monterey から Sequoia までのインストール オプション。Mac App Store から直接ダウンロードするか、Apple Silicon (M1/M2/M3/M4、ARM64) および Intel (x86_64) の両アーキテクチャをネイティブサポートするスタンドアロン DMG インストーラー パッケージをご利用ください。
+macOS 12.0+ Monterey から Sequoia までのインストールガイド。v3.2.0 以降の Mac App Store 版は Apple Silicon (`arm64`)・macOS 13.0 以降専用となり、macOS 12.0 以降に対応した独立版 `arm64` および `x86_64` (Intel) DMG インストーラーも提供しています。
 
  ---
 

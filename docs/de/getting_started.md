@@ -1,6 +1,6 @@
 # Kapitel 1: Grundlagen & macOS-Einrichtung
 
-Willkommen bei **ATBCmder**! Nativ für macOS 12+ mit Dual-Architektur-Unterstützung für Apple Silicon (M1/M2/M3/M4, ARM64-Architektur) und Intel (x86_64) entwickelt, bringt ATBCmder die unübertroffene Geschwindigkeit, Tastaturagilität und Präzision der herkömmlichen Dual-Panel-Dateiverwaltung auf den Mac.
+Willkommen bei **ATBCmder**! Nativ für macOS entwickelt mit dedizierter Unterstützung für Apple Silicon (M1/M2/M3/M4, `arm64`) und Intel (`x86_64`) Macs (macOS 12.0+ über eigenständige DMG-Installationspakete; Apple Silicon unter macOS 13.0+ über den Mac App Store ab v3.2.0), bringt ATBCmder die unübertroffene Geschwindigkeit, Tastaturagilität und Präzision der herkömmlichen Dual-Panel-Dateiverwaltung auf den Mac.
 
 Dieses Kapitel führt Sie durch die grundlegende Dual-Panel-Philosophie, beschreibt alle wichtigen Meilensteine ​​der Benutzeroberfläche, führt Sie durch das Onboarding von macOS App Sandbox-Berechtigungen und stellt die wesentlichen Systemkonfigurationen bereit, die für ein nahtloses Erlebnis erforderlich sind. 
 

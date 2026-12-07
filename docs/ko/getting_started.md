@@ -1,6 +1,6 @@
 # 제1장: 기본 개념 및 macOS 설정
 
-**ATBCmder**에 오신 것을 환영합니다! macOS 12+ 환경에서 Apple Silicon(M1/M2/M3/M4, ARM64) 및 Intel(x86_64) 듀얼 아키텍처를 기본 지원하도록 설계된 ATBCmder는 타의 추종을 불허하는 속도, 키보드 민첩성 및 정통 듀얼 패널 파일 관리의 정확성을 Mac에 제공합니다.
+**ATBCmder**에 오신 것을 환영합니다! Apple Silicon(M1/M2/M3/M4, `arm64`) 및 Intel(`x86_64`) Mac을 모두 전용 지원하는 macOS용 네이티브 파일 관리자(독립형 DMG 설치 프로그램은 macOS 12.0+ 지원, Mac App Store 버전은 v3.2.0부터 Apple Silicon 및 macOS 13.0+ 지원)인 ATBCmder는 타의 추종을 불허하는 속도, 키보드 민첩성 및 정통 듀얼 패널 파일 관리의 정확성을 Mac에 제공합니다.
 
 이 장에서는 핵심 듀얼 패널 철학을 안내하고 모든 주요 인터페이스 랜드마크를 자세히 설명하며 macOS App Sandbox 권한 온보딩을 안내하고 원활한 경험에 필요한 필수 시스템 구성을 제공합니다. 
 

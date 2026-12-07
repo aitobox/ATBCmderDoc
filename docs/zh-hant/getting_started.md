@@ -1,6 +1,6 @@
 # 第 1 章：基礎概念與 macOS 系統配置
 
-歡迎使用 **ATBCmder**！作為一款專為 macOS 12+ 深度定製的原生雙面板檔案管理器，ATBCmder 全面支援 Apple Silicon (M1/M2/M3/M4，ARM64 架構) 與 Intel (x86_64) 雙架構，將正統雙面板的高速操控、全鍵盤流暢切換和極致精確度帶到了 Mac 平臺。
+歡迎使用 **ATBCmder**！作為一款專為 macOS 深度定製的原生雙面板檔案管理器，ATBCmder 原生支援 Apple Silicon (M1/M2/M3/M4，`arm64`) 與 Intel (`x86_64`) Mac（獨立 DMG 支援 macOS 12.0+；Mac App Store 版自 v3.2.0 起支援 Apple Silicon 與 macOS 13.0+），將正統雙面板的高速操控、全鍵盤流暢切換和極致精確度帶到了 Mac 平臺。
 
 本章將為您詳細拆解雙面板的核心理念，帶您逐一熟悉介面核心功能分割槽，指導您透過內建授權嚮導授予 macOS 沙盒與磁碟訪問許可權，並提供關鍵的系統配置技巧，助您快速上手。
 

@@ -695,7 +695,7 @@ Press **`Cmd+H`** (`⌘H`) or **`Cmd+Shift+Period`** (`⇧⌘.`), or execute com
 Press **`Ctrl+J`** (`⌃J`) or execute command **`cm_RunTerm`**. ATBCmder spawns a new macOS Terminal (or iTerm2) session with its current working directory set to the exact path of your active file panel.
 
 #### Q6: Does ATBCmder support Intel (x86_64) Macs?
-Yes! Starting with version 1.8.0, ATBCmder provides dual-architecture universal packages natively supporting both **Apple Silicon (M1/M2/M3/M4, ARM64)** and **Intel (x86_64)** Mac computers running macOS 12.0 or later.
+Yes! ATBCmder natively supports both **Intel (`x86_64`)** and **Apple Silicon (M1/M2/M3/M4, `arm64`)** Macs. Starting with **v3.2.0**, the Mac App Store edition ships for Apple Silicon (`arm64`) on **macOS 13.0+** only—so if you use an **Intel (`x86_64`) Mac** or run **macOS 12 (Monterey)**, simply download the matching standalone **`x86_64` DMG** (or **`arm64` DMG**, both supporting macOS 12.0+) from [Chapter 11: Download & Installation](download.md).
 
 #### Q7: How does Chinese Pinyin Quick Search work?
 When browsing folders containing Chinese names, typing in the panel matches both initial consonants and full pinyin syllables starting at any Chinese character boundary. For example, typing `gz` matches `2024工作总结.docx` and `【公司】工资表.xlsx`. If you prefer to hide non-matching files while typing, open **Preferences ➔ Quick Search** and enable **Only show matching files/directories (Filter mode)** (`quick_search.filter_only`).

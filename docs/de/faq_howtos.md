@@ -723,7 +723,7 @@ Drücken Sie **`Ctrl+J`** (`⌃J`) oder führen Sie den Befehl **`cm_RunTerm`** 
 
 #### F6: Unterstützt ATBCmder Intel-Macs (x86_64)?
 
-Ja! Ab Version 1.8.0 bietet ATBCmder universelle Dual-Architektur-Pakete, die sowohl **Apple Silicon (M1/M2/M3/M4, ARM64-Architektur)** als auch **Intel (x86_64)** Mac-Computer unter macOS 12.0 oder neuer nativ unterstützen.
+Ja! ATBCmder unterstützt nativ sowohl **Intel (`x86_64`)** als auch **Apple Silicon (M1/M2/M3/M4, `arm64`)** Macs. Ab **v3.2.0** erscheint die Mac App Store-Version ausschließlich für Apple Silicon (`arm64`) unter **macOS 13.0+**. Wenn Sie einen **Intel-Mac (`x86_64`)** oder **macOS 12 (Monterey)** verwenden, laden Sie einfach das passende eigenständige **`x86_64`-DMG** (oder **`arm64`-DMG**, beide für macOS 12.0+) aus [Kapitel 11: Download & Installation](download.md) herunter.
 #### Q7: How does Chinese Pinyin Quick Search work?
  Beim Durchsuchen von Ordnern mit chinesischen Namen werden bei der Eingabe in das Bedienfeld sowohl Anfangskonsonanten als auch vollständige Pinyin-Silben gefunden, die an einer beliebigen chinesischen Zeichengrenze beginnen. For example, typing `gz` matches `2024工作总结.docx` and `【公司】工资表.xlsx`. Wenn Sie beim Tippen lieber nicht übereinstimmende Dateien ausblenden möchten, öffnen Sie **Einstellungen ➔ Schnellsuche** und aktivieren Sie **Nur übereinstimmende Dateien/Verzeichnisse anzeigen (Filtermodus)** (`quick_search.filter_only`).
 

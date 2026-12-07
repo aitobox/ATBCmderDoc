@@ -1,6 +1,6 @@
 # Chapitre 1: Notions de base et configuration macOS
 
-Bienvenue sur **ATBCmder** ! Conçu nativement pour macOS 12+ avec une prise en charge de la double architecture Apple Silicon (M1/M2/M3/M4, architecture ARM64) et Intel (x86_64), ATBCmder apporte au Mac la vitesse, l'agilité du clavier et la précision inégalées de la gestion de fichiers orthodoxe à double panneau.
+Bienvenue sur **ATBCmder** ! Conçu nativement pour macOS avec une prise en charge dédiée d'Apple Silicon (M1/M2/M3/M4, `arm64`) et des Mac Intel (`x86_64`) (macOS 12.0+ via les programmes d'installation DMG autonomes ; Apple Silicon sous macOS 13.0+ via le Mac App Store à partir de la v3.2.0), ATBCmder apporte au Mac la vitesse, l'agilité du clavier et la précision inégalées de la gestion de fichiers orthodoxe à double panneau.
 
 Ce chapitre vous présente la philosophie de base du double panneau, détaille chaque point majeur de l'interface, vous guide dans l'intégration des autorisations macOS App Sandbox et fournit les configurations système essentielles requises pour une expérience transparente. 
 

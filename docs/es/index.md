@@ -1,7 +1,7 @@
 # Bienvenido a ATBCmder
 
 [![macOS](https://img.shields.io/badge/platform-macOS%2012%2B-blue.svg)](download.md) 
-[![Architecture](https://img.shields.io/badge/arch-Universal%20(ARM64%20%7C%20x86__64)-blue.svg)](download.md) 
+[![Architecture](https://img.shields.io/badge/arch-ARM64%20%7C%20x86__64-blue.svg)](download.md) 
 [![Release](https://img.shields.io/badge/release-latest-green.svg)](download.md) 
 [![Privacy](https://img.shields.io/badge/telemetry-zero%20tracking-brightgreen.svg)](privacy_policy.md) 
 
@@ -189,7 +189,7 @@ Tutoriales prácticos paso a paso para tareas comunes del mundo real: sincroniza
 
 ### 📥 [Capítulo 11: Descarga e instalación](download.md)
 
-Opciones de instalación para macOS 12.0+ Monterey a través de Sequoia. Descárguelo directamente desde Mac App Store u obtenga paquetes de instalación DMG independientes creados de forma nativa con compatibilidad de doble arquitectura para Apple Silicon (M1/M2/M3/M4, ARM64) e Intel (x86_64).
+Opciones de instalación para macOS 12.0+ Monterey hasta Sequoia. A partir de la v3.2.0, la edición de Mac App Store está dirigida a Apple Silicon (`arm64`) en macOS 13.0+, mientras que los instaladores DMG independientes separados `arm64` y `x86_64` (Intel) son compatibles con macOS 12.0+.
 
 ---
 

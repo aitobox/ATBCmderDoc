@@ -678,7 +678,7 @@ Apple 鍵盤（MacBook 筆記本內建鍵盤與 Magic Keyboard）出廠預設將
 按下 **`Ctrl+J`**（`⌃J`）或執行命令 **`cm_RunTerm`**。ATBCmder 會自動開啟一個新的終端視窗（支援系統 Terminal 或 iTerm2），其初始工作目錄會自動設定為你當前面板所在的絕對路徑。
 
 #### Q6：ATBCmder 是否支援 Intel (x86_64) 晶片的 Mac？
-支援！自 1.8.0 版本起，ATBCmder 已全面提供 Universal 通用安裝包與雙架構原生支援，無論是 **Apple Silicon (M1/M2/M3/M4，ARM64 架構)** 還是 **Intel (x86_64 架構)** 的 Mac 電腦（macOS 12.0 及更高版本）均可流暢執行。
+支援！ATBCmder 原生支援 **Intel (`x86_64`)** 與 **Apple Silicon (M1/M2/M3/M4，`arm64`)** Mac。自 **v3.2.0** 起，Mac App Store 商店版僅發佈 Apple Silicon (`arm64`) 版本且最低要求 **macOS 13.0**；如果您使用的是 **Intel (`x86_64`) Mac** 或 **macOS 12 (Monterey)**，請前往[第 11 章：軟體下載與安裝指南](download.md)直接下載對應的獨立 **`x86_64` DMG**（或 **`arm64` DMG**，均支援 macOS 12.0+）進行安裝。
 
 #### Q7：中文拼音快速搜尋的工作原理是什麼？
 在瀏覽包含中文名稱的目錄時，直接在面板打字即可觸發快速搜尋。演算法支援在檔名的**任意字元邊界**匹配中文首字母縮寫或全拼音節。例如鍵入 `gz` 可瞬間命中 `2024工作總結.docx` 與 `【公司】工資表.xlsx`。若希望打字時自動隱藏所有不匹配的檔案，可在 **偏好設定 ➔ 列表快搜** 中勾選 **僅顯示匹配的檔案/資料夾 (過濾模式)** (`quick_search.filter_only`)。

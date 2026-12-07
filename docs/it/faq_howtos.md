@@ -714,7 +714,7 @@ Premi **`Ctrl+J`** (`⌃J`) o esegui il comando **`cm_RunTerm`**. ATBCmder gener
 
 #### Q6: ATBCmder supporta i Mac Intel (x86_64)?
 
-Sì! A partire dalla versione 1.8.0, ATBCmder fornisce pacchetti binari universali che supportano nativamente sia i Mac **Apple Silicon (M1/M2/M3/M4, architettura ARM64)** che **Intel (x86_64)** con macOS 12.0 o successivo.
+Sì! ATBCmder supporta nativamente sia i Mac **Intel (`x86_64`)** che **Apple Silicon (M1/M2/M3/M4, `arm64`)**. A partire dalla **v3.2.0**, l'edizione Mac App Store è distribuita solo per Apple Silicon (`arm64`) su **macOS 13.0+** — quindi se utilizzi un **Mac Intel (`x86_64`)** o **macOS 12 (Monterey)**, scarica il pacchetto standalone corrispondente **`x86_64` DMG** (o **`arm64` DMG**, entrambi compatibili con macOS 12.0+) dal [Capitolo 11: Download e installazione](download.md).
 #### D7: Come funziona la ricerca rapida Pinyin cinese? 
 Quando si sfogliano cartelle contenenti nomi cinesi, la digitazione nel pannello corrisponde sia alle consonanti iniziali che alle sillabe pinyin complete che iniziano con qualsiasi limite di carattere cinese. Ad esempio, digitando `gz` corrisponde a `2024工作总结.docx` e `【公司】工资表.xlsx`. Se preferisci nascondere i file non corrispondenti durante la digitazione, apri **Preferenze ➔ Ricerca rapida** e attiva **Mostra solo file/directory corrispondenti (modalità filtro)** (`quick_search.filter_only`).
 
