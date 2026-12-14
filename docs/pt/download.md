@@ -46,6 +46,12 @@ ATBCmder é uma ferramenta de gerenciamento de arquivos e requer permissões exp
 
 ## Notas de versão
 
+### 3.3.0 (13/12/2026)
+
+- Persistência de zoom entre arquivos no visualizador de imagens: Preservados o nível de zoom ativo e o estado de visualização ao navegar entre a imagem anterior e a próxima no visualizador de imagens F3 até o fechamento da janela, agilizando a inspeção em lote e a comparação de detalhes (Fixes #410, #412)
+- Estabilidade do FTP VFS, isolamento de conexões e compatibilidade sem REST: Serializado o acesso às conexões FTP compartilhadas e atribuídas conexões dedicadas às operações de cópia de arquivos para evitar intercalação simultânea de comandos (Fixes #417); reconexão automática dos painéis FTP após servidores encerrarem conexões ociosas (Fixes #415, #416); adicionado suporte à cópia de arquivos em servidores FTP sem suporte a retomada `REST` (Fixes #411, #414)
+- Correção da guarda scandir no worker de polling de recuperação: Permitido que o worker em segundo plano de polling de recuperação faça a varredura de diretórios de forma limpa sob a guarda `scandir` da thread da GUI (Fixes #413)
+
 ### 3.2.0 (06/12/2026)
 
 - Listagem nativa macOS com `getattrlistbulk` e monitoramento incremental `FSEvents`: Alternada a listagem de pastas para `getattrlistbulk` do macOS com ordenação de nomes em string única para carregamentos drasticamente mais rápidos de diretórios extensos, normalizando timestamps negativos `tv_nsec` do APFS anteriores a 1970 (Fixes #409); substituído o polling pelo monitoramento nativo `FSEvents`, atualizações incrementais por entrada e limpeza de temporizadores obsoletos na visualização plana/recarregamento (Fixes #403, #404)

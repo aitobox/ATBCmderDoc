@@ -46,6 +46,12 @@ ATBCmder ist ein Dateiverwaltungstool und erfordert vom Benutzer explizite Berec
 
 ## Versionshinweise
 
+### 3.3.0 (13.12.2026)
+
+- Dateübergreifende Zoom-Beibehaltung im Bildbetrachter: Im F3-Bildbetrachter bleiben die aktuelle Zoomstufe und Ansicht beim Wechseln zwischen Bildern erhalten, bis das Fenster geschlossen wird—ideal für Serienansichten und Detailvergleiche (Fixes #410, #412)
+- FTP-VFS-Stabilität, Verbindungstrennung & Non-REST-Kompatibilität: Zugriffe auf geteilte FTP-Verbindungen werden serialisiert und Dateikopien erhalten eigene Verbindungen, um Befehlsüberschneidungen auszuschließen (Fixes #417); FTP-Panels verbinden sich automatisch neu, nachdem ein Server eine inaktive Verbindung getrennt hat (Fixes #415, #416); Kopieren auf FTP-Servern ohne `REST`-Unterstützung ermöglicht (Fixes #411, #414)
+- Catch-up-Poll-Worker unter Scandir-Guard: Der Hintergrund-Catch-up-Poll-Worker darf Verzeichnisse nun sauber unter dem GUI-Thread-`scandir`-Guard scannen (Fixes #413)
+
 ### 3.2.0 (06.12.2026)
 
 - Natives macOS `getattrlistbulk`-Listing & inkrementelles FSEvents-Watching: Ordnerauflistung auf macOS `getattrlistbulk` mit Ein-String-Namenssortierung umgestellt für deutlich schnelleres Laden großer Verzeichnisse, inklusive Normalisierung negativer APFS-`tv_nsec`-Zeitstempel vor 1970 (Fixes #409); Ordnerüberwachung auf natives `FSEvents` mit gezielter Einzel-Eintrag-Aktualisierung umgestellt und veraltete Timer in Flachansicht/Neuladen gestoppt (Fixes #403, #404)
