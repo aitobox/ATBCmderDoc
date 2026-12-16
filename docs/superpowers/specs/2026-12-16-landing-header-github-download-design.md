@@ -4,16 +4,17 @@
 **Status:** Approved
 
 ## 1. Intent & Why
-Now that ATBCmder is open-source at `https://github.com/aitobox/ATBCmder`, visitors arriving on the landing page need direct, immediate access in the top navigation bar both to the GitHub source repository and to downloadable releases (`https://github.com/aitobox/ATBCmder/releases`), alongside existing Mac App Store and User Guide entry points.
+Now that ATBCmder is open-source at `https://github.com/aitobox/ATBCmder`, visitors arriving on the landing page and user guide need direct, immediate access in the top navigation bar both to the GitHub source repository and to the self-hosted CDN download directory (`https://storage.aitobox.com/@s/atbcenter/ATBCmder`), alongside existing Mac App Store and User Guide entry points.
 
 ## 2. Goals, Non-Goals, and Anti-Goals
 - **Goals:**
-  - Add a **Download** primary pill button (`https://github.com/aitobox/ATBCmder/releases`) and a **GitHub** link (`https://github.com/aitobox/ATBCmder`) to the landing page header (both desktop `.header-actions` and mobile `.header-actions-mobile`).
+  - Add a **Download** primary pill button (`https://storage.aitobox.com/@s/atbcenter/ATBCmder`) and a **GitHub** link (`https://github.com/aitobox/ATBCmder`) to the landing page header (both desktop `.header-actions` and mobile `.header-actions-mobile`).
+  - Add a matching **Download** button (`https://storage.aitobox.com/@s/atbcenter/ATBCmder`) right after the `AppStore` button in the User Guide header (`overrides/partials/header.html`).
   - Synchronize the new `btn_download` translation key across all 11 supported languages in `landing/i18n/*.json`.
   - Maintain light/dark mode visual contrast, accessibility (`title`/`aria-label`), and single-row desktop header fit across long-copy languages (e.g. German, Russian, French).
 - **Non-Goals:**
   - Do not modify Hero, Pricing, or Conversion Banner sections on the landing page.
-  - Do not modify the `/guide/` Zensical documentation header (`overrides/partials/header.html`) or documentation markdown files.
+  - Do not modify documentation markdown files.
   - Do not modify legacy unused `landing/index.html`.
 - **Anti-Goals:**
   - Avoid crowding or wrapping the desktop header at common laptop widths (1280px–1360px) when adding two new header controls.
@@ -26,7 +27,8 @@ Now that ATBCmder is open-source at `https://github.com/aitobox/ATBCmder`, visit
 
 ## 4. Design & Technical Specifications
 - **Buttons & Links (`landing/template.html`):**
-  - `.btn-download`: Links to `https://github.com/aitobox/ATBCmder/releases` (`target="_blank" rel="noopener noreferrer"`), styled with `var(--accent-blue)` background, white text, download arrow SVG, placed first in `.header-actions` and `.header-actions-mobile`.
+  - `.btn-download`: Links to `https://storage.aitobox.com/@s/atbcenter/ATBCmder` (`target="_blank" rel="noopener noreferrer"`), styled with `var(--accent-blue)` background, white text, download arrow SVG, placed first in `.header-actions` and `.header-actions-mobile`.
+  - User Guide header (`overrides/partials/header.html`): Adds `.atb-header-download` reusing `.atb-header-appstore` pill styling right after the `AppStore` button, linking to `https://storage.aitobox.com/@s/atbcenter/ATBCmder`.
   - `.btn-github`: Links to `https://github.com/aitobox/ATBCmder` (`target="_blank" rel="noopener noreferrer"`), styled as a `32px × 32px` circular outlined Octocat icon button (`title="GitHub"`, `aria-label="GitHub"`) on desktop after `User Guide`, and overridden in `.mobile-nav-drawer` to a full-width pill button displaying the Octocat icon + `GitHub` label.
 - **Dark Mode:**
   - `.btn-download` retains `var(--accent-blue)` / `var(--accent-blue-hover)` with white text.
@@ -51,4 +53,5 @@ Now that ATBCmder is open-source at `https://github.com/aitobox/ATBCmder`, visit
 ## 5. Acceptance Criteria
 - `python3 scripts/build_landing.py --check` exits 0 with `[PARITY OK]` and `120 keys` across all 11 languages.
 - `python3 scripts/build_landing.py` and `./test.sh -b` succeed with exit code 0.
-- Zero `MISSING_` placeholders in `landing/*/index.html` and `site/*/index.html`, and every generated language page contains both `https://github.com/aitobox/ATBCmder/releases` and `https://github.com/aitobox/ATBCmder` in both desktop and mobile header containers.
+- Zero `MISSING_` placeholders in `landing/*/index.html` and `site/*/index.html`, and every generated language page contains both `https://storage.aitobox.com/@s/atbcenter/ATBCmder` and `https://github.com/aitobox/ATBCmder` in both desktop and mobile header containers.
+- Every generated User Guide page under `site/guide/*/index.html` contains the `atb-header-download` link to `https://storage.aitobox.com/@s/atbcenter/ATBCmder` immediately following `atb-header-appstore`.
