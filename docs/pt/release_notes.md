@@ -1,5 +1,23 @@
 # Notas de versão
 
+## 3.5.1 (18/12/2026)
+
+- Empacotamento Linux padronizado, DEB/RPM ARM64 e repositórios automatizados: Nomenclatura de pacotes de lançamento unificada entre plataformas, adicionados pacotes `.deb` e `.rpm` para Linux ARM64, automatizadas a publicação de repositórios APT/RPM assinados com GPG e as atualizações no AUR, além do alinhamento da correspondência de artefatos no atualizador integrado
+- Sincronização da documentação para Linux: Guia do usuário atualizado em downloads, primeiros passos, atalhos de teclado, ferramentas avançadas e perguntas frequentes para paridade completa entre Linux e macOS
+- Estabilidade nos testes do monitor de diretórios: Drenagem de temporizadores de debounce iniciais e eventos filhos pendentes antes das asserções de relatório silencioso nos testes de monitoramento, eliminando instabilidades de tempo
+
+## 3.5.0 (16/12/2026)
+
+- Porte completo para desktop Linux e endurecimento de runtime: ATBCmder levado ao desktop Linux (Wayland e X11) com suporte reforçado ao Ubuntu, descoberta da toolchain `atbsys` e cobertura de testes de desktop (Epic #420, Fixes #436, #437); filtragem da lista de unidades no Linux para exibir apenas pontos de montagem relevantes ao usuário
+- Arquivos portáteis Linux em arquitetura dupla e documentação: Introduzidas compilações portáteis automatizadas para Linux x86_64 e ARM64 com inicializador unificado `bin/atbcmder` (Epic #438, Fixes #445); adicionado um guia completo de instalação e uso no Linux com captura de tela do aplicativo no README
+- GitHub Releases como canal principal de atualização com fallback CDN: Atualizador integrado alterado para usar o **GitHub Releases** como canal principal com fallback automático para CDN, garantindo entrega multiplataforma confiável
+- Documentação open-source e licenciamento duplo AGPLv3/Comercial: Concluídos os guias de contribuição open-source e a documentação de licenciamento duplo AGPLv3/Comercial, além da limpeza de arquivos de configuração não utilizados e perfis de provisionamento rastreados
+
+## 3.4.0 (14/12/2026)
+
+- Preservação da raiz remota WebDAV, transferências em fluxo e correções de `stat`: Preservado o prefixo da raiz remota WebDAV configurado nas operações de caminho e corrigidas as transferências de arquivos em streaming, consultas `stat` e resolução de caminhos em cache de sessão no VFS
+- Resiliência a desconexões durante `ABOR` no FTP: Capturado `EOFError` quando um servidor FTP encerra a conexão durante `ABOR` no encerramento do fluxo, redefinindo a conexão com segurança para operações subsequentes
+
 ## 3.3.0 (13/12/2026)
 
 - Persistência de zoom entre arquivos no visualizador de imagens: Preservados o nível de zoom ativo e o estado de visualização ao navegar entre a imagem anterior e a próxima no visualizador de imagens F3 até o fechamento da janela, agilizando a inspeção em lote e a comparação de detalhes (Fixes #410, #412)

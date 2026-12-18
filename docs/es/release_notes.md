@@ -1,5 +1,23 @@
 # Notas de la versión
 
+## 3.5.1 (2026-12-18)
+
+- Empaquetado Linux estandarizado, DEB/RPM ARM64 y repositorios automatizados: Se unificó la nomenclatura de paquetes de lanzamiento entre plataformas, se añadieron paquetes `.deb` y `.rpm` para Linux ARM64, se automatizó la publicación de repositorios APT/RPM firmados con GPG y las actualizaciones de AUR, y se alineó la detección de artefactos del actualizador integrado
+- Sincronización de documentación para Linux: Se actualizó la guía de usuario en las secciones de descarga, primeros pasos, atajos de teclado, herramientas avanzadas y preguntas frecuentes para lograr paridad total entre Linux y macOS
+- Estabilidad en pruebas de observación: Se drenaron los temporizadores de rebote iniciales y los eventos hijos pendientes antes de las aserciones en las pruebas del observador de directorios para eliminar fallos intermitentes por sincronización
+
+## 3.5.0 (2026-12-16)
+
+- Port completo a escritorio Linux y refuerzo de ejecución: ATBCmder llega a escritorios Linux (Wayland y X11) con soporte reforzado para Ubuntu, detección de la cadena de herramientas `atbsys` y cobertura de pruebas de escritorio (Epic #420, Fixes #436, #437); se filtró la lista de unidades de Linux para mostrar solo los puntos de montaje relevantes para el usuario
+- Archivos portátiles Linux de doble arquitectura y documentación: Se incorporaron compilaciones portátiles automatizadas en `.tar.gz` para Linux x86_64 y ARM64 con un lanzador unificado `bin/atbcmder` (Epic #438, Fixes #445); se añadió una guía completa de instalación y uso en Linux junto con una captura de pantalla en el README
+- GitHub Releases como canal principal con respaldo CDN: Se cambió el actualizador integrado para usar **GitHub Releases** como canal principal de actualización con respaldo automático en CDN para una entrega multiplataforma fiable
+- Documentación de código abierto y licencia dual AGPLv3/Comercial: Se completaron las guías de contribución de código abierto y la documentación de licencia dual AGPLv3/Comercial, limpiando archivos de configuración sin uso y perfiles de aprovisionamiento rastreados
+
+## 3.4.0 (2026-12-14)
+
+- Preservación de raíz remota WebDAV, transferencias en flujo y correcciones de `stat`: Se preservó el prefijo de raíz remota WebDAV configurado en todas las operaciones de ruta y se corrigieron las transferencias en streaming, las consultas `stat` y la resolución de rutas en caché de sesión dentro del VFS
+- Tolerancia a desconexiones en aborto FTP: Se capturó `EOFError` cuando un servidor FTP cierra la conexión durante `ABOR` al cerrar el flujo, restableciendo de forma segura la conexión para operaciones posteriores
+
 ## 3.3.0 (2026-12-13)
 
 - Persistencia del zoom entre archivos en el visor de imágenes: El visor de imágenes F3 mantiene ahora el nivel de zoom y estado de vista al avanzar o retroceder entre imágenes hasta cerrar la ventana, agilizando la revisión en lote (Fixes #410, #412)

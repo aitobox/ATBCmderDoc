@@ -1,5 +1,23 @@
 # Note sulla versione
 
+## 3.5.1 (18-12-2026)
+
+- Pacchettizzazione Linux standardizzata, DEB/RPM ARM64 e repository automatizzati: Uniformata la denominazione dei pacchetti di rilascio tra le piattaforme, aggiunti pacchetti `.deb` e `.rpm` per Linux ARM64, automatizzata la pubblicazione dei repository APT/RPM firmati con GPG e gli aggiornamenti AUR, e allineato il riconoscimento degli asset nell'updater integrato
+- Sincronizzazione della documentazione per Linux: Aggiornata la guida utente tra download, primi passi, scorciatoie da tastiera, strumenti avanzati e FAQ per una piena parità tra Linux e macOS
+- Stabilità dei test del watcher: Svuotati i timer di debounce iniziali e gli eventi figli in sospeso prima delle asserzioni nei test del watcher delle directory per eliminare le instabilità temporali
+
+## 3.5.0 (16-12-2026)
+
+- Porting completo su desktop Linux e rafforzamento del runtime: Portato ATBCmder su desktop Linux (Wayland e X11) con supporto runtime Ubuntu consolidato, rilevamento della toolchain `atbsys` e copertura di test desktop (Epic #420, Fixes #436, #437); filtrato l'elenco delle unità Linux per mostrare solo i mount rilevanti per l'utente
+- Tarball portatili Linux a doppia architettura e documentazione: Introdotte build automatiche di tarball portatili Linux x86_64 e ARM64 con launcher unificato `bin/atbcmder` (Epic #438, Fixes #445); aggiunta una guida completa all'installazione e all'uso su Linux insieme a uno screenshot dell'applicazione nel README
+- GitHub Releases come canale principale con fallback CDN: Passato l'updater integrato a **GitHub Releases** come canale principale di aggiornamento con fallback automatico su CDN per una distribuzione multipiattaforma affidabile
+- Documentazione open-source e doppia licenza AGPLv3/Commerciale: Completate le guide per i contributi open-source e la documentazione sulla doppia licenza AGPLv3/Commerciale, rimuovendo file di configurazione inutilizzati e profili di provisioning tracciati
+
+## 3.4.0 (14-12-2026)
+
+- Preservazione della radice remota WebDAV, trasferimenti in streaming e correzioni `stat`: Preservato il prefisso della radice remota WebDAV configurata nelle operazioni sui percorsi e risolti i problemi di trasferimento file in streaming, query `stat` e risoluzione dei percorsi nella cache di sessione VFS
+- Tolleranza alle disconnessioni durante `ABOR` FTP: Intercettato `EOFError` quando un server FTP chiude la connessione durante `ABOR` alla chiusura dello stream, ripristinando in sicurezza la connessione per le operazioni successive
+
 ## 3.3.0 (13-12-2026)
 
 - Persistenza dello zoom tra file nel visualizzatore immagini: Nel visualizzatore immagini F3 vengono mantenuti il livello di zoom attivo e lo stato della vista durante la navigazione tra immagine successiva e precedente fino alla chiusura della finestra, semplificando l'ispezione in serie e il confronto dei dettagli (Fixes #410, #412)

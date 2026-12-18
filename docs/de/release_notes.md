@@ -1,5 +1,23 @@
 # Versionshinweise
 
+## 3.5.1 (18.12.2026)
+
+- Standardisierte Linux-Paketierung, ARM64-DEB/RPM & automatisierte Repos: Plattformübergreifende Benennung der Release-Pakete vereinheitlicht, Linux-ARM64-`.deb`- und `.rpm`-Pakete ergänzt, Veröffentlichung GPG-signierter APT/RPM-Repositories sowie AUR-Updates automatisiert und die Asset-Zuordnung des In-App-Updaters angeglichen
+- Dokumentationsabgleich für Linux-Unterstützung: Benutzerhandbuch in den Bereichen Download, Erste Schritte, Tastaturkurzbefehle, Power-Tools und FAQ für vollständige Parität zwischen Linux und macOS aktualisiert
+- Stabilität der Watcher-Tests: Setup-Debounce-Timer und ausstehende Kind-Ereignisse vor Quiet-Report-Assertions in Verzeichnis-Watcher-Tests geleert, um Timing-Instabilitäten zu beseitigen
+
+## 3.5.0 (16.12.2026)
+
+- Vollständige Linux-Desktop-Portierung & Laufzeithärtung: ATBCmder auf Linux-Desktops (Wayland und X11) mit gehärteter Ubuntu-Laufzeitunterstützung, `atbsys`-Toolchain-Erkennung und Desktop-Testabdeckung gebracht (Epic #420, Fixes #436, #437); Linux-Laufwerksliste so gefiltert, dass nur benutzerrelevante Einhängepunkte angezeigt werden
+- Dual-Architektur-Linux-Tarballs & Dokumentation: Automatisierte x86_64- und ARM64-Linux-Builds als portable Tarballs mit einheitlichem `bin/atbcmder`-Starter eingeführt (Epic #438, Fixes #445); umfassenden Linux-Installations- und Nutzungsleitfaden samt Anwendungs-Screenshot in der README ergänzt
+- GitHub Releases als primärer Update-Kanal mit CDN-Fallback: Den In-App-Updater für zuverlässige plattformübergreifende Auslieferung auf **GitHub Releases** als Hauptkanal mit automatischem CDN-Fallback umgestellt
+- Open-Source-Dokumentation & AGPLv3/Kommerzielle Dual-Lizenzierung: Leitfäden für Open-Source-Beiträge sowie die Dokumentation zur AGPLv3/kommerziellen Dual-Lizenzierung abgeschlossen und ungenutzte Konfigurationsdateien sowie versionierte Provisioning-Profile bereinigt
+
+## 3.4.0 (14.12.2026)
+
+- Erhalt des WebDAV-Remote-Stammverzeichnisses, Streaming-Transfers & `stat`-Korrekturen: Konfiguriertes WebDAV-Remote-Root-Präfix über alle Pfadoperationen hinweg beibehalten sowie Streaming-Dateiübertragungen, `stat`-Abfragen und die sitzungsgecachte Pfadauflösung im VFS behoben
+- Robustheit bei FTP-Abbruch-Verbindungsabbruch: `EOFError` abgefangen, wenn ein FTP-Server während `ABOR` beim Stream-Abbau die Verbindung schließt, und die Verbindung für nachfolgende Operationen sicher zurückgesetzt
+
 ## 3.3.0 (13.12.2026)
 
 - Dateübergreifende Zoom-Beibehaltung im Bildbetrachter: Im F3-Bildbetrachter bleiben die aktuelle Zoomstufe und Ansicht beim Wechseln zwischen Bildern erhalten, bis das Fenster geschlossen wird—ideal für Serienansichten und Detailvergleiche (Fixes #410, #412)

@@ -1,5 +1,23 @@
 # Notes de version
 
+## 3.5.1 (18/12/2026)
+
+- Empaquetage Linux standardisé, DEB/RPM ARM64 et dépôts automatisés : Uniformisation du nommage des paquets de version sur toutes les plateformes, ajout des paquets `.deb` et `.rpm` Linux ARM64, automatisation de la publication des dépôts APT/RPM signés par GPG et des mises à jour AUR, et alignement de la correspondance des artefacts dans l'outil de mise à jour intégré
+- Synchronisation de la documentation pour Linux : Mise à jour complète du guide utilisateur (téléchargement, prise en main, raccourcis clavier, outils avancés et FAQ) pour une parité totale entre Linux et macOS
+- Stabilité des tests de surveillance : Purge des minuteurs anti-rebond d'initialisation et des événements enfants en attente avant les assertions de rapport calme dans les tests du surveillant de dossiers afin d'éliminer les instabilités temporelles
+
+## 3.5.0 (16/12/2026)
+
+- Portage complet sur bureau Linux et durcissement d'exécution : Déploiement d'ATBCmder sur les environnements de bureau Linux (Wayland et X11) avec prise en charge durcie d'Ubuntu, détection de la chaîne d'outils `atbsys` et couverture de tests bureau (Epic #420, Fixes #436, #437) ; filtrage de la liste des lecteurs Linux pour n'afficher que les montages pertinents pour l'utilisateur
+- Archives portables Linux double architecture et documentation : Introduction de compilations automatisées en archives portables x86_64 et ARM64 pour Linux avec un lanceur unifié `bin/atbcmder` (Epic #438, Fixes #445) ; ajout d'un guide complet d'installation et d'utilisation Linux accompagné d'une capture d'écran dans le README
+- GitHub Releases comme canal principal de mise à jour avec repli CDN : Basculement de l'outil de mise à jour intégré vers **GitHub Releases** comme canal principal avec repli automatique sur CDN pour une distribution multiplateforme fiable
+- Documentation open source et double licence AGPLv3/Commerciale : Finalisation des guides de contribution open source et de la documentation sur la double licence AGPLv3/Commerciale, tout en nettoyant les fichiers de configuration inutilisés et les profils de provisionnement suivis
+
+## 3.4.0 (14/12/2026)
+
+- Préservation de la racine distante WebDAV, transferts en flux et correctifs `stat` : Préservation du préfixe racine distant WebDAV configuré dans toutes les opérations de chemin et correction des transferts de fichiers en streaming, des requêtes `stat` et de la résolution de chemin mise en cache de session dans le VFS
+- Résilience aux déconnexions lors d'un `ABOR` FTP : Interception de `EOFError` lorsqu'un serveur FTP ferme la connexion pendant `ABOR` à la fermeture du flux et réinitialisation sûre de la connexion pour les opérations suivantes
+
 ## 3.3.0 (13/12/2026)
 
 - Persistance du zoom entre fichiers dans la visionneuse d'images : Le niveau de zoom et l'état d'affichage sont désormais conservés lors du passage d'une image à l'autre dans la visionneuse F3 jusqu'à la fermeture de la fenêtre, facilitant l'inspection en série (Fixes #410, #412)

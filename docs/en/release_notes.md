@@ -1,5 +1,23 @@
 # Release Notes
 
+## 3.5.1 (2026-12-18)
+
+- Standardized Linux Packaging, ARM64 DEB/RPM & Automated Repos: Unified release package naming across platforms, added Linux ARM64 `.deb` and `.rpm` packages, automated GPG-signed APT/RPM repository publishing and AUR updates, and aligned in-app updater asset matching
+- Documentation Sync for Linux Support: Updated the user guide across downloads, getting started, keyboard shortcuts, power tools, and FAQs for full Linux and macOS parity
+- Watcher Test Stability: Drained setup debounce timers and pending child events before quiet-report assertions in directory watcher tests to eliminate timing flakiness
+
+## 3.5.0 (2026-12-16)
+
+- Full Linux Desktop Port & Runtime Hardening: Brought ATBCmder to Linux desktops (Wayland and X11) with hardened Ubuntu runtime support, `atbsys` toolchain discovery, and desktop test coverage (Epic #420, Fixes #436, #437); filtered the Linux drive list to show only user-relevant mounts
+- Dual-Arch Linux Portable Tarballs & Documentation: Introduced automated x86_64 and ARM64 Linux portable tarball builds with a unified `bin/atbcmder` launcher (Epic #438, Fixes #445); added a comprehensive Linux installation and usage guide alongside an application screenshot in the README
+- GitHub Releases Primary Update Channel with CDN Fallback: Switched the in-app updater to use **GitHub Releases** as the primary update channel with automatic CDN fallback for reliable cross-platform delivery
+- Open-Source Documentation & AGPLv3/Commercial Dual-Licensing: Finalized open-source contribution guides and AGPLv3/Commercial dual-licensing documentation while cleaning up unused config files and tracked provisioning profiles
+
+## 3.4.0 (2026-12-14)
+
+- WebDAV Remote Root Preservation, Streaming Transfers & Stat Fixes: Preserved the configured WebDAV remote root prefix across path operations and fixed streaming file transfers, `stat` queries, and session-cached path resolution in VFS
+- FTP Abort Disconnect Resilience: Caught `EOFError` when an FTP server closes the connection during `ABOR` at stream teardown and safely reset the connection for subsequent operations
+
 ## 3.3.0 (2026-12-13)
 
 - Image Viewer Cross-File Zoom Persistence: Preserved the active zoom level and view state across next/previous image navigation in the F3 image viewer until the window is closed, streamlining batch inspection and detail comparison (Fixes #410, #412)
