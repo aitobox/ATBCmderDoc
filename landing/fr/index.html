@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ATBCmder — Deux panneaux. Zéro clic. Le gestionnaire de fichiers à double panneau haute performance pour macOS</title>
-    <meta name="description" content="Dites adieu aux fenêtres du Finder dispersées et aux déplacements interminables de la souris. Alliant le paradigme classique Commander axé sur le clavier à l'esthétique moderne Retina de macOS, ATBCmder met l'orchestration de fichiers à grande vitesse, l'aperçu universel instantané et la synchronisation distante NAS à portée de main.">
+    <title>ATBCmder — Deux panneaux. Zéro clic. Gestionnaire de fichiers à double panneau haute performance pour macOS & Linux</title>
+    <meta name="description" content="Dites adieu aux fenêtres dispersées et aux déplacements interminables de la souris. Alliant le paradigme classique Commander axé sur le clavier à un design natif moderne pour macOS et Linux, ATBCmder met l'orchestration rapide de fichiers, l'aperçu universel instantané et la synchronisation NAS à portée de main.">
     <link rel="canonical" href="https://cmder.aitobox.com/fr/">
-    <meta property="og:title" content="ATBCmder — Deux panneaux. Zéro clic. Le gestionnaire de fichiers à double panneau haute performance pour macOS">
-    <meta property="og:description" content="Dites adieu aux fenêtres du Finder dispersées et aux déplacements interminables de la souris. Alliant le paradigme classique Commander axé sur le clavier à l'esthétique moderne Retina de macOS, ATBCmder met l'orchestration de fichiers à grande vitesse, l'aperçu universel instantané et la synchronisation distante NAS à portée de main.">
+    <meta property="og:title" content="ATBCmder — Deux panneaux. Zéro clic. Gestionnaire de fichiers à double panneau haute performance pour macOS & Linux">
+    <meta property="og:description" content="Dites adieu aux fenêtres dispersées et aux déplacements interminables de la souris. Alliant le paradigme classique Commander axé sur le clavier à un design natif moderne pour macOS et Linux, ATBCmder met l'orchestration rapide de fichiers, l'aperçu universel instantané et la synchronisation NAS à portée de main.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://cmder.aitobox.com/fr/">
     <meta property="og:image" content="https://cmder.aitobox.com/images/screenshots/dual_panel_list_and_thumbnails.webp">
@@ -456,8 +456,12 @@
 
         /* Pricing Section */
         .pricing-card-wrapper {
-            max-width: 680px;
+            max-width: 1020px;
             margin: 2.5rem auto 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 2rem;
+            align-items: stretch;
         }
         .pricing-card {
             background: rgba(255, 255, 255, 0.95);
@@ -468,15 +472,25 @@
             padding: 3rem 2.5rem;
             box-shadow: 0 20px 40px -15px rgba(0, 113, 227, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
             text-align: center;
+            display: flex;
+            flex-direction: column;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
         .pricing-card:hover {
             transform: translateY(-2px);
             box-shadow: 0 30px 60px -15px rgba(0, 113, 227, 0.14), 0 8px 24px rgba(0, 0, 0, 0.06);
         }
+        .pricing-card--linux {
+            border-color: rgba(16, 185, 129, 0.28);
+            box-shadow: 0 20px 40px -15px rgba(16, 185, 129, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+        }
+        .pricing-card--linux:hover {
+            box-shadow: 0 30px 60px -15px rgba(16, 185, 129, 0.14), 0 8px 24px rgba(0, 0, 0, 0.06);
+        }
         .pricing-card-badge {
             display: inline-flex;
             align-items: center;
+            align-self: center;
             gap: 0.35rem;
             background: linear-gradient(135deg, #e0f2fe 0%, #dbeafe 100%);
             color: var(--accent-blue);
@@ -487,6 +501,10 @@
             text-transform: uppercase;
             letter-spacing: 0.04em;
             margin-bottom: 1rem;
+        }
+        .pricing-card-badge--linux {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            color: #047857;
         }
         .pricing-tier-title {
             font-size: 1.75rem;
@@ -520,6 +538,7 @@
             display: flex;
             flex-direction: column;
             gap: 1.1rem;
+            flex: 1;
         }
         .pricing-feature-item {
             display: flex;
@@ -553,6 +572,15 @@
         .pricing-cta-btn:hover {
             box-shadow: 0 6px 20px rgba(0, 113, 227, 0.4);
             transform: scale(1.01);
+        }
+        .pricing-cta-btn--linux {
+            background-color: var(--text-primary);
+            color: white;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.22);
+        }
+        .pricing-cta-btn--linux:hover {
+            background-color: #000;
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.3);
         }
         .pricing-guarantee {
             margin-top: 1.25rem;
@@ -661,6 +689,22 @@
             .pricing-price-box {
                 border-bottom-color: rgba(255, 255, 255, 0.1);
             }
+            .pricing-card--linux {
+                border-color: rgba(52, 211, 153, 0.3);
+            }
+            .pricing-card-badge--linux {
+                background: rgba(16, 185, 129, 0.22);
+                color: #34d399;
+            }
+            .pricing-cta-btn--linux {
+                background-color: #10b981;
+                color: #052e16;
+                box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+            }
+            .pricing-cta-btn--linux:hover {
+                background-color: #34d399;
+                box-shadow: 0 6px 20px rgba(52, 211, 153, 0.4);
+            }
             .spec-card {
                 background: rgba(15, 23, 42, 0.65);
                 border-color: rgba(255, 255, 255, 0.1);
@@ -730,6 +774,15 @@
             }
             .hero-actions { flex-direction: column; padding: 0 2rem; }
         }
+        @media (max-width: 860px) {
+            .pricing-card-wrapper {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+            }
+            .pricing-card {
+                padding: 2.25rem 1.75rem;
+            }
+        }
         @media (max-width: 768px) {
             .who-grid {
                 grid-template-columns: 1fr;
@@ -745,7 +798,7 @@
 
 <header>
     <div class="container header-content">
-        <div class="brand">ATBCmder <span class="version-pill">macOS Native</span></div>
+        <div class="brand">ATBCmder <span class="version-pill">macOS & Linux</span></div>
         <nav class="desktop-nav">
             <a href="#dual-panel">Double panneau</a>
             <a href="#universal-preview">Aperçu universel</a>
@@ -839,7 +892,7 @@
 <main>
     <!-- Hero -->
     <section class="hero container">
-        <div class="hero-banner">🚀 Conçu exclusivement pour macOS · Binaire universel : Apple Silicon (M1–M4) et Intel (x86_64) · Gestionnaire de fichiers pour les geeks</div>
+        <div class="hero-banner">🚀 Natif pour macOS (Apple Silicon & Intel) & Linux (x86_64 & arm64) · Gestionnaire à double panneau au clavier</div>
         <h1>Deux panneaux. Zéro clic.</h1>
         <h2>Reprenez le contrôle absolu du système de fichiers de votre Mac.</h2>
         <p>Dites adieu aux fenêtres Finder éparpillées et au glissement de souris sans fin. Alliant le flux de travail classique Commander entièrement au clavier avec le design moderne macOS Retina, orchestrez des dizaines de milliers de fichiers, lisez instantanément plus de 30 formats et synchronisez-vous sur des serveurs distants—tout cela sans quitter votre clavier.</p>
@@ -917,7 +970,7 @@
     <section id="dual-panel" class="theme-section">
         <div class="container">
             <h2>Colonnes doubles, zéro clic. Le flux purement clavier accélère les transferts de fichiers.</h2>
-            <p style="text-align: center; margin-bottom: 2rem;">Optimisé nativement pour les architectures Apple Silicon et Intel pour des performances ultra-fluides.</p>
+            <p style="text-align: center; margin-bottom: 2rem;">Optimisé nativement pour macOS (Apple Silicon & Intel) et Linux (x86_64 & arm64) pour des performances ultra-fluides.</p>
             
             <div class="hotspot-container">
                 <span class="badge-hotspot">[Tab] Commutateur de Mise au Point Instantané à Double Panneau</span>
@@ -1069,8 +1122,8 @@
     <!-- Theme 6: Pricing -->
     <section id="pricing" class="theme-section">
         <div class="container">
-            <h2>Un tarif unique et transparent. Aucun abonnement, jamais.</h2>
-            <p style="text-align: center; margin-bottom: 2rem;">Profitez d'un essai gratuit complet de 90 jours. Un achat unique lié à votre identifiant Apple pour une licence perpétuelle sur tous vos Mac.</p>
+            <h2>Tarif transparent. Achat unique sur macOS, bêta gratuite sur Linux.</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Profitez d'un essai gratuit sans restriction de 90 jours et d'une licence perpétuelle par achat unique sur macOS ; la version Linux est actuellement en bêta et entièrement gratuite pour la communauté.</p>
 
             <div class="pricing-card-wrapper">
                 <div class="pricing-card">
@@ -1078,7 +1131,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
                         <span>Licence perpétuelle</span>
                     </div>
-                    <div class="pricing-tier-title">ATBCmder Pro</div>
+                    <div class="pricing-tier-title">ATBCmder Pro (macOS)</div>
                     
                     <div class="pricing-price-box">
                         <div class="pricing-amount">7,99 €</div>
@@ -1114,25 +1167,67 @@
                         <span>Paiement sécurisé via Apple · Activation immédiate · Partage familial pris en charge</span>
                     </div>
                 </div>
+
+                <div class="pricing-card pricing-card--linux">
+                    <div class="pricing-card-badge pricing-card-badge--linux">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                        <span>Bêta · Gratuit pour la communauté</span>
+                    </div>
+                    <div class="pricing-tier-title">ATBCmder (Linux)</div>
+
+                    <div class="pricing-price-box">
+                        <div class="pricing-amount">Gratuit</div>
+                        <div class="pricing-sub">Gratuit pendant la bêta · Pour la communauté</div>
+                    </div>
+
+                    <ul class="pricing-features">
+                        <li class="pricing-feature-item">
+                            <svg class="pricing-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Accès complet aux fonctionnalités — Flux clavier à double panneau, aperçu universel, VFS distant (SFTP/SMB/Cloud) et outils système sans restriction</span>
+                        </li>
+                        <li class="pricing-feature-item">
+                            <svg class="pricing-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Support natif Wayland & X11 — Compilé nativement pour les distributions Linux x86_64 (amd64) et arm64 (aarch64)</span>
+                        </li>
+                        <li class="pricing-feature-item">
+                            <svg class="pricing-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Dépôts officiels & paquets portables — Installation via dépôts apt / dnf / zypper signés GPG, PKGBUILD Arch ou AppImage & .tar.gz sans root</span>
+                        </li>
+                        <li class="pricing-feature-item">
+                            <svg class="pricing-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Bêta portée par la communauté — Partagez vos retours et rapports de bogues sur GitHub pour façonner l'expérience Linux</span>
+                        </li>
+                    </ul>
+
+                    <a href="/guide/fr/download/#2-linux" class="btn-primary pricing-cta-btn pricing-cta-btn--linux">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        <span>Installer Linux Bêta (Gratuit)</span>
+                    </a>
+
+                    <div class="pricing-guarantee">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                        <span>Dépôts APT/RPM signés GPG · Vérifié SHA-256 & Ed25519 · Ouvert sur GitHub</span>
+                    </div>
+                </div>
             </div>
 
             <!-- Specs Matrix -->
             <div class="spec-matrix">
                 <div class="spec-card">
-                    <h3>Support natif à double architecture</h3>
-                    <p>Entièrement optimisé en natif pour Apple Silicon (M1–M4) et Intel x86_64.</p>
+                    <h3>Double architecture multiplateforme</h3>
+                    <p>Optimisé nativement pour macOS (Apple Silicon M1–M4 & Intel x86_64) et Linux (x86_64 & arm64/aarch64).</p>
                 </div>
                 <div class="spec-card">
-                    <h3>Compatibilité du système</h3>
-                    <p>Compatible avec macOS 12.0 (Monterey) jusqu'à macOS 15+ (Sequoia).</p>
+                    <h3>Compatibilité multiplateforme</h3>
+                    <p>macOS 12.0 (Monterey) à macOS 15+ (Sequoia), ainsi que Linux Wayland & X11 (Ubuntu, Debian, Fedora, RHEL, openSUSE, Arch).</p>
                 </div>
                 <div class="spec-card">
-                    <h3>Sécurité officielle Apple</h3>
-                    <p>La mise en bac à sable du Mac App Store, la notarisation par Apple et les mises à jour automatiques silencieuses en arrière-plan.</p>
+                    <h3>Distribution vérifiée et sécurité</h3>
+                    <p>Sandboxing Mac App Store et notarisation Apple sur macOS ; dépôts APT/RPM signés GPG et vérification SHA-256 / Ed25519 sur Linux.</p>
                 </div>
                 <div class="spec-card">
                     <h3>Schémas de touches de raccourci doubles</h3>
-                    <p>Passez facilement d'un Total Commander classique (F3–F10) aux dispositions de clavier natives de macOS (Cmd/Opt).</p>
+                    <p>Passez facilement du mode Total Commander classique (F3–F10) aux dispositions de clavier natives macOS / Linux.</p>
                 </div>
             </div>
         </div>

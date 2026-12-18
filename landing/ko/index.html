@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ATBCmder — 두 개의 패널. 클릭 제로. macOS용 고성능 듀얼 패널 파일 관리자</title>
-    <meta name="description" content="흩어진 Finder 창과 끝없는 마우스 드래그에 작별을 고하세요. 클래식한 Commander 키보드 우선 패러다임을 현대적인 macOS Retina 미학과 결합한 ATBCmder는 고속 파일 관리, 즉각적인 범용 미리보기, 원격 NAS 동기화를 바로 손끝에서 제공합니다.">
+    <title>ATBCmder — 두 개의 패널. 클릭 제로. macOS 및 Linux용 고성능 듀얼 패널 파일 관리자</title>
+    <meta name="description" content="흩어진 창과 끝없는 마우스 드래그에 작별을 고하세요. 클래식 Commander 키보드 우선 패러다임과 현대적인 네이티브 디자인을 macOS와 Linux에 결합해, 고속 파일 관리와 즉각적인 범용 미리보기, 원격 NAS 동기화를 손끝에서 제공합니다.">
     <link rel="canonical" href="https://cmder.aitobox.com/ko/">
-    <meta property="og:title" content="ATBCmder — 두 개의 패널. 클릭 제로. macOS용 고성능 듀얼 패널 파일 관리자">
-    <meta property="og:description" content="흩어진 Finder 창과 끝없는 마우스 드래그에 작별을 고하세요. 클래식한 Commander 키보드 우선 패러다임을 현대적인 macOS Retina 미학과 결합한 ATBCmder는 고속 파일 관리, 즉각적인 범용 미리보기, 원격 NAS 동기화를 바로 손끝에서 제공합니다.">
+    <meta property="og:title" content="ATBCmder — 두 개의 패널. 클릭 제로. macOS 및 Linux용 고성능 듀얼 패널 파일 관리자">
+    <meta property="og:description" content="흩어진 창과 끝없는 마우스 드래그에 작별을 고하세요. 클래식 Commander 키보드 우선 패러다임과 현대적인 네이티브 디자인을 macOS와 Linux에 결합해, 고속 파일 관리와 즉각적인 범용 미리보기, 원격 NAS 동기화를 손끝에서 제공합니다.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://cmder.aitobox.com/ko/">
     <meta property="og:image" content="https://cmder.aitobox.com/images/screenshots/dual_panel_list_and_thumbnails.webp">
@@ -456,8 +456,12 @@
 
         /* Pricing Section */
         .pricing-card-wrapper {
-            max-width: 680px;
+            max-width: 1020px;
             margin: 2.5rem auto 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 2rem;
+            align-items: stretch;
         }
         .pricing-card {
             background: rgba(255, 255, 255, 0.95);
@@ -468,15 +472,25 @@
             padding: 3rem 2.5rem;
             box-shadow: 0 20px 40px -15px rgba(0, 113, 227, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
             text-align: center;
+            display: flex;
+            flex-direction: column;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
         .pricing-card:hover {
             transform: translateY(-2px);
             box-shadow: 0 30px 60px -15px rgba(0, 113, 227, 0.14), 0 8px 24px rgba(0, 0, 0, 0.06);
         }
+        .pricing-card--linux {
+            border-color: rgba(16, 185, 129, 0.28);
+            box-shadow: 0 20px 40px -15px rgba(16, 185, 129, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+        }
+        .pricing-card--linux:hover {
+            box-shadow: 0 30px 60px -15px rgba(16, 185, 129, 0.14), 0 8px 24px rgba(0, 0, 0, 0.06);
+        }
         .pricing-card-badge {
             display: inline-flex;
             align-items: center;
+            align-self: center;
             gap: 0.35rem;
             background: linear-gradient(135deg, #e0f2fe 0%, #dbeafe 100%);
             color: var(--accent-blue);
@@ -487,6 +501,10 @@
             text-transform: uppercase;
             letter-spacing: 0.04em;
             margin-bottom: 1rem;
+        }
+        .pricing-card-badge--linux {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            color: #047857;
         }
         .pricing-tier-title {
             font-size: 1.75rem;
@@ -520,6 +538,7 @@
             display: flex;
             flex-direction: column;
             gap: 1.1rem;
+            flex: 1;
         }
         .pricing-feature-item {
             display: flex;
@@ -553,6 +572,15 @@
         .pricing-cta-btn:hover {
             box-shadow: 0 6px 20px rgba(0, 113, 227, 0.4);
             transform: scale(1.01);
+        }
+        .pricing-cta-btn--linux {
+            background-color: var(--text-primary);
+            color: white;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.22);
+        }
+        .pricing-cta-btn--linux:hover {
+            background-color: #000;
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.3);
         }
         .pricing-guarantee {
             margin-top: 1.25rem;
@@ -661,6 +689,22 @@
             .pricing-price-box {
                 border-bottom-color: rgba(255, 255, 255, 0.1);
             }
+            .pricing-card--linux {
+                border-color: rgba(52, 211, 153, 0.3);
+            }
+            .pricing-card-badge--linux {
+                background: rgba(16, 185, 129, 0.22);
+                color: #34d399;
+            }
+            .pricing-cta-btn--linux {
+                background-color: #10b981;
+                color: #052e16;
+                box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+            }
+            .pricing-cta-btn--linux:hover {
+                background-color: #34d399;
+                box-shadow: 0 6px 20px rgba(52, 211, 153, 0.4);
+            }
             .spec-card {
                 background: rgba(15, 23, 42, 0.65);
                 border-color: rgba(255, 255, 255, 0.1);
@@ -730,6 +774,15 @@
             }
             .hero-actions { flex-direction: column; padding: 0 2rem; }
         }
+        @media (max-width: 860px) {
+            .pricing-card-wrapper {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+            }
+            .pricing-card {
+                padding: 2.25rem 1.75rem;
+            }
+        }
         @media (max-width: 768px) {
             .who-grid {
                 grid-template-columns: 1fr;
@@ -745,7 +798,7 @@
 
 <header>
     <div class="container header-content">
-        <div class="brand">ATBCmder <span class="version-pill">macOS Native</span></div>
+        <div class="brand">ATBCmder <span class="version-pill">macOS & Linux</span></div>
         <nav class="desktop-nav">
             <a href="#dual-panel">듀얼 패널</a>
             <a href="#universal-preview">범용 미리보기</a>
@@ -839,7 +892,7 @@
 <main>
     <!-- Hero -->
     <section class="hero container">
-        <div class="hero-banner">🚀 macOS 전용 제작 · 유니버설 바이너리: Apple Silicon (M1–M4) & Intel (x86_64) · 기크 효율 파일 관리자</div>
+        <div class="hero-banner">🚀 macOS (Apple Silicon & Intel) 및 Linux (x86_64 & arm64) 네이티브 지원 · 듀얼 패널 키보드 파일 관리자</div>
         <h1>두 개의 패널. 마우스는 필요 없습니다.</h1>
         <h2>Mac 파일 시스템의 완전한 통제권을 되찾으세요.</h2>
         <p>흩어진 Finder 창과 끝없는 마우스 드래그에 작별을 고하세요. 고전적인 Commander 전체 키보드 작업 흐름을 현대적인 macOS Retina 디자인과 결합하여 수만 개의 파일을 조율하고, 30가지 이상의 형식을 즉시 읽으며, 원격 서버 간 동기화까지—모두 키보드를 떠나지 않고 수행할 수 있습니다.</p>
@@ -917,7 +970,7 @@
     <section id="dual-panel" class="theme-section">
         <div class="container">
             <h2>이중 열, 클릭 없음. 순수 키보드 흐름이 파일 전송을 가속화합니다.</h2>
-            <p style="text-align: center; margin-bottom: 2rem;">초고속 성능을 위해 Apple Silicon과 인텔 아키텍처에 네이티브로 최적화되었습니다.</p>
+            <p style="text-align: center; margin-bottom: 2rem;">macOS(Apple Silicon & Intel)와 Linux(x86_64 & arm64)에 네이티브로 최적화되어 극강의 부드러운 성능을 제공합니다.</p>
             
             <div class="hotspot-container">
                 <span class="badge-hotspot">[탭] 즉시 듀얼 패널 포커스 전환</span>
@@ -1069,8 +1122,8 @@
     <!-- Theme 6: Pricing -->
     <section id="pricing" class="theme-section">
         <div class="container">
-            <h2>명확한 1회성 영구 구매. 반복 구독 없는 완벽한 소프트웨어.</h2>
-            <p style="text-align: center; margin-bottom: 2rem;">모든 기능을 제한 없이 90일간 무료로 체험하세요. 한 번 구매로 Apple 계정에 영구 라이선스가 귀속되어 여러 대의 Mac에서 자유롭게 사용 가능합니다.</p>
+            <h2>투명한 가격 정책. macOS는 1회 영구 구매, Linux Beta는 커뮤니티 무료 제공.</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">macOS에서는 90일 무제한 무료 체험 후 1회 구매로 평생 라이선스를 소장하세요. Linux 버전은 현재 Beta 기간으로 커뮤니티 환원을 위해 완전 무료로 제공됩니다.</p>
 
             <div class="pricing-card-wrapper">
                 <div class="pricing-card">
@@ -1078,7 +1131,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
                         <span>평생 소장 라이선스</span>
                     </div>
-                    <div class="pricing-tier-title">ATBCmder Pro</div>
+                    <div class="pricing-tier-title">ATBCmder Pro (macOS)</div>
                     
                     <div class="pricing-price-box">
                         <div class="pricing-amount">₩11,000</div>
@@ -1114,25 +1167,67 @@
                         <span>Apple 공식 보안 결제 · 즉각 활성화 · 가족 공유 지원</span>
                     </div>
                 </div>
+
+                <div class="pricing-card pricing-card--linux">
+                    <div class="pricing-card-badge pricing-card-badge--linux">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                        <span>Beta · 커뮤니티 무료</span>
+                    </div>
+                    <div class="pricing-tier-title">ATBCmder (Linux)</div>
+
+                    <div class="pricing-price-box">
+                        <div class="pricing-amount">무료</div>
+                        <div class="pricing-sub">Beta 기간 무료 · 오픈소스 커뮤니티 환원</div>
+                    </div>
+
+                    <ul class="pricing-features">
+                        <li class="pricing-feature-item">
+                            <svg class="pricing-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>모든 기능 무료 개방 — 듀얼 패널 키보드 워크플로우, 범용 미리보기, 원격 VFS(SFTP/SMB/클라우드), 시스템 도구를 결제 장벽 없이 사용</span>
+                        </li>
+                        <li class="pricing-feature-item">
+                            <svg class="pricing-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>네이티브 Wayland & X11 지원 — x86_64(amd64) 및 arm64(aarch64) Linux 배포판용으로 네이티브 빌드</span>
+                        </li>
+                        <li class="pricing-feature-item">
+                            <svg class="pricing-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>공식 저장소 및 포터블 빌드 — GPG 서명 apt / dnf / zypper 저장소, Arch PKGBUILD 또는 root 없는 AppImage & .tar.gz 지원</span>
+                        </li>
+                        <li class="pricing-feature-item">
+                            <svg class="pricing-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>커뮤니티 중심 Beta — GitHub에서 피드백과 버그 리포트를 공유해 Linux 경험을 함께 완성해 나가세요</span>
+                        </li>
+                    </ul>
+
+                    <a href="/guide/ko/download/#2-linux" class="btn-primary pricing-cta-btn pricing-cta-btn--linux">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        <span>Linux Beta 무료 설치</span>
+                    </a>
+
+                    <div class="pricing-guarantee">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                        <span>GPG 서명 APT/RPM 저장소 · SHA-256 & Ed25519 검증 · GitHub 공개</span>
+                    </div>
+                </div>
             </div>
 
             <!-- Specs Matrix -->
             <div class="spec-matrix">
                 <div class="spec-card">
-                    <h3>듀얼 아키텍처 네이티브 지원</h3>
-                    <p>Apple Silicon(M1–M4)과 Intel x86_64에 대해 완전히 최적화됨.</p>
+                    <h3>크로스 플랫폼 듀얼 아키텍처</h3>
+                    <p>macOS(Apple Silicon M1–M4 및 Intel x86_64)와 Linux(x86_64 및 arm64/aarch64)에 완벽히 네이티브 최적화되었습니다.</p>
                 </div>
                 <div class="spec-card">
-                    <h3>시스템 호환성</h3>
-                    <p>macOS 12.0(몬테레이)부터 macOS 15+(세쿼이아)까지 호환됩니다.</p>
+                    <h3>크로스 플랫폼 호환성</h3>
+                    <p>macOS 12.0(Monterey)~15+(Sequoia) 및 Linux Wayland & X11(Ubuntu, Debian, Fedora, RHEL, openSUSE, Arch)을 지원합니다.</p>
                 </div>
                 <div class="spec-card">
-                    <h3>공식 애플 보안</h3>
-                    <p>Mac App Store 샌드박싱, Apple 인증, 자동 무음 백그라운드 업데이트.</p>
+                    <h3>검증된 배포 및 보안</h3>
+                    <p>macOS는 Mac App Store 샌드박싱과 Apple 공증을, Linux는 GPG 서명된 APT/RPM 저장소와 SHA-256 / Ed25519 검증을 제공합니다.</p>
                 </div>
                 <div class="spec-card">
                     <h3>듀얼 핫키 스킴</h3>
-                    <p>클래식 토탈 커맨더(F3–F10)와 macOS 기본(Cmd/Opt) 키보드 레이아웃 간을 원활하게 전환하세요.</p>
+                    <p>클래식 토탈 커맨더(F3–F10)와 네이티브 macOS / Linux 데스크톱 키보드 레이아웃 간을 매끄럽게 전환하세요.</p>
                 </div>
             </div>
         </div>
