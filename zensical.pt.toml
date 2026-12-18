@@ -32,6 +32,7 @@ nav = [
   { "Capítulo 9: Referência mestre de atalhos de teclado" = "keyboard_shortcuts.md" },
   { "Capítulo 10: Receitas práticas e solução de problemas" = "faq_howtos.md" },
   { "Capítulo 11: Download e instalação" = "download.md" },
+  { "Notas de versão" = "release_notes.md" },
   { "Política de privacidade" = "privacy_policy.md" }
 ]
 

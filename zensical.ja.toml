@@ -32,6 +32,7 @@ nav = [
   { "第9章：マスターキーボードショートカット一覧" = "keyboard_shortcuts.md" },
   { "第10章：実践レシピとトラブルシューティング" = "faq_howtos.md" },
   { "第11章：ダウンロードとインストール" = "download.md" },
+  { "リリースノート" = "release_notes.md" },
   { "プライバシーポリシー" = "privacy_policy.md" }
 ]
 

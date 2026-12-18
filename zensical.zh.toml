@@ -32,6 +32,7 @@ nav = [
   { "第 9 章：终极快捷键全书" = "keyboard_shortcuts.md" },
   { "第 10 章：实战场景解决方案与故障排查" = "faq_howtos.md" },
   { "第 11 章：软件下载与安装指南" = "download.md" },
+  { "版本更新日志" = "release_notes.md" },
   { "隐私政策" = "privacy_policy.md" }
 ]
 

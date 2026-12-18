@@ -2,7 +2,7 @@
 
 [![macOS](https://img.shields.io/badge/platform-macOS%2012%2B-blue.svg)](download.md)
 [![Architecture](https://img.shields.io/badge/arch-ARM64%20%7C%20x86__64-blue.svg)](download.md)
-[![Release](https://img.shields.io/badge/release-latest-green.svg)](download.md)
+[![Release](https://img.shields.io/badge/release-latest-green.svg)](release_notes.md)
 [![Privacy](https://img.shields.io/badge/telemetry-零資料收集-brightgreen.svg)](privacy_policy.md)
 
 <div align="center">
@@ -180,6 +180,10 @@ ATBCmder 專為在現代 macOS 上重塑純正 Commander 體驗而生，無需�
 
 ### 📥 [第 11 章：下載與安裝指引](download.md)
 涵蓋 macOS 12.0+ Monterey 至 Sequoia 的完整安裝指引。Mac App Store 商店版自 v3.2.0 起預設提供 Apple Silicon (`arm64`) 版本（要求 macOS 13.0+）；同時提供獨立的 `arm64` 與 `x86_64`（Intel）DMG 安裝包（支援 macOS 12.0+）。
+
+
+### 📋 [版本更新日誌](release_notes.md)
+完整記錄 ATBCmder 歷代版本的更新軌跡，涵蓋新增功能、效能最佳化、跨平台支援與問題修復詳情。
 
 ---
 

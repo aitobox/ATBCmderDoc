@@ -32,6 +32,7 @@ nav = [
   { "Capitolo 9: Guida rapida alle scorciatoie da tastiera" = "keyboard_shortcuts.md" },
   { "Capitolo 10: Ricette pratiche e risoluzione dei problemi" = "faq_howtos.md" },
   { "Capitolo 11: Download e installazione" = "download.md" },
+  { "Note sulla versione" = "release_notes.md" },
   { "Informativa sulla privacy" = "privacy_policy.md" }
 ]
 

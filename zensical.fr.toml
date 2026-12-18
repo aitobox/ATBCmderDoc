@@ -32,6 +32,7 @@ nav = [
   { "Chapitre 9: Répertoire principal des raccourcis clavier" = "keyboard_shortcuts.md" },
   { "Chapitre 10: Recettes pratiques et dépannage" = "faq_howtos.md" },
   { "Chapitre 11: Téléchargement et installation" = "download.md" },
+  { "Notes de version" = "release_notes.md" },
   { "Politique de confidentialité" = "privacy_policy.md" }
 ]
 

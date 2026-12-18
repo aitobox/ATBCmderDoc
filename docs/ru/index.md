@@ -2,7 +2,7 @@
 
 [![macOS](https://img.shields.io/badge/platform-macOS%2012%2B-blue.svg)](download.md) 
 [![Architecture](https://img.shields.io/badge/arch-ARM64%20%7C%20x86__64-blue.svg)](download.md) 
-[![Release](https://img.shields.io/badge/release-latest-green.svg)](download.md) 
+[![Release](https://img.shields.io/badge/release-latest-green.svg)](release_notes.md) 
 [![Privacy](https://img.shields.io/badge/telemetry-zero%20tracking-brightgreen.svg)](privacy_policy.md) 
 
 <div align="center">
@@ -190,6 +190,11 @@ ATBCmder был создан, чтобы привнести аутентичны
 ### 📥 [Глава 11: Скачивание и установка](download.md)
 
 Варианты установки для macOS 12.0+ Monterey и вплоть до Sequoia. Начиная с v3.2.0, версия для Mac App Store ориентирована на Apple Silicon (`arm64`) с macOS 13.0+, а отдельные нативные автономные установщики `arm64` и `x86_64` (Intel) DMG поддерживают macOS 12.0+.
+
+
+### 📋 [Примечания к выпуску](release_notes.md)
+
+Полная хронологическая история изменений всех выпусков ATBCmder: новые функции, оптимизация производительности, поддержка платформ и исправления ошибок.
 
 ---
 

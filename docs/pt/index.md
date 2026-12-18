@@ -2,7 +2,7 @@
 
 [![macOS](https://img.shields.io/badge/platform-macOS%2012%2B-blue.svg)](download.md) 
 [![Architecture](https://img.shields.io/badge/arch-ARM64%20%7C%20x86__64-blue.svg)](download.md) 
-[![Release](https://img.shields.io/badge/release-latest-green.svg)](download.md) 
+[![Release](https://img.shields.io/badge/release-latest-green.svg)](release_notes.md) 
 [![Privacy](https://img.shields.io/badge/telemetry-zero%20tracking-brightgreen.svg)](privacy_policy.md) 
 
 <div align="center">
@@ -190,6 +190,11 @@ Orientações práticas e passo a passo para tarefas comuns do mundo real: sincr
 ### 📥 [Capítulo 11: Download e instalação](download.md)
 
 Opções de instalação para macOS 12.0+ Monterey até Sequoia. A partir da v3.2.0, a edição da Mac App Store é destinada a Apple Silicon (`arm64`) no macOS 13.0+, enquanto instaladores DMG independentes separados `arm64` e `x86_64` (Intel) oferecem suporte ao macOS 12.0+.
+
+
+### 📋 [Notas de versão](release_notes.md)
+
+Registro cronológico completo de todas as versões do ATBCmder: novos recursos, otimizações de desempenho, suporte a plataformas e correções de bugs.
 
 ---
 

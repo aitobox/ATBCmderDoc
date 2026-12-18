@@ -32,6 +32,7 @@ nav = [
   { "Kapitel 9: Tastaturkurzbefehle-Referenz" = "keyboard_shortcuts.md" },
   { "Kapitel 10: Praxislösungen & Fehlerbehebung" = "faq_howtos.md" },
   { "Kapitel 11: Download & Installation" = "download.md" },
+  { "Versionshinweise" = "release_notes.md" },
   { "Datenschutzerklärung" = "privacy_policy.md" }
 ]
 

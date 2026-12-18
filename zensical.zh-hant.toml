@@ -32,6 +32,7 @@ nav = [
   { "第 9 章：終極快速鍵全書" = "keyboard_shortcuts.md" },
   { "第 10 章：實戰場景解決方案與疑難排解" = "faq_howtos.md" },
   { "第 11 章：軟體下載與安裝指南" = "download.md" },
+  { "版本更新日誌" = "release_notes.md" },
   { "隱私政策" = "privacy_policy.md" }
 ]
 
