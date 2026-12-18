@@ -1,5 +1,11 @@
 # Release Notes
 
+## 3.6.0 (2026-12-18)
+
+- Unified Cross-Platform Release Filenames: Standardized all macOS and Linux release package filenames under the `ATBCmder-<ver>-<os>-<arch>` convention for clearer downloads and consistent updater matching
+- System Cleaner & Docs Deployment Hardening: Increased `lsof` open-handle probe timeouts in System Cleaner for heavy-load reliability and updated user guide docs; eliminated artifact index races and rerun name collisions in the `deploy-pages` CI workflow
+- Test Suite Isolation & Stability: Reset stuck Qt keyboard modifiers between tests in `conftest`, ensured archive VFS tests wait for `FileSystemModel` load completion, and excluded `docs/guide` from code hygiene checks
+
 ## 3.5.1 (2026-12-18)
 
 - Standardized Linux Packaging, ARM64 DEB/RPM & Automated Repos: Unified release package naming across platforms, added Linux ARM64 `.deb` and `.rpm` packages, automated GPG-signed APT/RPM repository publishing and AUR updates, and aligned in-app updater asset matching

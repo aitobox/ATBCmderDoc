@@ -1,5 +1,11 @@
 # Versionshinweise
 
+## 3.6.0 (18.12.2026)
+
+- Einheitliche plattformübergreifende Release-Dateinamen: Alle macOS- und Linux-Release-Paketnamen nach dem Schema `ATBCmder-<ver>-<os>-<arch>` vereinheitlicht, für übersichtlichere Downloads und konsistente Updater-Zuordnung
+- Härtung von Systembereinigung & Dokumentations-Deployment: Timeout der `lsof`-Prüfung auf offene Dateihandles in der Systembereinigung für höhere Zuverlässigkeit unter hoher Last verlängert und Benutzerhandbuch aktualisiert; Artefakt-Index-Wettläufe sowie Namenskollisionen bei Neustarts im `deploy-pages`-CI-Workflow beseitigt
+- Isolation & Stabilität der Test-Suite: Hängengebliebene Qt-Tastaturmodifikatoren zwischen Tests in `conftest` zurückgesetzt, sichergestellt, dass Archiv-VFS-Tests auf den Abschluss des `FileSystemModel`-Ladevorgangs warten, und `docs/guide` von Code-Hygiene-Prüfungen ausgeschlossen
+
 ## 3.5.1 (18.12.2026)
 
 - Standardisierte Linux-Paketierung, ARM64-DEB/RPM & automatisierte Repos: Plattformübergreifende Benennung der Release-Pakete vereinheitlicht, Linux-ARM64-`.deb`- und `.rpm`-Pakete ergänzt, Veröffentlichung GPG-signierter APT/RPM-Repositories sowie AUR-Updates automatisiert und die Asset-Zuordnung des In-App-Updaters angeglichen

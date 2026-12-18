@@ -1,5 +1,11 @@
 # Notas de versão
 
+## 3.6.0 (18/12/2026)
+
+- Nomes de arquivos de lançamento multiplataforma unificados: Padronizados todos os nomes de pacotes de lançamento do macOS e Linux sob a convenção `ATBCmder-<ver>-<os>-<arch>` para downloads mais claros e correspondência consistente no atualizador
+- Reforço do Limpador do Sistema e implantação da documentação: Aumentado o tempo limite das sondagens `lsof` de manipuladores abertos no Limpador do Sistema para maior confiabilidade sob alta carga e atualizado o guia do usuário; eliminadas condições de corrida no índice de artefatos e colisões de nomes em reexecuções no fluxo CI `deploy-pages`
+- Isolamento e estabilidade da suíte de testes: Redefinidos modificadores de teclado Qt presos entre testes em `conftest`, garantido que os testes de VFS de arquivos compactados aguardem a conclusão do carregamento do `FileSystemModel` e excluído `docs/guide` das verificações de higiene de código
+
 ## 3.5.1 (18/12/2026)
 
 - Empacotamento Linux padronizado, DEB/RPM ARM64 e repositórios automatizados: Nomenclatura de pacotes de lançamento unificada entre plataformas, adicionados pacotes `.deb` e `.rpm` para Linux ARM64, automatizadas a publicação de repositórios APT/RPM assinados com GPG e as atualizações no AUR, além do alinhamento da correspondência de artefatos no atualizador integrado
