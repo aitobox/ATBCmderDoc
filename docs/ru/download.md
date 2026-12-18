@@ -126,21 +126,21 @@ ATBCmder нативно работает в **Wayland** и **X11** (`QT_QPA_PLAT
 
 *(Узнать архитектуру можно командой `uname -m`: `x86_64` соответствует `amd64` / `x86_64`; `aarch64` соответствует `arm64` / `aarch64`.)*
 
-1. **Локальный `.deb`-пакет для Debian / Ubuntu** (`amd64` или `arm64`):
+1. **Локальный `.deb`-пакет для Debian / Ubuntu** (`x86_64` или `arm64`):
    ```bash
    sudo apt update
-   sudo apt install ./atbcmder_<version>_amd64.deb    # или _arm64.deb на ARM64
+   sudo apt install ./ATBCmder-<version>-linux-x86_64.deb    # или -linux-arm64.deb на ARM64
    ```
-   Устанавливается в `/opt/atbcmder`, добавляет команду `/usr/bin/atbcmder` и регистрирует ярлык рабочего стола.
+   Устанавливает пакет `atbcmder` в `/opt/atbcmder`, добавляет команду `/usr/bin/atbcmder` и регистрирует ярлык рабочего стола.
 
-2. **Локальный `.rpm`-пакет для Fedora / RHEL / openSUSE** (`x86_64` или `aarch64`):
+2. **Локальный `.rpm`-пакет для Fedora / RHEL / openSUSE** (`x86_64` или `arm64`):
    ```bash
    # Fedora / RHEL / Rocky / AlmaLinux
-   sudo dnf install ./atbcmder-<version>-1.x86_64.rpm    # или .aarch64.rpm на ARM64
+   sudo dnf install ./ATBCmder-<version>-linux-x86_64.rpm    # или -linux-arm64.rpm на ARM64
 
    # openSUSE (сначала импортируйте GPG-ключ для проверки подписанного RPM)
    sudo rpm --import https://aitobox.github.io/ATBCmder/atbcmder.asc
-   sudo zypper install ./atbcmder-<version>-1.x86_64.rpm
+   sudo zypper install ./ATBCmder-<version>-linux-x86_64.rpm    # или -linux-arm64.rpm на ARM64
    ```
    *Совет: Используйте `dnf` или `zypper` вместо прямого `rpm -i`, чтобы общие зависимости рабочего стола (`libxcb-cursor`, `mesa-libGL` и др.) разрешались автоматически.*
 
@@ -173,7 +173,7 @@ ATBCmder нативно работает в **Wayland** и **X11** (`QT_QPA_PLAT
 
 ## 3. Руководство по именованию релизных пакетов
 
-Кроссплатформенные установщики и портативные архивы используют схему **`ATBCmder-<version>-<platform>-<arch>.<ext>`**, тогда как нативные пакеты `.deb` и `.rpm` следуют стандартным соглашениям Debian (`<name>_<version>_<arch>.deb`) и RPM (`<name>-<version>-<rel>.<arch>.rpm`), чтобы пакетные менеджеры распознавали их нативно.
+Все загружаемые релизные пакеты для macOS и Linux следуют единой схеме **`ATBCmder-<version>-<platform>-<arch>.<ext>`** (при этом во внутренних метаданных Debian/RPM по-прежнему используется имя пакета `atbcmder`, поэтому команды вроде `sudo apt install atbcmder` и `sudo dnf install atbcmder` остаются без изменений).
 
 | Имя файла на GitHub Releases | Платформа | Архитектура | Формат / Назначение |
 |---|---|---|---|
@@ -184,13 +184,13 @@ ATBCmder нативно работает в **Wayland** и **X11** (`QT_QPA_PLAT
 | `ATBCmder-<ver>-linux-x86_64.AppImage` | Linux | `x86_64` | Портативный однофайловый AppImage |
 | `ATBCmder-<ver>-linux-x86_64.tar.gz` | Linux | `x86_64` | Портативный архив формата «распакуй и запускай» |
 | `ATBCmder-<ver>-linux-arm64.tar.gz` | Linux | `arm64` / `aarch64` | Портативный архив формата «распакуй и запускай» |
-| `atbcmder_<ver>_amd64.deb` | Debian / Ubuntu | `x86_64` (`amd64`) | Нативный `.deb`-пакет |
-| `atbcmder_<ver>_arm64.deb` | Debian / Ubuntu | `arm64` (`aarch64`) | Нативный `.deb`-пакет |
-| `atbcmder-<ver>-1.x86_64.rpm` | Fedora / RHEL / openSUSE | `x86_64` | Нативный `.rpm`-пакет |
-| `atbcmder-<ver>-1.aarch64.rpm` | Fedora / RHEL / openSUSE | `arm64` (`aarch64`) | Нативный `.rpm`-пакет |
+| `ATBCmder-<ver>-linux-x86_64.deb` | Debian / Ubuntu | `x86_64` (`amd64`) | Нативный `.deb`-пакет (имя пакета: `atbcmder`) |
+| `ATBCmder-<ver>-linux-arm64.deb` | Debian / Ubuntu | `arm64` (`aarch64`) | Нативный `.deb`-пакет (имя пакета: `atbcmder`) |
+| `ATBCmder-<ver>-linux-x86_64.rpm` | Fedora / RHEL / openSUSE | `x86_64` | Нативный `.rpm`-пакет (имя пакета: `atbcmder`) |
+| `ATBCmder-<ver>-linux-arm64.rpm` | Fedora / RHEL / openSUSE | `arm64` (`aarch64`) | Нативный `.rpm`-пакет (имя пакета: `atbcmder`) |
 | `PKGBUILD`, `.SRCINFO` | Arch Linux | `x86_64` | Рецепт сборки AUR / `makepkg` (использует `linux-x86_64.tar.gz`) |
 | `*.sha256`, `*.sig`, `checksums.txt`, `latest.json` | Все | Все | Контрольные суммы целостности, подписи Ed25519 и манифест обновления |
 | `Packages`, `Packages.gz`, `Release`, `Release.gpg`, `InRelease`, `atbcmder.gpg`, `atbcmder.asc` | Linux (APT) | `amd64`, `arm64` | Метаданные плоского APT-репозитория с GPG-подписью (используются `apt` автоматически; при ручной загрузке можно игнорировать) |
 
 > [!NOTE]
-> **В более ранних выпусках (`3.5.0` и старше)** в именах файлов macOS DMG/PKG и Linux AppImage отсутствовал токен `-macos-` / `-linux-` (например, `ATBCmder-3.5.0-arm64.dmg` и `ATBCmder-3.5.0-x86_64.AppImage`), а для Linux `arm64` выпускался только архив `tar.gz`. Встроенная система обновлений ATBCmder принимает как старые, так и стандартизированные имена файлов.
+> **В более ранних выпусках (`3.5.0` / `3.5.1` и старше)** использовались старые имена файлов, такие как `ATBCmder-3.5.0-arm64.dmg`, `ATBCmder-3.5.0-x86_64.AppImage`, `atbcmder_<ver>_amd64.deb` / `_arm64.deb` и `atbcmder-<ver>-1.x86_64.rpm` / `.aarch64.rpm`. Встроенная система обновлений ATBCmder принимает как старые, так и унифицированные имена файлов.

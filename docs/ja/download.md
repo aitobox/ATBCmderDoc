@@ -126,21 +126,21 @@ GPG 署名付きの公式リポジトリからインストールすると、デ�
 
 *（`uname -m` でアーキテクチャを確認できます：`x86_64` は `amd64` / `x86_64` に、`aarch64` は `arm64` / `aarch64` に対応します。）*
 
-1. **Debian / Ubuntu ローカル `.deb` パッケージ**（`amd64` または `arm64`）：
+1. **Debian / Ubuntu ローカル `.deb` パッケージ**（`x86_64` または `arm64`）：
    ```bash
    sudo apt update
-   sudo apt install ./atbcmder_<version>_amd64.deb    # ARM64 の場合は _arm64.deb
+   sudo apt install ./ATBCmder-<version>-linux-x86_64.deb    # ARM64 の場合は -linux-arm64.deb
    ```
-   `/opt/atbcmder` にインストールされ、`/usr/bin/atbcmder` にコマンドを公開し、デスクトップランチャーアイコンを登録します。
+   パッケージ `atbcmder` が `/opt/atbcmder` にインストールされ、`/usr/bin/atbcmder` にコマンドを公開し、デスクトップランチャーアイコンを登録します。
 
-2. **Fedora / RHEL / openSUSE ローカル `.rpm` パッケージ**（`x86_64` または `aarch64`）：
+2. **Fedora / RHEL / openSUSE ローカル `.rpm` パッケージ**（`x86_64` または `arm64`）：
    ```bash
    # Fedora / RHEL / Rocky / AlmaLinux
-   sudo dnf install ./atbcmder-<version>-1.x86_64.rpm    # ARM64 の場合は .aarch64.rpm
+   sudo dnf install ./ATBCmder-<version>-linux-x86_64.rpm    # ARM64 の場合は -linux-arm64.rpm
 
    # openSUSE（署名付き RPM の検証のため先に GPG 鍵をインポート）
    sudo rpm --import https://aitobox.github.io/ATBCmder/atbcmder.asc
-   sudo zypper install ./atbcmder-<version>-1.x86_64.rpm
+   sudo zypper install ./ATBCmder-<version>-linux-x86_64.rpm    # ARM64 の場合は -linux-arm64.rpm
    ```
    *ヒント：`libxcb-cursor` や `mesa-libGL` などの共有デスクトップ依存関係が自動解決されるよう、生の `rpm -i` ではなく `dnf` または `zypper` の使用をおすすめします。*
 
@@ -173,7 +173,7 @@ GPG 署名付きの公式リポジトリからインストールすると、デ�
 
 ## 3. リリースパッケージ命名ガイド
 
-クロスプラットフォームのインストーラーおよびポータブルアーカイブは **`ATBCmder-<version>-<platform>-<arch>.<ext>`** の命名規則に従います。一方でネイティブの `.deb` と `.rpm` パッケージは、パッケージマネージャーがそのまま認識できるよう標準の Debian（`<name>_<version>_<arch>.deb`）および RPM（`<name>-<version>-<rel>.<arch>.rpm`）の命名規則に従います。
+macOS および Linux 向けにダウンロード可能なすべてのリリースパッケージは、統一された **`ATBCmder-<version>-<platform>-<arch>.<ext>`** の命名規則に従います（Debian/RPM の内部メタデータでは引き続きパッケージ名 `atbcmder` が使用されるため、`sudo apt install atbcmder` や `sudo dnf install atbcmder` などのコマンドは変わりません）。
 
 | GitHub Releases 上のファイル名 | プラットフォーム | アーキテクチャ | 形式 / 用途 |
 |---|---|---|---|
@@ -184,13 +184,13 @@ GPG 署名付きの公式リポジトリからインストールすると、デ�
 | `ATBCmder-<ver>-linux-x86_64.AppImage` | Linux | `x86_64` | 単一ファイルのポータブル AppImage |
 | `ATBCmder-<ver>-linux-x86_64.tar.gz` | Linux | `x86_64` | 展開してすぐ使えるポータブルアーカイブ |
 | `ATBCmder-<ver>-linux-arm64.tar.gz` | Linux | `arm64` / `aarch64` | 展開してすぐ使えるポータブルアーカイブ |
-| `atbcmder_<ver>_amd64.deb` | Debian / Ubuntu | `x86_64` (`amd64`) | ネイティブ `.deb` パッケージ |
-| `atbcmder_<ver>_arm64.deb` | Debian / Ubuntu | `arm64` (`aarch64`) | ネイティブ `.deb` パッケージ |
-| `atbcmder-<ver>-1.x86_64.rpm` | Fedora / RHEL / openSUSE | `x86_64` | ネイティブ `.rpm` パッケージ |
-| `atbcmder-<ver>-1.aarch64.rpm` | Fedora / RHEL / openSUSE | `arm64` (`aarch64`) | ネイティブ `.rpm` パッケージ |
+| `ATBCmder-<ver>-linux-x86_64.deb` | Debian / Ubuntu | `x86_64` (`amd64`) | ネイティブ `.deb` パッケージ（パッケージ名：`atbcmder`） |
+| `ATBCmder-<ver>-linux-arm64.deb` | Debian / Ubuntu | `arm64` (`aarch64`) | ネイティブ `.deb` パッケージ（パッケージ名：`atbcmder`） |
+| `ATBCmder-<ver>-linux-x86_64.rpm` | Fedora / RHEL / openSUSE | `x86_64` | ネイティブ `.rpm` パッケージ（パッケージ名：`atbcmder`） |
+| `ATBCmder-<ver>-linux-arm64.rpm` | Fedora / RHEL / openSUSE | `arm64` (`aarch64`) | ネイティブ `.rpm` パッケージ（パッケージ名：`atbcmder`） |
 | `PKGBUILD`, `.SRCINFO` | Arch Linux | `x86_64` | AUR / `makepkg` ビルドレシピ（`linux-x86_64.tar.gz` を使用） |
 | `*.sha256`, `*.sig`, `checksums.txt`, `latest.json` | すべて | すべて | 整合性チェックサム、Ed25519 署名、およびアップデーターマニフェスト |
 | `Packages`, `Packages.gz`, `Release`, `Release.gpg`, `InRelease`, `atbcmder.gpg`, `atbcmder.asc` | Linux (APT) | `amd64`, `arm64` | GPG 署名済みフラット APT リポジトリメタデータ（`apt` が自動使用するため、手動ダウンロード時は無視して構いません） |
 
 > [!NOTE]
-> **旧リリース（`3.5.0` 以前）** では macOS DMG/PKG および Linux AppImage のファイル名に `-macos-` / `-linux-` トークンが含まれておらず（例：`ATBCmder-3.5.0-arm64.dmg` や `ATBCmder-3.5.0-x86_64.AppImage`）、Linux `arm64` 向けには `tar.gz` のみが提供されていました。ATBCmder の内蔵アップデーターは旧形式と標準形式の両方のファイル名に対応しています。
+> **旧リリース（`3.5.0` / `3.5.1` 以前）** では、`ATBCmder-3.5.0-arm64.dmg`、`ATBCmder-3.5.0-x86_64.AppImage`、`atbcmder_<ver>_amd64.deb` / `_arm64.deb`、`atbcmder-<ver>-1.x86_64.rpm` / `.aarch64.rpm` のような旧形式のファイル名が使用されていました。ATBCmder の内蔵アップデーターは旧形式と統一形式の両方のファイル名に対応しています。

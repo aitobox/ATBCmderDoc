@@ -126,21 +126,21 @@ ATBCmder 原生支持 **Wayland** 与 **X11**（`QT_QPA_PLATFORM` 默认为 `way
 
 *（可通过 `uname -m` 查看本机架构：`x86_64` 对应 `amd64` / `x86_64`；`aarch64` 对应 `arm64` / `aarch64`。）*
 
-1. **Debian / Ubuntu 本地 `.deb` 安装包**（`amd64` 或 `arm64`）：
+1. **Debian / Ubuntu 本地 `.deb` 安装包**（`x86_64` 或 `arm64`）：
    ```bash
    sudo apt update
-   sudo apt install ./atbcmder_<version>_amd64.deb    # ARM64 请使用 _arm64.deb
+   sudo apt install ./ATBCmder-<version>-linux-x86_64.deb    # ARM64 请使用 -linux-arm64.deb
    ```
-   安装路径为 `/opt/atbcmder`，并在 `/usr/bin/atbcmder` 创建命令入口与桌面应用启动器图标。
+   将软件包 `atbcmder` 安装至 `/opt/atbcmder`，并在 `/usr/bin/atbcmder` 创建命令入口与桌面应用启动器图标。
 
-2. **Fedora / RHEL / openSUSE 本地 `.rpm` 安装包**（`x86_64` 或 `aarch64`）：
+2. **Fedora / RHEL / openSUSE 本地 `.rpm` 安装包**（`x86_64` 或 `arm64`）：
    ```bash
    # Fedora / RHEL / Rocky / AlmaLinux
-   sudo dnf install ./atbcmder-<version>-1.x86_64.rpm    # ARM64 请使用 .aarch64.rpm
+   sudo dnf install ./ATBCmder-<version>-linux-x86_64.rpm    # ARM64 请使用 -linux-arm64.rpm
 
    # openSUSE（请先导入 GPG 密钥以通过 RPM 签名校验）
    sudo rpm --import https://aitobox.github.io/ATBCmder/atbcmder.asc
-   sudo zypper install ./atbcmder-<version>-1.x86_64.rpm
+   sudo zypper install ./ATBCmder-<version>-linux-x86_64.rpm    # ARM64 请使用 -linux-arm64.rpm
    ```
    *提示：建议优先使用 `dnf` 或 `zypper` 而非直接使用 `rpm -i`，以便自动解析并安装桌面共享依赖（如 `libxcb-cursor`、`mesa-libGL` 等）。*
 
@@ -173,7 +173,7 @@ ATBCmder 原生支持 **Wayland** 与 **X11**（`QT_QPA_PLATFORM` 默认为 `way
 
 ## 3. 发布包命名规范指南
 
-跨平台安装包与便携归档统一采用 **`ATBCmder-<version>-<platform>-<arch>.<ext>`** 命名规范；而原生 `.deb` 与 `.rpm` 软件包则遵循标准的 Debian（`<name>_<version>_<arch>.deb`）与 RPM（`<name>-<version>-<rel>.<arch>.rpm`）命名规则，确保包管理器原生识别。
+macOS 与 Linux 平台下所有可供下载的发布包均统一采用 **`ATBCmder-<version>-<platform>-<arch>.<ext>`** 命名规范（Debian/RPM 内部元数据仍沿用软件包名 `atbcmder`，因此 `sudo apt install atbcmder` 与 `sudo dnf install atbcmder` 等命令保持不变）。
 
 | GitHub Releases 文件名 | 适用平台 | 架构 | 格式 / 用途 |
 |---|---|---|---|
@@ -184,13 +184,13 @@ ATBCmder 原生支持 **Wayland** 与 **X11**（`QT_QPA_PLATFORM` 默认为 `way
 | `ATBCmder-<ver>-linux-x86_64.AppImage` | Linux | `x86_64` | 单文件便携版 AppImage |
 | `ATBCmder-<ver>-linux-x86_64.tar.gz` | Linux | `x86_64` | 解压即用便携版归档 |
 | `ATBCmder-<ver>-linux-arm64.tar.gz` | Linux | `arm64` / `aarch64` | 解压即用便携版归档 |
-| `atbcmder_<ver>_amd64.deb` | Debian / Ubuntu | `x86_64` (`amd64`) | 原生 `.deb` 软件包 |
-| `atbcmder_<ver>_arm64.deb` | Debian / Ubuntu | `arm64` (`aarch64`) | 原生 `.deb` 软件包 |
-| `atbcmder-<ver>-1.x86_64.rpm` | Fedora / RHEL / openSUSE | `x86_64` | 原生 `.rpm` 软件包 |
-| `atbcmder-<ver>-1.aarch64.rpm` | Fedora / RHEL / openSUSE | `arm64` (`aarch64`) | 原生 `.rpm` 软件包 |
+| `ATBCmder-<ver>-linux-x86_64.deb` | Debian / Ubuntu | `x86_64` (`amd64`) | 原生 `.deb` 软件包（软件包名：`atbcmder`） |
+| `ATBCmder-<ver>-linux-arm64.deb` | Debian / Ubuntu | `arm64` (`aarch64`) | 原生 `.deb` 软件包（软件包名：`atbcmder`） |
+| `ATBCmder-<ver>-linux-x86_64.rpm` | Fedora / RHEL / openSUSE | `x86_64` | 原生 `.rpm` 软件包（软件包名：`atbcmder`） |
+| `ATBCmder-<ver>-linux-arm64.rpm` | Fedora / RHEL / openSUSE | `arm64` (`aarch64`) | 原生 `.rpm` 软件包（软件包名：`atbcmder`） |
 | `PKGBUILD`, `.SRCINFO` | Arch Linux | `x86_64` | AUR / `makepkg` 构建配方（基于 `linux-x86_64.tar.gz`） |
 | `*.sha256`, `*.sig`, `checksums.txt`, `latest.json` | 全部 | 全部 | 完整性校验和、Ed25519 签名及更新器清单 |
 | `Packages`, `Packages.gz`, `Release`, `Release.gpg`, `InRelease`, `atbcmder.gpg`, `atbcmder.asc` | Linux (APT) | `amd64`, `arm64` | 经过 GPG 签名的扁平 APT 仓库元数据（供 `apt` 自动读取，手动下载用户可忽略） |
 
 > [!NOTE]
-> **早期版本（`3.5.0` 及更早版本）** 在 macOS DMG/PKG 与 Linux AppImage 文件名中省略了 `-macos-` / `-linux-` 标识（例如 `ATBCmder-3.5.0-arm64.dmg` 与 `ATBCmder-3.5.0-x86_64.AppImage`），且 Linux `arm64` 仅提供 `tar.gz` 归档。ATBCmder 内置更新器同时兼容旧版与标准化命名格式。
+> **早期版本（`3.5.0` / `3.5.1` 及更早版本）** 使用了旧版文件名，例如 `ATBCmder-3.5.0-arm64.dmg`、`ATBCmder-3.5.0-x86_64.AppImage`、`atbcmder_<ver>_amd64.deb` / `_arm64.deb` 以及 `atbcmder-<ver>-1.x86_64.rpm` / `.aarch64.rpm`。ATBCmder 内置更新器同时兼容旧版与统一命名格式。

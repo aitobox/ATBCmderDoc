@@ -126,21 +126,21 @@ GPG 서명이 적용된 공식 저장소에서 설치하면 배포판의 패키�
 
 *(`uname -m`으로 아키텍처를 확인할 수 있습니다: `x86_64`는 `amd64` / `x86_64`에, `aarch64`는 `arm64` / `aarch64`에 해당합니다.)*
 
-1. **Debian / Ubuntu 로컬 `.deb` 패키지** (`amd64` 또는 `arm64`):
+1. **Debian / Ubuntu 로컬 `.deb` 패키지** (`x86_64` 또는 `arm64`):
    ```bash
    sudo apt update
-   sudo apt install ./atbcmder_<version>_amd64.deb    # ARM64에서는 _arm64.deb 사용
+   sudo apt install ./ATBCmder-<version>-linux-x86_64.deb    # ARM64에서는 -linux-arm64.deb 사용
    ```
-   `/opt/atbcmder`에 설치되며, `/usr/bin/atbcmder`에 실행 명령을 등록하고 데스크톱 런처 아이콘을 추가합니다.
+   `atbcmder` 패키지를 `/opt/atbcmder`에 설치하며, `/usr/bin/atbcmder`에 실행 명령을 등록하고 데스크톱 런처 아이콘을 추가합니다.
 
-2. **Fedora / RHEL / openSUSE 로컬 `.rpm` 패키지** (`x86_64` 또는 `aarch64`):
+2. **Fedora / RHEL / openSUSE 로컬 `.rpm` 패키지** (`x86_64` 또는 `arm64`):
    ```bash
    # Fedora / RHEL / Rocky / AlmaLinux
-   sudo dnf install ./atbcmder-<version>-1.x86_64.rpm    # ARM64에서는 .aarch64.rpm 사용
+   sudo dnf install ./ATBCmder-<version>-linux-x86_64.rpm    # ARM64에서는 -linux-arm64.rpm 사용
 
    # openSUSE (서명된 RPM 검증을 위해 먼저 GPG 키 가져오기)
    sudo rpm --import https://aitobox.github.io/ATBCmder/atbcmder.asc
-   sudo zypper install ./atbcmder-<version>-1.x86_64.rpm
+   sudo zypper install ./ATBCmder-<version>-linux-x86_64.rpm    # ARM64에서는 -linux-arm64.rpm 사용
    ```
    *팁: 공유 데스크톱 의존성(`libxcb-cursor`, `mesa-libGL` 등)이 자동으로 해결되도록 `rpm -i` 직접 실행 대신 `dnf` 또는 `zypper` 사용을 권장합니다.*
 
@@ -173,7 +173,7 @@ GPG 서명이 적용된 공식 저장소에서 설치하면 배포판의 패키�
 
 ## 3. 릴리스 패키지 명명 가이드
 
-크로스 플랫폼 설치 프로그램과 포터블 아카이브는 **`ATBCmder-<version>-<platform>-<arch>.<ext>`** 규칙을 따르며, 네이티브 `.deb` 및 `.rpm` 패키지는 패키지 관리자가 기본 인식할 수 있도록 표준 Debian(`<name>_<version>_<arch>.deb`) 및 RPM(`<name>-<version>-<rel>.<arch>.rpm`) 명명 규칙을 따릅니다.
+macOS와 Linux의 모든 다운로드 가능한 릴리스 패키지는 통합된 **`ATBCmder-<version>-<platform>-<arch>.<ext>`** 규칙을 따릅니다(Debian/RPM 내부 메타데이터는 계속해서 패키지 이름 `atbcmder`를 사용하므로 `sudo apt install atbcmder`, `sudo dnf install atbcmder` 등의 명령은 변경되지 않습니다).
 
 | GitHub Releases 파일명 | 플랫폼 | 아키텍처 | 형식 / 용도 |
 |---|---|---|---|
@@ -184,13 +184,13 @@ GPG 서명이 적용된 공식 저장소에서 설치하면 배포판의 패키�
 | `ATBCmder-<ver>-linux-x86_64.AppImage` | Linux | `x86_64` | 단일 파일 포터블 AppImage |
 | `ATBCmder-<ver>-linux-x86_64.tar.gz` | Linux | `x86_64` | 압축 해제 후 실행하는 포터블 아카이브 |
 | `ATBCmder-<ver>-linux-arm64.tar.gz` | Linux | `arm64` / `aarch64` | 압축 해제 후 실행하는 포터블 아카이브 |
-| `atbcmder_<ver>_amd64.deb` | Debian / Ubuntu | `x86_64` (`amd64`) | 네이티브 `.deb` 패키지 |
-| `atbcmder_<ver>_arm64.deb` | Debian / Ubuntu | `arm64` (`aarch64`) | 네이티브 `.deb` 패키지 |
-| `atbcmder-<ver>-1.x86_64.rpm` | Fedora / RHEL / openSUSE | `x86_64` | 네이티브 `.rpm` 패키지 |
-| `atbcmder-<ver>-1.aarch64.rpm` | Fedora / RHEL / openSUSE | `arm64` (`aarch64`) | 네이티브 `.rpm` 패키지 |
+| `ATBCmder-<ver>-linux-x86_64.deb` | Debian / Ubuntu | `x86_64` (`amd64`) | 네이티브 `.deb` 패키지 (패키지 이름: `atbcmder`) |
+| `ATBCmder-<ver>-linux-arm64.deb` | Debian / Ubuntu | `arm64` (`aarch64`) | 네이티브 `.deb` 패키지 (패키지 이름: `atbcmder`) |
+| `ATBCmder-<ver>-linux-x86_64.rpm` | Fedora / RHEL / openSUSE | `x86_64` | 네이티브 `.rpm` 패키지 (패키지 이름: `atbcmder`) |
+| `ATBCmder-<ver>-linux-arm64.rpm` | Fedora / RHEL / openSUSE | `arm64` (`aarch64`) | 네이티브 `.rpm` 패키지 (패키지 이름: `atbcmder`) |
 | `PKGBUILD`, `.SRCINFO` | Arch Linux | `x86_64` | AUR / `makepkg` 빌드 레시피 (`linux-x86_64.tar.gz` 사용) |
 | `*.sha256`, `*.sig`, `checksums.txt`, `latest.json` | 전체 | 전체 | 무결성 체크섬, Ed25519 서명 및 업데이터 매니페스트 |
 | `Packages`, `Packages.gz`, `Release`, `Release.gpg`, `InRelease`, `atbcmder.gpg`, `atbcmder.asc` | Linux (APT) | `amd64`, `arm64` | GPG 서명된 플랫 APT 저장소 메타데이터 (`apt`가 자동 사용하며 수동 다운로더는 무시해도 됨) |
 
 > [!NOTE]
-> **이전 릴리스(`3.5.0` 이하)**에서는 macOS DMG/PKG 및 Linux AppImage 파일명에서 `-macos-` / `-linux-` 토큰이 생략되었으며(예: `ATBCmder-3.5.0-arm64.dmg`, `ATBCmder-3.5.0-x86_64.AppImage`) Linux `arm64`용으로는 `tar.gz`만 제공되었습니다. ATBCmder의 내장 업데이터는 기존 파일명과 표준화된 파일명을 모두 허용합니다.
+> **이전 릴리스(`3.5.0` / `3.5.1` 이하)**에서는 `ATBCmder-3.5.0-arm64.dmg`, `ATBCmder-3.5.0-x86_64.AppImage`, `atbcmder_<ver>_amd64.deb` / `_arm64.deb`, `atbcmder-<ver>-1.x86_64.rpm` / `.aarch64.rpm`과 같은 기존 파일명을 사용했습니다. ATBCmder의 내장 업데이터는 기존 파일명과 통합 파일명을 모두 허용합니다.
