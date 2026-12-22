@@ -609,6 +609,38 @@
         }
         footer a { color: #cbd5e1; text-decoration: none; }
         footer a:hover { text-decoration: underline; }
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: 1rem;
+        }
+        .footer-copyright {
+            grid-column: 2;
+            margin: 0;
+        }
+        .footer-badges {
+            grid-column: 3;
+            justify-self: end;
+            display: inline-flex;
+            align-items: center;
+        }
+        .footer-badge-link {
+            display: inline-flex;
+            align-items: center;
+            opacity: 0.6;
+            transition: opacity 0.2s ease;
+        }
+        .footer-badge-link:hover,
+        .footer-badge-link:focus-visible {
+            opacity: 1;
+            text-decoration: none;
+        }
+        .footer-badge-link img {
+            display: block;
+            height: 32px;
+            width: auto;
+        }
 
         /* Lightbox */
         .lightbox-modal {
@@ -790,6 +822,15 @@
             }
             .who-card {
                 padding: 1.5rem;
+            }
+            .footer-content {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            .footer-badges {
+                justify-self: center;
             }
         }
     </style>
@@ -1226,8 +1267,11 @@
 </main>
 
 <footer>
-    <div class="container">
-        <p>{{ t.footer_copyright }}</p>
+    <div class="container footer-content">
+        <p class="footer-copyright">{{ t.footer_copyright }}</p>
+        <div class="footer-badges">
+            <a href="https://macapp.directory/apps/atbcmder?ref=badge" target="_blank" rel="noopener noreferrer" class="footer-badge-link"><img src="https://macapp.directory/badge/listed-light.svg" alt="Listed on macapp.directory" width="208" height="54" loading="lazy" /></a>
+        </div>
     </div>
 </footer>
 
