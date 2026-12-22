@@ -1,5 +1,19 @@
 # Notas de versão
 
+## 3.8.0 (22/12/2026)
+
+- Acabamento de diálogos modais nativos no macOS: Diálogos modais aprimorados com folhas nativas do macOS, barras de título integradas e molduras de janela nítidas desenhadas sob medida para integração perfeita ao sistema operacional (#461)
+- Centralização da barra de título no macOS, clique duplo e ícones direcionais Retina: Centralizados o título da janela e o ícone da pasta na barra de título do macOS, restaurado o comportamento de clique duplo na barra de título e corrigida a renderização Retina dos ícones direcionais da barra de ferramentas
+- Layout persistente da barra lateral e divisão 50/50 da árvore: Posicionada a árvore de diretórios da barra lateral na metade inferior por padrão com divisão igualitária de 50/50, mantendo entre sessões a largura da barra lateral, a proporção da divisão e os estados recolhidos das seções
+- Estabilidade em testes assíncronos de título de janela: Aguardada a navegação assíncrona do painel nos testes de título de janela para eliminar instabilidades de tempo
+
+## 3.7.0 (21/12/2026)
+
+- Redesenho visual e de interação seguindo Apple HIG: Reimaginados a hierarquia visual, as proporções dos controles, o ritmo de espaçamento e o estilo de superfícies conforme as Apple Human Interface Guidelines (Epic #447, #459), preservando o layout familiar da barra de menus
+- Acabamento inspirado em Transmit e Finder com barra lateral Finder multiplataforma: Introduzido acabamento visual refinado inspirado no Transmit e no Finder junto a uma nova barra lateral Finder multiplataforma (Fixes #460); reduzido o tamanho padrão dos ícones da barra de ferramentas superior para nítidos 28px e sincronizado o título da janela com o lado do painel ativo e a pasta atual
+- Desambiguação de menus e correções de i18n no glossário: Desambiguado `File -> View` e aprimoradas as traduções de menus e diálogos nos catálogos; corrigida a corrupção de deslocamentos de bytes UTF-8 em `glossary_data.py`
+- Confiabilidade de testes em Intel Mac: Resolvidas todas as cinco falhas de testes em Intel Mac (`x86_64`) surgidas durante a execução da versão 3.6.0 (Fixes #446)
+
 ## 3.6.0 (18/12/2026)
 
 - Nomes de arquivos de lançamento multiplataforma unificados: Padronizados todos os nomes de pacotes de lançamento do macOS e Linux sob a convenção `ATBCmder-<ver>-<os>-<arch>` para downloads mais claros e correspondência consistente no atualizador

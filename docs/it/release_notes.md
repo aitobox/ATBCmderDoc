@@ -1,5 +1,19 @@
 # Note sulla versione
 
+## 3.8.0 (22-12-2026)
+
+- Rifinitura dei dialoghi modali nativi su macOS: Migliorati i dialoghi modali con fogli nativi macOS, barre del titolo integrate e cornici finestra nitide disegnate su misura per un'integrazione fluida con il sistema operativo (#461)
+- Centratura della barra del titolo macOS, doppio clic e icone direzionali Retina: Centrati il titolo della finestra e l'icona della cartella nella barra del titolo macOS, ripristinato il comportamento al doppio clic sulla barra del titolo e corretto il rendering Retina per le icone direzionali della barra degli strumenti
+- Layout persistente della barra laterale e divisione albero 50/50: Posizionata per impostazione predefinita la vista ad albero delle directory nella metà inferiore della barra laterale con una divisione equa 50/50, conservando tra le sessioni la larghezza della barra laterale, il rapporto di divisione e lo stato compresso delle sezioni
+- Stabilità dei test asincroni sul titolo della finestra: Attesa della navigazione asincrona del pannello nei test del titolo della finestra per eliminare le instabilità temporali
+
+## 3.7.0 (21-12-2026)
+
+- Riprogettazione visiva e interattiva secondo le Apple HIG: Reimmaginati gerarchia visiva, proporzioni dei controlli, ritmo delle spaziature e stile delle superfici seguendo le Apple Human Interface Guidelines (Epic #447, #459) mantenendo il familiare layout della barra dei menu
+- Rifinitura in stile Transmit e Finder con barra laterale Finder multipiattaforma: Introdotte rifiniture visive ispirate a Transmit e Finder insieme a una nuova barra laterale Finder multipiattaforma (Fixes #460); ridotta la dimensione predefinita delle icone della barra degli strumenti superiore a nitidi 28px e sincronizzato il titolo della finestra con il lato del pannello attivo e la cartella corrente
+- Disambiguazione dei menu e correzioni i18n del glossario: Disambiguato `File -> View` e perfezionate le traduzioni di menu e dialoghi nei cataloghi; riparata la corruzione degli offset in byte UTF-8 in `glossary_data.py`
+- Affidabilità dei test su Intel Mac: Risolti tutti e cinque gli errori nei test su Intel Mac (`x86_64`) emersi durante l'esecuzione della 3.6.0 (Fixes #446)
+
 ## 3.6.0 (18-12-2026)
 
 - Nomi file di rilascio multipiattaforma unificati: Standardizzati tutti i nomi dei pacchetti di rilascio macOS e Linux secondo la convenzione `ATBCmder-<ver>-<os>-<arch>` per download più chiari e un riconoscimento coerente nell'updater

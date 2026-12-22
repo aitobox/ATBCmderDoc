@@ -1,5 +1,19 @@
 # Notes de version
 
+## 3.8.0 (22/12/2026)
+
+- Finition des boîtes de dialogue modales natives macOS : Amélioration des boîtes de dialogue modales avec feuilles macOS natives, barres de titre fondues et habillage de fenêtre net dessiné sur mesure pour une intégration système transparente (#461)
+- Centrage de la barre de titre macOS, double-clic et icônes directionnelles Retina : Centrage du titre de fenêtre et de l'icône de dossier dans la barre de titre macOS, restauration du comportement au double-clic sur la barre de titre et correction du rendu Retina pour les icônes directionnelles de la barre d'outils
+- Mise en page persistante de la barre latérale et partage d'arborescence 50/50 : Placement par défaut de l'arborescence des dossiers dans la moitié inférieure de la barre latérale avec un partage égal 50/50, et persistance entre sessions de la largeur, du ratio de partage et de l'état replié des sections
+- Stabilité des tests asynchrones du titre de fenêtre : Attente de la navigation asynchrone du panneau dans les tests de titre de fenêtre afin d'éliminer les instabilités temporelles
+
+## 3.7.0 (21/12/2026)
+
+- Refonte visuelle et interactive selon les Apple HIG : Réinvention de la hiérarchie visuelle, des proportions des contrôles, du rythme d'espacement et du style des surfaces conformément aux Apple Human Interface Guidelines (Epic #447, #459) tout en conservant la disposition familière de la barre de menus
+- Finition inspirée de Transmit et Finder avec barre latérale Finder multiplateforme : Introduction d'un soin visuel inspiré de Transmit et du Finder ainsi que d'une nouvelle barre latérale Finder multiplateforme (Fixes #460) ; réduction de la taille par défaut des icônes de la barre d'outils supérieure à un net 28px et synchronisation du titre de fenêtre avec le panneau actif et le dossier courant
+- Désambiguïsation des menus et correctifs i18n du glossaire : Désambiguïsation de `File -> View` et perfectionnement des traductions de menus et boîtes de dialogue dans les catalogues ; réparation de la corruption d'offsets d'octets UTF-8 dans `glossary_data.py`
+- Fiabilité des tests sur Mac Intel : Résolution des cinq échecs de tests sur Mac Intel (`x86_64`) apparus lors de l'exécution de la version 3.6.0 (Fixes #446)
+
 ## 3.6.0 (18/12/2026)
 
 - Noms de fichiers de version multiplateformes unifiés : Normalisation de tous les noms de paquets macOS et Linux selon la convention `ATBCmder-<ver>-<os>-<arch>` pour des téléchargements plus clairs et une correspondance cohérente du programme de mise à jour

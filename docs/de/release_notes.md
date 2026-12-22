@@ -1,5 +1,19 @@
 # Versionshinweise
 
+## 3.8.0 (22.12.2026)
+
+- Feinschliff für native macOS-Modaldialoge: Modaldialoge mit nativen macOS-Sheets, nahtlos eingeblendeten Titelleisten und gestochen scharfem, selbst gezeichnetem Fensterrahmen für perfekte OS-Integration verbessert (#461)
+- Zentrierte macOS-Titelleiste, Doppelklick & Retina-Richtungssymbole: Fenstertitel und Ordnersymbol in der macOS-Titelleiste zentriert, Doppelklick-Verhalten der Titelleiste wiederhergestellt und Retina-Darstellung für Richtungssymbole in der Symbolleiste korrigiert
+- Persistentes Seitenleisten-Layout & 50/50-Baumaufteilung: Verzeichnisbaum der Seitenleiste standardmäßig in der unteren Hälfte mit einer gleichmäßigen 50/50-Aufteilung platziert sowie Breite, Teilungsverhältnis und eingeklappte Abschnitte sitzungsübergreifend gespeichert
+- Stabilität asynchroner Fenstertitel-Tests: Asynchrone Panel-Navigation in Fenstertitel-Tests explizit abgewartet, um Timing-Instabilitäten zu beseitigen
+
+## 3.7.0 (21.12.2026)
+
+- Visuelles & interaktives Redesign nach Apple HIG: Visuelle Hierarchie, Steuerelement-Proportionen, Abstandsrhythmus und Oberflächengestaltung gemäß Apple Human Interface Guidelines neu konzipiert (Epic #447, #459) bei Beibehaltung des vertrauten Menüleisten-Layouts
+- Transmit- & Finder-Feinschliff mit plattformübergreifender Finder-Seitenleiste: Von Transmit und Finder inspirierter visueller Feinschliff samt neuer plattformübergreifender Finder-Seitenleiste eingeführt (Fixes #460); Standardgröße der oberen Symbolleisten-Icons auf gestochen scharfe 28px reduziert und Fenstertitel mit aktiver Panelseite sowie aktuellem Ordner synchronisiert
+- Menü-Begriffsklärung & Glossar-i18n-Korrekturen: `File -> View` eindeutig abgegrenzt, Menü- und Dialogübersetzungen in allen Sprachkatalogen verfeinert sowie UTF-8-Byte-Offset-Beschädigung in `glossary_data.py` behoben
+- Testzuverlässigkeit auf Intel Macs: Alle fünf während des 3.6.0-Durchlaufs aufgetretenen Intel-Mac-Testfehler (`x86_64`) behoben (Fixes #446)
+
 ## 3.6.0 (18.12.2026)
 
 - Einheitliche plattformübergreifende Release-Dateinamen: Alle macOS- und Linux-Release-Paketnamen nach dem Schema `ATBCmder-<ver>-<os>-<arch>` vereinheitlicht, für übersichtlichere Downloads und konsistente Updater-Zuordnung
