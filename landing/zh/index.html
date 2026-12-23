@@ -11,6 +11,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://cmder.aitobox.com/zh/">
     <meta property="og:image" content="https://cmder.aitobox.com/images/screenshots/dual_panel_list_and_thumbnails.webp">
+    <link rel="preload" as="image" href="/videos/atbcmder-promo-poster.webp" fetchpriority="high" type="image/webp">
     <style>
         :root {
             --bg-base: #f8fafc;
@@ -293,6 +294,22 @@
             height: auto;
             cursor: zoom-in;
             transition: opacity 0.3s ease;
+        }
+
+        /* Hero Video Window */
+        .mac-window--hero-video {
+            background: #0b1120;
+        }
+        .mac-window--hero-video .title-bar {
+            background: #1e293b;
+            border-bottom-color: rgba(255, 255, 255, 0.08);
+        }
+        .mac-window .hero-video {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            background: #0b1120;
         }
 
         /* Hotspots */
@@ -950,7 +967,7 @@
             <span class="badge-hotspot">🌐 NAS / 远程服务器零延迟直连</span>
         </div>
 
-        <div class="mac-window">
+        <div class="mac-window mac-window--hero-video">
             <div class="title-bar">
                 <div class="traffic-lights">
                     <div class="traffic-light red"></div>
@@ -958,7 +975,22 @@
                     <div class="traffic-light green"></div>
                 </div>
             </div>
-            <img src="/images/screenshots/dual_panel_list_and_thumbnails.webp" alt="Hero Showcase" class="gallery-img" loading="lazy">
+            <video
+                id="hero-promo-video"
+                class="hero-video"
+                width="1920"
+                height="1080"
+                poster="/videos/atbcmder-promo-poster.webp"
+                autoplay
+                muted
+                loop
+                playsinline
+                controls
+                preload="metadata"
+                aria-label="ATBCmder — Two panels. Zero clicks. 专为 macOS 与 Linux 打造的高能双面板文件指挥中心"
+            >
+                <source src="/videos/atbcmder-promo.mp4" type="video/mp4">
+            </video>
         </div>
     </section>
 
@@ -1416,6 +1448,22 @@
     }, { threshold: 0.5 });
 
     sections.forEach(section => observer.observe(section));
+
+    // Respect prefers-reduced-motion for autoplaying hero video
+    const heroPromoVideo = document.getElementById('hero-promo-video');
+    if (heroPromoVideo) {
+        const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const syncHeroVideoMotion = (prefersReduced) => {
+            if (prefersReduced) {
+                heroPromoVideo.removeAttribute('autoplay');
+                heroPromoVideo.pause();
+            }
+        };
+        syncHeroVideoMotion(reducedMotionQuery.matches);
+        reducedMotionQuery.addEventListener('change', (e) => {
+            syncHeroVideoMotion(e.matches);
+        });
+    }
 </script>
 
 </body>

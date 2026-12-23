@@ -25,6 +25,7 @@ from languages import DEFAULT_LANGUAGE, LANGUAGES, get_language_codes
 TEMPLATE_PATH = PROJECT_ROOT / "landing" / "template.html"
 I18N_DIR = PROJECT_ROOT / "landing" / "i18n"
 IMAGES_DIR = PROJECT_ROOT / "landing" / "images"
+VIDEOS_DIR = PROJECT_ROOT / "landing" / "videos"
 SITE_DIR = PROJECT_ROOT / "site"
 
 
@@ -159,6 +160,13 @@ def build_all_landing_pages(
         print(f"Synchronizing landing images to {site_images_dir.relative_to(PROJECT_ROOT)}...")
         shutil.copytree(IMAGES_DIR, site_images_dir, dirs_exist_ok=True)
         print("  [OK] Image assets synchronized.")
+
+    # Copy shared video assets to site/videos/
+    if VIDEOS_DIR.exists():
+        site_videos_dir = site_output / "videos"
+        print(f"Synchronizing landing videos to {site_videos_dir.relative_to(PROJECT_ROOT)}...")
+        shutil.copytree(VIDEOS_DIR, site_videos_dir, dirs_exist_ok=True)
+        print("  [OK] Video assets synchronized.")
 
 
 def main() -> None:

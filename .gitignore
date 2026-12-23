@@ -222,3 +222,6 @@ __marimo__/
 .superpowers/
 .docs/superpowers
 .agents
+
+# Raw source promo videos (too large for git)
+resource/videos/remotion_atbcmder-promo.mp4
