@@ -1,5 +1,16 @@
 # Note sulla versione
 
+## 4.0.0 (23-12-2026)
+
+- Chiusura pulita di FSEvents all'uscita: Prevenuti i blocchi durante lo smontaggio dei watcher `FSEvents` e i riavvii superflui alla chiusura delle schede o all'uscita dall'applicazione, garantendo un arresto rapido e affidabile
+- Spaziatura del badge di licenza nella barra degli strumenti principale: Aggiunto un margine destro adeguato al badge dello stato della licenza nella barra degli strumenti principale per un allineamento visivo equilibrato
+
+## 3.9.0 (23-12-2026)
+
+- Ottimizzazione della memoria per foto, icone delle app e avvio: Ridotto significativamente il consumo di memoria durante la visualizzazione delle foto, il caricamento delle icone delle applicazioni e l'avvio dell'app per un'impronta in esecuzione più snella (#462)
+- Correzioni al troncamento di percentuali di avanzamento e pulsanti inline nei dialoghi: Regolati layout e spaziature dei dialoghi in modo che le etichette percentuali delle barre di avanzamento e i pulsanti inline non vengano mai tagliati con larghezze ridotte o testi lunghi
+- Stabilità del completamento archivi e dei test di memoria all'avvio: Impedito a `ArchiveDialog.done` di annullare o azzerare worker già completati e risolto un blocco del dialogo tutorial in `test_startup_memory`
+
 ## 3.8.0 (22-12-2026)
 
 - Rifinitura dei dialoghi modali nativi su macOS: Migliorati i dialoghi modali con fogli nativi macOS, barre del titolo integrate e cornici finestra nitide disegnate su misura per un'integrazione fluida con il sistema operativo (#461)

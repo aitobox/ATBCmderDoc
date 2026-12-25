@@ -1,5 +1,16 @@
 # Notes de version
 
+## 4.0.0 (23/12/2026)
+
+- Arrêt propre de FSEvents à la fermeture : Prévention des blocages lors de la libération des observateurs `FSEvents` et des redémarrages redondants à la fermeture d'onglets ou de l'application, garantissant une extinction rapide et fiable
+- Espacement du badge de licence dans la barre d'outils principale : Ajout d'une marge droite appropriée au badge d'état de licence dans la barre d'outils principale pour un alignement visuel équilibré
+
+## 3.9.0 (23/12/2026)
+
+- Optimisation mémoire des photos, icônes d'applications et du démarrage : Réduction significative de la consommation mémoire lors de l'affichage des photos, du chargement des icônes d'applications et du démarrage pour une empreinte d'exécution plus légère (#462)
+- Correction du rognage des pourcentages de progression et des boutons intégrés : Ajustement de la mise en page et des espacements des boîtes de dialogue afin que les libellés de pourcentage des barres de progression et les boutons en ligne ne soient jamais coupés sur les largeurs réduites ou les textes longs
+- Stabilité de fin d'archivage et des tests mémoire au démarrage : Empêchement pour `ArchiveDialog.done` d'annuler ou d'effacer des workers déjà terminés, et résolution d'un blocage de la boîte de dialogue de tutoriel dans `test_startup_memory`
+
 ## 3.8.0 (22/12/2026)
 
 - Finition des boîtes de dialogue modales natives macOS : Amélioration des boîtes de dialogue modales avec feuilles macOS natives, barres de titre fondues et habillage de fenêtre net dessiné sur mesure pour une intégration système transparente (#461)

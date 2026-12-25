@@ -1,5 +1,16 @@
 # Versionshinweise
 
+## 4.0.0 (23.12.2026)
+
+- Sauberes Beenden von FSEvents beim Schließen: Hänger beim Abbau von `FSEvents`-Watchern sowie unnötige Watcher-Neustarts beim Schließen von Tabs oder Beenden der Anwendung verhindert, für ein schnelles und zuverlässiges Herunterfahren
+- Abstand des Lizenz-Badges in der Hauptsymbolleiste: Dem Lizenzstatus-Badge in der Hauptsymbolleiste einen passenden rechten Außenabstand hinzugefügt, um eine ausgewogene visuelle Ausrichtung zu erzielen
+
+## 3.9.0 (23.12.2026)
+
+- Speicheroptimierung für Fotos, App-Symbole & Startvorgang: Den Speicherverbrauch bei der Fotoansicht, beim Laden von App-Symbolen und beim Anwendungsstart deutlich reduziert, für einen schlankeren Ressourcenbedarf zur Laufzeit (#462)
+- Korrektur abgeschnittener Prozentangaben & Inline-Schaltflächen in Dialogen: Dialog-Layouts und Abstände angepasst, sodass Prozentanzeigen in Fortschrittsbalken sowie Inline-Schaltflächen auch bei geringen Breiten oder langen Texten nicht mehr abgeschnitten werden
+- Stabilität bei Archiv-Abschluss & Startspeicher-Tests: Verhindert, dass `ArchiveDialog.done` bereits abgeschlossene Worker abbricht oder löscht, und einen Hänger des Tutorial-Dialogs in `test_startup_memory` behoben
+
 ## 3.8.0 (22.12.2026)
 
 - Feinschliff für native macOS-Modaldialoge: Modaldialoge mit nativen macOS-Sheets, nahtlos eingeblendeten Titelleisten und gestochen scharfem, selbst gezeichnetem Fensterrahmen für perfekte OS-Integration verbessert (#461)

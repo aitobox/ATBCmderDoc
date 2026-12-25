@@ -1,5 +1,16 @@
 # Notas de versão
 
+## 4.0.0 (23/12/2026)
+
+- Encerramento limpo do FSEvents ao sair: Evitados travamentos no encerramento dos observadores `FSEvents` e reinicializações redundantes ao fechar abas ou sair do aplicativo, garantindo um desligamento rápido e confiável
+- Espaçamento do selo de licença na barra de ferramentas principal: Adicionada margem direita adequada ao selo de status da licença na barra de ferramentas principal para um alinhamento visual equilibrado
+
+## 3.9.0 (23/12/2026)
+
+- Otimização de memória em fotos, ícones de aplicativos e inicialização: Reduzido significativamente o consumo de memória durante a visualização de fotos, carregamento de ícones de aplicativos e inicialização do aplicativo para um uso mais enxuto em tempo de execução (#462)
+- Correções de corte em percentuais de progresso e botões em linha nos diálogos: Ajustados layouts e espaçamentos dos diálogos para que rótulos de porcentagem das barras de progresso e botões em linha nunca sejam cortados em larguras reduzidas ou textos longos
+- Estabilidade na conclusão de arquivos compactados e testes de memória de inicialização: Impedido que `ArchiveDialog.done` cancele ou limpe workers já concluídos e resolvido um travamento do diálogo de tutorial em `test_startup_memory`
+
 ## 3.8.0 (22/12/2026)
 
 - Acabamento de diálogos modais nativos no macOS: Diálogos modais aprimorados com folhas nativas do macOS, barras de título integradas e molduras de janela nítidas desenhadas sob medida para integração perfeita ao sistema operacional (#461)
