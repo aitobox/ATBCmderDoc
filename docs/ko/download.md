@@ -76,7 +76,7 @@ GPG 서명이 적용된 공식 저장소에서 설치하면 배포판의 패키�
    sudo apt install atbcmder
    ```
 
-- **업그레이드**: `sudo apt update && sudo apt upgrade`
+- **업그레이드**: `sudo apt update && sudo apt install --only-upgrade atbcmder`
 - **제거**: `sudo apt remove atbcmder`
 
 #### Fedora / RHEL / Rocky Linux / AlmaLinux (`dnf` — `x86_64` 및 `aarch64`)

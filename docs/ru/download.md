@@ -76,7 +76,7 @@ ATBCmder нативно работает в **Wayland** и **X11** (`QT_QPA_PLAT
    sudo apt install atbcmder
    ```
 
-- **Обновление**: `sudo apt update && sudo apt upgrade`
+- **Обновление**: `sudo apt update && sudo apt install --only-upgrade atbcmder`
 - **Удаление**: `sudo apt remove atbcmder`
 
 #### Fedora / RHEL / Rocky Linux / AlmaLinux (`dnf` — `x86_64` и `aarch64`)

@@ -76,7 +76,7 @@ ATBCmder 原生支持 **Wayland** 与 **X11**（`QT_QPA_PLATFORM` 默认为 `way
    sudo apt install atbcmder
    ```
 
-- **升级**：`sudo apt update && sudo apt upgrade`
+- **升级**：`sudo apt update && sudo apt install --only-upgrade atbcmder`
 - **卸载**：`sudo apt remove atbcmder`
 
 #### Fedora / RHEL / Rocky Linux / AlmaLinux（`dnf` — `x86_64` 与 `aarch64`）

@@ -76,7 +76,7 @@ GPG 署名付きの公式リポジトリからインストールすると、デ�
    sudo apt install atbcmder
    ```
 
-- **アップグレード**：`sudo apt update && sudo apt upgrade`
+- **アップグレード**：`sudo apt update && sudo apt install --only-upgrade atbcmder`
 - **アンインストール**：`sudo apt remove atbcmder`
 
 #### Fedora / RHEL / Rocky Linux / AlmaLinux（`dnf` — `x86_64` & `aarch64`）

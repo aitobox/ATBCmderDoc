@@ -76,7 +76,7 @@ L'installation depuis nos dépôts signés par GPG intègre ATBCmder au gestionn
    sudo apt install atbcmder
    ```
 
-- **Mettre à niveau** : `sudo apt update && sudo apt upgrade`
+- **Mettre à niveau** : `sudo apt update && sudo apt install --only-upgrade atbcmder`
 - **Désinstaller** : `sudo apt remove atbcmder`
 
 #### Fedora / RHEL / Rocky Linux / AlmaLinux (`dnf` — `x86_64` & `aarch64`)
