@@ -1,5 +1,14 @@
 # Note sulla versione
 
+## 4.0.2 (28-12-2026)
+
+- Correzione dell'ordine di sovrapposizione di fogli macOS e dialoghi di conflitto: Impedito che i fogli macOS, gli avvisi di conflitto file e i dialoghi di conferma si aprano dietro ai dialoghi modali attivi, così che le richieste all'utente compaiano sempre chiaramente in primo piano
+- Correzioni di race condition su macOS x86 e timeout delle sonde disco native: Migliorato il rilevamento nativo delle metriche disco su macOS in `atbsys` per prevenire i timeout e risolte le race condition asincrone nei worker di trasferimento e nei test CI su macOS x86
+
+## 4.0.1 (27-12-2026)
+
+- Persistenza delle larghezze fisse di colonna per scheda e correzione del trascinamento dell'intestazione: Preservate e memorizzate tra le sessioni le larghezze fisse delle colonne regolate manualmente per singola scheda affinché i layout personalizzati restino intatti; corretto il rilevamento del ridimensionamento tramite trascinamento dell'intestazione nella vista tabella file per un ridimensionamento più fluido e affidabile
+
 ## 4.0.0 (23-12-2026)
 
 - Chiusura pulita di FSEvents all'uscita: Prevenuti i blocchi durante lo smontaggio dei watcher `FSEvents` e i riavvii superflui alla chiusura delle schede o all'uscita dall'applicazione, garantendo un arresto rapido e affidabile

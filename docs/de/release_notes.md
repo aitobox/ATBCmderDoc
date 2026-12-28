@@ -1,5 +1,14 @@
 # Versionshinweise
 
+## 4.0.2 (28.12.2026)
+
+- Korrektur der Fensterstapelung bei macOS-Sheets & Konfliktdialogen: Verhindert, dass macOS-Sheets, Dateikonflikt-Abfragen und Bestätigungsdialoge hinter aktiven Modaldialogen geöffnet werden, sodass Benutzerabfragen stets sauber im Vordergrund erscheinen
+- Korrekturen für macOS-x86-Wettlaufbedingungen & native Datenträgerabfrage-Timeouts: Native macOS-Datenträgermetrik-Abfrage in `atbsys` verbessert, um Timeouts zu verhindern, und asynchrone Wettlaufbedingungen in Transfer-Workern sowie macOS-x86-CI-Tests behoben
+
+## 4.0.1 (27.12.2026)
+
+- Tab-spezifische Persistenz fester Spaltenbreiten & Korrektur des Header-Ziehens: Manuell angepasste feste Spaltenbreiten pro Tab über Sitzungen hinweg beibehalten und gespeichert, damit benutzerdefinierte Layouts erhalten bleiben; Erkennung von Spaltenkopf-Ziehgrößenänderungen in der Dateitabellenansicht für flüssigeres und zuverlässigeres Anpassen der Spaltenbreiten korrigiert
+
 ## 4.0.0 (23.12.2026)
 
 - Sauberes Beenden von FSEvents beim Schließen: Hänger beim Abbau von `FSEvents`-Watchern sowie unnötige Watcher-Neustarts beim Schließen von Tabs oder Beenden der Anwendung verhindert, für ein schnelles und zuverlässiges Herunterfahren

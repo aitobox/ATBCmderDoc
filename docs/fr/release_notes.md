@@ -1,5 +1,14 @@
 # Notes de version
 
+## 4.0.2 (28/12/2026)
+
+- Correction de l'empilement des feuilles macOS et des dialogues de conflit : Empêchement de l'ouverture des feuilles macOS, des invites de conflit de fichiers et des dialogues de confirmation derrière des boîtes de dialogue modales actives afin que les invites utilisateur apparaissent toujours proprement au premier plan
+- Corrections de conditions de concurrence macOS x86 et de délais d'expiration des sondes disque natives : Amélioration de la collecte native des métriques disque macOS dans `atbsys` pour éviter les délais d'expiration, et résolution de conditions de concurrence asynchrones dans les workers de transfert et les tests CI macOS x86
+
+## 4.0.1 (27/12/2026)
+
+- Persistance des largeurs de colonnes fixes par onglet et correction du glisser d'en-tête : Conservation et persistance entre sessions des largeurs de colonnes fixes ajustées manuellement par onglet afin de préserver les dispositions personnalisées ; correction de la détection du redimensionnement par glisser des en-têtes dans la vue tableau des fichiers pour un ajustement plus fluide et plus fiable
+
 ## 4.0.0 (23/12/2026)
 
 - Arrêt propre de FSEvents à la fermeture : Prévention des blocages lors de la libération des observateurs `FSEvents` et des redémarrages redondants à la fermeture d'onglets ou de l'application, garantissant une extinction rapide et fiable

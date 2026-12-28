@@ -1,5 +1,14 @@
 # Notas de versão
 
+## 4.0.2 (28/12/2026)
+
+- Correção de empilhamento de folhas macOS e diálogos de conflito: Impedido que folhas do macOS, avisos de conflito de arquivos e diálogos de confirmação abram atrás de diálogos modais ativos, garantindo que as solicitações ao usuário sempre apareçam claramente em primeiro plano
+- Correções de condição de corrida no macOS x86 e tempo limite na sondagem nativa de disco: Aprimorada a sondagem nativa de métricas de disco no macOS em `atbsys` para evitar tempos limite excedidos e resolvidas condições de corrida assíncronas nos workers de transferência e nos testes de CI do macOS x86
+
+## 4.0.1 (27/12/2026)
+
+- Persistência de larguras fixas de coluna por aba e correção do arrasto de cabeçalho: Preservadas e persistidas entre sessões as larguras fixas de coluna ajustadas manualmente por aba para manter os layouts personalizados intactos; corrigida a detecção de redimensionamento por arrasto no cabeçalho da tabela de arquivos para um ajuste de colunas mais suave e confiável
+
 ## 4.0.0 (23/12/2026)
 
 - Encerramento limpo do FSEvents ao sair: Evitados travamentos no encerramento dos observadores `FSEvents` e reinicializações redundantes ao fechar abas ou sair do aplicativo, garantindo um desligamento rápido e confiável

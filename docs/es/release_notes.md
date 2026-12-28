@@ -1,5 +1,14 @@
 # Notas de la versión
 
+## 4.0.2 (2026-12-28)
+
+- Corrección de apilamiento de hojas de macOS y diálogos de conflicto: Se evitó que las hojas de macOS, los avisos de conflicto de archivos y los diálogos de confirmación se abran detrás de cuadros de diálogo modales activos para que las solicitudes al usuario aparezcan siempre limpiamente en primer plano
+- Correcciones de condiciones de carrera en macOS x86 y tiempos de espera en sondeos nativos de disco: Se mejoró la obtención nativa de métricas de disco en macOS dentro de `atbsys` para evitar tiempos de espera agotados y se resolvieron condiciones de carrera asíncronas en los trabajadores de transferencia y en las pruebas CI de macOS x86
+
+## 4.0.1 (2026-12-27)
+
+- Persistencia de anchos fijos de columna por pestaña y corrección del arrastre de encabezados: Se conservaron y persistieron entre sesiones los anchos fijos de columna ajustados manualmente por pestaña para mantener intactos los diseños personalizados; se corrigió la detección del redimensionamiento por arrastre de encabezados en la vista de tabla de archivos para lograr un ajuste de columnas más fluido y fiable
+
 ## 4.0.0 (2026-12-23)
 
 - Cierre limpio de FSEvents al salir: Se evitaron bloqueos al desmontar los observadores `FSEvents` y reinicios redundantes al cerrar pestañas o salir de la aplicación, garantizando un cierre rápido y fiable
