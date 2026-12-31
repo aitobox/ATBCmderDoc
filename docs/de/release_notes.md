@@ -1,5 +1,21 @@
 # Versionshinweise
 
+## 4.2.0 (31.12.2026)
+
+- Generalüberholung der Dateipanels im Stylish-Theme: Stylish-Paletten-Tokens, gecachte Panel-Zusammenfassungsstatistiken, Zeilengruppierung, Cursor-Ebenen, proportionale Größenbalken, ein verschmolzener Tab-Kartenrahmen, ein Navigations-Laufwerkschip sowie eine kompakte Fußzeile mit Echtzeitdetails zum ausgewählten Element eingeführt (Epic #468, #475), inklusive Korrekturen für Live-Repaint, Tooltip-Innenabstände und Tab-Abstandshalter
+- Upgrade des Stylish-Dialog-Designsystems & der Systemwerkzeuge: Einheitlicher Stylish-Dialograhmen sowie neu gestaltete Dialoge für Suche, Netzwerkverbindung, Optionen, Dateioperationen (MultiRename, Kopieren, Archiv, Eigenschaften, SyncDirs), Systemwerkzeug-Panels, Statusleisten-HUD-Tags und Hilfsdialoge bei gleichzeitiger Reduzierung fest codierter Farben
+- Korrekturen für Schnellverbindung & VFS/SFTP/FTPS-Verbindungen: Wiederholte Passwortabfragen für in der Schnellverbindung eingegebene Passwörter (#477) oder bei vorhandenem nutzbarem SSH-Schlüssel (#479) abgeschaltet; sichergestellt, dass ungespeicherte Verbindungen Schnellverbindungsoptionen nutzen (#481), geöffnete gespeicherte Verbindungen ihre aktuellen Optionen verwenden (#483) und die zuletzt gespeicherten Passwörter/SSH-Schlüssel berücksichtigt werden (#480); FTPS-Zertifikate für Archive geprüft ohne Wiederverwendung unpassender Verbindungen (#478) sowie `::` in Namen und IPv6-Hosts korrekt geparst (#482)
+- Stabilität der Linux-`atbsys`-Tests: Falsche „probe descendant still alive“-Fehler unter Linux behoben (#476)
+
+## 4.1.0 (29.12.2026)
+
+- Einheitliches Kartenlayout & ausgewogene Symbolgrößen in der Miniaturansicht: Kartengeometrie über alle Dateitypen und Vorschauzustände in der Miniaturansicht standardisiert sowie die Proportionen von Ordner-, semantischen Datei- und Bildminiaturen für ein saubereres, stimmigeres Raster-Browsing ausbalanciert
+
+## 4.0.3 (29.12.2026)
+
+- Korrekturen für SMB-Freigabe-Verbindungstest, Unterordnerzugriff & Timeouts: SMB-„Verbindung testen“ so korrigiert, dass der Test zuverlässig ausgeführt wird und stets ein klares Ergebnis meldet (Fixes #463, #465); Öffnen von Unterordnern und Dateien auf eingehängten SMB-Freigaben ermöglicht (Fixes #464, #466); gespeicherte Timeout-Konfiguration beim Verbinden mit SMB-Freigaben berücksichtigt (#467)
+- Schaltflächenausrichtung & Feedback-Abstände im Verbindungsmanager: Die unteren Aktionsschaltflächen im Verbindungsmanager-Dialog ausgerichtet und Überlappungen von Statusmeldungen mit Steuerelementen verhindert
+
 ## 4.0.2 (28.12.2026)
 
 - Korrektur der Fensterstapelung bei macOS-Sheets & Konfliktdialogen: Verhindert, dass macOS-Sheets, Dateikonflikt-Abfragen und Bestätigungsdialoge hinter aktiven Modaldialogen geöffnet werden, sodass Benutzerabfragen stets sauber im Vordergrund erscheinen

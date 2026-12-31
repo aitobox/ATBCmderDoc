@@ -1,5 +1,21 @@
 # Note sulla versione
 
+## 4.2.0 (31-12-2026)
+
+- Rinnovamento del pannello file per il tema Stylish: Introdotti token di tavolozza Stylish, statistiche riepilogative del pannello in cache, raggruppamento delle righe, stratificazione del cursore, barre proporzionali delle dimensioni, cornice scheda-card fusa, chip unità di navigazione e piè di pagina compatto con i dettagli in tempo reale dell'elemento selezionato (Epic #468, #475), con correzioni per il ridisegno in tempo reale, i margini dei tooltip e gli spaziatori delle schede
+- Sistema di design dei dialoghi Stylish e aggiornamento degli Strumenti di sistema: Unificata la cornice dei dialoghi Stylish e riprogettati Ricerca, Connessione di rete, Opzioni, dialoghi per le operazioni sui file (MultiRename, Copia, Archivio, Proprietà, SyncDirs), pannelli Strumenti di sistema, tag HUD della barra di stato e dialoghi di utilità riducendo al contempo la baseline dei colori hard-coded
+- Correzioni per Connessione rapida e connessioni VFS/SFTP/FTPS: Eliminata la nuova richiesta di password digitate in Connessione rapida (#477) o quando viene fornita una chiave SSH utilizzabile (#479); garantito che le connessioni non salvate utilizzino le opzioni di Connessione rapida (#481), che le connessioni salvate aperte usino le loro opzioni correnti (#483) e che vengano rispettate le ultime password e chiavi SSH salvate (#480); verificati i certificati FTPS per gli archivi senza riutilizzare connessioni non corrispondenti (#478) e analizzato correttamente `::` in nomi e host IPv6 (#482)
+- Stabilità dei test `atbsys` su Linux: Risolti i falsi errori "probe descendant still alive" su Linux (#476)
+
+## 4.1.0 (29-12-2026)
+
+- Layout unificato delle schede in Vista miniature e dimensioni equilibrate delle icone: Standardizzata la geometria delle schede per tutti i tipi di file e stati di anteprima in Vista miniature, bilanciando le proporzioni di cartelle, file semantici e miniature delle immagini per una navigazione a griglia più pulita e coerente
+
+## 4.0.3 (29-12-2026)
+
+- Correzioni per test di connessione SMB, accesso alle sottocartelle e timeout: Corretto "Verifica connessione" SMB affinché venga eseguito in modo affidabile e riporti sempre un risultato chiaro (Fixes #463, #465); abilitata l'apertura di sottocartelle e file sulle condivisioni SMB montate (Fixes #464, #466); rispettata la configurazione del timeout salvata durante la connessione alle condivisioni SMB (#467)
+- Allineamento dei pulsanti e spaziatura del feedback nel Gestore connessioni: Allineati i pulsanti di azione inferiori nella finestra Gestore connessioni ed evitata la sovrapposizione dei messaggi di stato sui controlli
+
 ## 4.0.2 (28-12-2026)
 
 - Correzione dell'ordine di sovrapposizione di fogli macOS e dialoghi di conflitto: Impedito che i fogli macOS, gli avvisi di conflitto file e i dialoghi di conferma si aprano dietro ai dialoghi modali attivi, così che le richieste all'utente compaiano sempre chiaramente in primo piano

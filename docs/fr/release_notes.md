@@ -1,5 +1,21 @@
 # Notes de version
 
+## 4.2.0 (31/12/2026)
+
+- Refonte du panneau de fichiers pour le thème Stylish : Introduction des jetons de palette Stylish, statistiques résumées mises en cache, regroupement de lignes, superposition du curseur, barres de taille proportionnelles, cadre d'onglet-carte fusionné, puce de lecteur de navigation et pied de page compact affichant en temps réel les détails de l'élément sous le curseur (Epic #468, #475), avec correctifs de redessin en direct, de marges d'infobulles et d'espacement d'onglets
+- Système de design des dialogues Stylish et mise à niveau des outils système : Unification de l'habillage des boîtes de dialogue Stylish et refonte des dialogues de recherche, connexion réseau, options, opérations sur fichiers (MultiRename, Copie, Archive, Propriétés, SyncDirs), panneaux d'outils système, étiquettes HUD de la barre d'état et boîtes de dialogue utilitaires, tout en réduisant le nombre de couleurs codées en dur
+- Correctifs de Connexion rapide et VFS/SFTP/FTPS : Fin des redemandes de mot de passe saisi dans Connexion rapide (#477) ou lorsqu'une clé SSH utilisable est fournie (#479) ; garantie que les connexions non enregistrées utilisent les options de Connexion rapide (#481), que les connexions enregistrées ouvertes utilisent leurs options actuelles (#483) et que les derniers mots de passe et clés SSH enregistrés sont pris en compte (#480) ; vérification des certificats FTPS pour les archives sans réutiliser de connexions incompatibles (#478) et analyse correcte de `::` dans les noms et hôtes IPv6 (#482)
+- Stabilité des tests `atbsys` sous Linux : Correction des faux échecs « probe descendant still alive » sous Linux (#476)
+
+## 4.1.0 (29/12/2026)
+
+- Disposition unifiée des cartes en vue Miniatures et tailles d'icônes équilibrées : Standardisation de la géométrie des cartes pour tous les types de fichiers et états d'aperçu en vue Miniatures tout en équilibrant les proportions des dossiers, fichiers sémantiques et vignettes d'images pour une navigation en grille plus nette et plus cohérente
+
+## 4.0.3 (29/12/2026)
+
+- Correctifs du test de connexion SMB, de l'accès aux sous-dossiers et du délai d'expiration : Correction de « Tester la connexion » SMB afin qu'il s'exécute de manière fiable et retourne toujours un résultat clair (Fixes #463, #465) ; ouverture rendue possible des sous-dossiers et fichiers sur les partages SMB montés (Fixes #464, #466) ; prise en compte du délai d'expiration enregistré lors de la connexion aux partages SMB (#467)
+- Alignement des boutons et espacement des retours dans le Gestionnaire de connexions : Alignement des boutons d'action inférieurs dans le Gestionnaire de connexions et suppression du chevauchement entre les messages d'état et les contrôles
+
 ## 4.0.2 (28/12/2026)
 
 - Correction de l'empilement des feuilles macOS et des dialogues de conflit : Empêchement de l'ouverture des feuilles macOS, des invites de conflit de fichiers et des dialogues de confirmation derrière des boîtes de dialogue modales actives afin que les invites utilisateur apparaissent toujours proprement au premier plan

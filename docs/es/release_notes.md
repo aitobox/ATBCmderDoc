@@ -1,5 +1,21 @@
 # Notas de la versión
 
+## 4.2.0 (2026-12-31)
+
+- Renovación del panel de archivos del tema Stylish: Se incorporaron tokens de paleta Stylish, estadísticas resumidas en caché del panel, agrupación de filas, capas de cursor, barras de tamaño proporcionales, un marco fusionado de pestaña-tarjeta, un chip de unidad de navegación y un pie compacto con detalles en tiempo real del elemento bajo el cursor (Epic #468, #475), junto con correcciones de repintado en vivo, márgenes de tooltips y espaciadores de pestañas
+- Sistema de diseño de diálogos Stylish y actualización de Herramientas del sistema: Se unificó la estética de los cuadros de diálogo Stylish y se rediseñaron Búsqueda, Conexión de red, Opciones, diálogos de operaciones con archivos (MultiRename, Copiar, Archivo, Propiedades, SyncDirs), paneles de Herramientas del sistema, etiquetas HUD de la barra de estado y diálogos de utilidades, reduciendo la base de colores fijos en código
+- Correcciones de Conexión rápida y VFS/SFTP/FTPS: Se dejó de volver a pedir contraseñas introducidas en Conexión rápida (#477) o cuando se proporciona una clave SSH válida (#479); se aseguró que las conexiones no guardadas usen las opciones de Conexión rápida (#481), que las conexiones guardadas abiertas empleen sus opciones actuales (#483) y que se respeten las últimas contraseñas y claves SSH guardadas (#480); se verificaron certificados FTPS para archivos comprimidos sin reutilizar conexiones incompatibles (#478) y se analizó correctamente `::` en nombres y hosts IPv6 (#482)
+- Estabilidad de pruebas `atbsys` en Linux: Se corrigieron falsos fallos «probe descendant still alive» en Linux (#476)
+
+## 4.1.0 (2026-12-29)
+
+- Diseño unificado de tarjetas en Vista de miniaturas y tamaños de icono equilibrados: Se estandarizó la geometría de las tarjetas en todos los tipos de archivo y estados de vista previa en la Vista de miniaturas, equilibrando las proporciones de carpetas, archivos semánticos y miniaturas de imágenes para una navegación en cuadrícula más limpia y coherente
+
+## 4.0.3 (2026-12-29)
+
+- Correcciones de prueba de conexión SMB, acceso a subcarpetas y tiempo de espera: Se corrigió «Probar conexión» de SMB para que se ejecute de forma fiable y siempre muestre un resultado claro (Fixes #463, #465); se habilitó la apertura de subcarpetas y archivos en recursos compartidos SMB montados (Fixes #464, #466); se respetó la configuración guardada de tiempo de espera al conectar a recursos SMB (#467)
+- Alineación de botones y espaciado de mensajes en el Gestor de conexiones: Se alinearon los botones de acción inferiores en el diálogo del Gestor de conexiones y se evitó que los mensajes de estado se superpongan a los controles
+
 ## 4.0.2 (2026-12-28)
 
 - Corrección de apilamiento de hojas de macOS y diálogos de conflicto: Se evitó que las hojas de macOS, los avisos de conflicto de archivos y los diálogos de confirmación se abran detrás de cuadros de diálogo modales activos para que las solicitudes al usuario aparezcan siempre limpiamente en primer plano

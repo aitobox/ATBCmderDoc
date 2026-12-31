@@ -1,5 +1,21 @@
 # Notas de versão
 
+## 4.2.0 (31/12/2026)
+
+- Reformulação do painel de arquivos do tema Stylish: Introduzidos tokens de paleta Stylish, estatísticas resumidas em cache do painel, agrupamento de linhas, camadas de cursor, barras proporcionais de tamanho, moldura fundida de aba-cartão, chip de unidade de navegação e rodapé compacto exibindo em tempo real os detalhes do item sob o cursor (Epic #468, #475), com correções de redesenho ao vivo, margem interna de tooltips e espaçadores de abas
+- Sistema de design de diálogos Stylish e atualização das Ferramentas do Sistema: Unificada a aparência dos diálogos Stylish e redesenhados Busca, Conexão de Rede, Opções, diálogos de operações de arquivos (MultiRename, Copiar, Arquivo, Propriedades, SyncDirs), painéis de Ferramentas do Sistema, tags HUD na barra de status e diálogos utilitários, reduzindo a base de cores fixas no código
+- Correções de Conexão Rápida e VFS/SFTP/FTPS: Eliminada a nova solicitação de senhas digitadas na Conexão Rápida (#477) ou quando uma chave SSH utilizável é fornecida (#479); garantido que conexões não salvas usem opções da Conexão Rápida (#481), que conexões salvas abertas utilizem suas opções atuais (#483) e que as senhas e chaves SSH salvas mais recentes sejam respeitadas (#480); verificados certificados FTPS para arquivos compactados sem reutilizar conexões incompatíveis (#478) e corrigida a análise de `::` em nomes e hosts IPv6 (#482)
+- Estabilidade de testes `atbsys` no Linux: Corrigidas falhas falsas de "probe descendant still alive" no Linux (#476)
+
+## 4.1.0 (29/12/2026)
+
+- Layout unificado de cartões na Visualização em Miniaturas e tamanhos de ícones equilibrados: Padronizada a geometria dos cartões para todos os tipos de arquivo e estados de pré-visualização na Visualização em Miniaturas, equilibrando as proporções de pastas, arquivos semânticos e miniaturas de imagem para uma navegação em grade mais limpa e coesa
+
+## 4.0.3 (29/12/2026)
+
+- Correções de teste de conexão SMB, acesso a subpastas e tempo limite: Corrigido o "Testar Conexão" SMB para executar de forma confiável e sempre relatar um resultado claro (Fixes #463, #465); habilitada a abertura de subpastas e arquivos em compartilhamentos SMB montados (Fixes #464, #466); respeitada a configuração salva de tempo limite ao conectar a compartilhamentos SMB (#467)
+- Alinhamento de botões e espaçamento de feedback no Gerenciador de Conexões: Alinhados os botões de ação inferiores no diálogo do Gerenciador de Conexões e evitada a sobreposição de mensagens de status sobre os controles
+
 ## 4.0.2 (28/12/2026)
 
 - Correção de empilhamento de folhas macOS e diálogos de conflito: Impedido que folhas do macOS, avisos de conflito de arquivos e diálogos de confirmação abram atrás de diálogos modais ativos, garantindo que as solicitações ao usuário sempre apareçam claramente em primeiro plano

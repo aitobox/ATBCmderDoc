@@ -1,5 +1,21 @@
 # Release Notes
 
+## 4.2.0 (2026-12-31)
+
+- Stylish Theme File Panel Overhaul: Introduced Stylish palette tokens, cached panel summary stats, row grouping, cursor layering, proportional size bars, a fused tab-card frame, a navigation drive chip, and a compact footer showing real-time cursor item details (Epic #468, #475), with live repaint, tooltip inset, and tab spacer fixes
+- Stylish Dialog Design System & System Tools Upgrade: Unified Stylish dialog chrome and redesigned Search, Network Connection, Options, file-ops dialogs (MultiRename, Copy, Archive, Properties, SyncDirs), System Tools panels, status bar HUD tags, and utility dialogs while shrinking the hard-coded color baseline
+- Quick Connect & VFS/SFTP/FTPS Connection Fixes: Stopped re-prompting for passwords typed in Quick Connect (#477) or when a usable SSH key is provided (#479); ensured unsaved connections use Quick Connect options (#481), opened saved connections use their current options (#483), and latest saved passwords/SSH keys are honored (#480); verified FTPS certificates for archives without reusing mismatched connections (#478) and parsed `::` properly in names and IPv6 hosts (#482)
+- Linux `atbsys` Test Stability: Fixed false "probe descendant still alive" failures on Linux (#476)
+
+## 4.1.0 (2026-12-29)
+
+- Unified Thumbnail View Card Layout & Balanced Icon Sizes: Standardized card geometry across all file types and preview states in Thumbnail View while balancing folder, semantic file, and image thumbnail proportions for a cleaner, more cohesive grid browsing experience
+
+## 4.0.3 (2026-12-29)
+
+- SMB Share Connection Test, Subfolder Access & Timeout Fixes: Fixed SMB "Test Connection" so it executes reliably and always reports a clear result (Fixes #463, #465); enabled opening subfolders and files on mounted SMB shares (Fixes #464, #466); honored the saved timeout configuration when connecting to SMB shares (#467)
+- Connection Manager Button Alignment & Feedback Spacing: Aligned the bottom action buttons in the Connection Manager dialog and prevented status feedback messages from overlapping controls
+
 ## 4.0.2 (2026-12-28)
 
 - macOS Sheet & Conflict Dialog Stacking Fix: Prevented macOS sheets, file conflict prompts, and confirmation dialogs from opening behind active modal dialogs so user prompts always surface cleanly in front
