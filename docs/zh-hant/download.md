@@ -12,6 +12,10 @@
 > - **Mac App Store 商店版**：自 **3.2.0 版本**起預設僅發佈 **Apple Silicon (`arm64`)** 版本，最低系統要求 **macOS 13.0 (Ventura) 及更高版本**（支援 macOS 13 Ventura、macOS 14 Sonoma、macOS 15 Sequoia 及更新系統）。  
 > - **獨立 DMG 安裝包**：按晶片架構拆分為獨立的 **`arm64` DMG**（Apple Silicon）與 **`x86_64` DMG**（Intel）安裝包，均支援 **macOS 12.0 (Monterey) 及更高版本**。
 
+> [!TIP]
+> **90 天全功能免費試用（非訂閱）**  
+> Mac App Store 商店版與獨立 DMG 安裝包均提供 **90 天全功能免費試用**，下載後無需立即付款、不自動扣費；滿意後再透過一次性買斷取得永久授權。
+
 | 您的 Mac 配置 | 推薦安裝方式 | 最低系統要求 |
 | :--- | :--- | :--- |
 | **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 13.0 及以上 | **Mac App Store 商店版**（首選）或 `macos-arm64` DMG | macOS 13.0（商店版）/ macOS 12.0（DMG） |

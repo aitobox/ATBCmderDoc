@@ -12,6 +12,10 @@ ATBCmder にご興味をお持ちいただきありがとうございます。AT
 > - **Mac App Store 版**：**v3.2.0** 以降、デフォルトで **Apple Silicon (`arm64`)** 専用となり、最低システム要件は **macOS 13.0 (Ventura) 以降**（macOS 14 Sonoma、macOS 15 Sequoia などに対応）となります。  
 > - **スタンドアロン DMG インストーラー**：チップ別に独立した **`arm64` DMG**（Apple Silicon）と **`x86_64` DMG**（Intel）パッケージを提供しており、どちらも **macOS 12.0 (Monterey) 以降**に対応しています。
 
+> [!TIP]
+> **90 日間フル機能無料試用（サブスクリプション不要）**  
+> Mac App Store 版およびスタンドアロン DMG インストーラーのいずれも、**90 日間のフル機能無料試用**が含まれています。ダウンロード時の事前決済や自動課金はなく、気に入った場合のみ買い切りで永久ライセンスをご購入いただけます。
+
 | ご利用の Mac 環境 | 推奨インストール方法 | 最低システム要件 |
 | :--- | :--- | :--- |
 | **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 13.0 以降 | **Mac App Store 版**（推奨）または `macos-arm64` DMG | macOS 13.0（App Store）/ macOS 12.0（DMG） |

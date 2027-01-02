@@ -12,6 +12,10 @@ Merci de votre intérêt pour ATBCmder ! ATBCmder est disponible nativement pou
 > - **Édition Mac App Store** : À partir de la **version 3.2.0**, la version Mac App Store est publiée exclusivement pour **Apple Silicon (`arm64`)** et nécessite **macOS 13.0 (Ventura) ou version ultérieure** (y compris macOS 14 Sonoma et macOS 15 Sequoia).  
 > - **Programmes d'installation DMG autonomes** : Proposés sous forme de paquets natifs distincts **`arm64` DMG** (Apple Silicon) et **`x86_64` DMG** (Intel), tous deux compatibles avec **macOS 12.0 (Monterey) ou version ultérieure**.
 
+> [!TIP]
+> **Essai gratuit complet de 90 jours (sans abonnement)**  
+> L'édition Mac App Store comme les installateurs DMG autonomes incluent un **essai gratuit de 90 jours avec toutes les fonctionnalités**, sans paiement immédiat ni prélèvement automatique : vous n'achetez une licence perpétuelle en une seule fois que si l'application vous convient.
+
 | Configuration de votre Mac | Option recommandée | Système minimal requis |
 | :--- | :--- | :--- |
 | **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 13.0 ou ultérieur | **Mac App Store** (recommandé) ou `macos-arm64` DMG | macOS 13.0 (App Store) / macOS 12.0 (DMG) |

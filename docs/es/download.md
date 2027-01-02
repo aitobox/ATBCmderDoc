@@ -12,6 +12,10 @@
 > - **Edición de Mac App Store**: A partir de la **versión 3.2.0**, la versión de Mac App Store se publica exclusivamente para **Apple Silicon (`arm64`)** y requiere **macOS 13.0 (Ventura) o posterior** (incluidos macOS 14 Sonoma y macOS 15 Sequoia).  
 > - **Instaladores DMG independientes**: Se distribuyen como paquetes nativos separados **`arm64` DMG** (Apple Silicon) y **`x86_64` DMG** (Intel), ambos compatibles con **macOS 12.0 (Monterey) o posterior**.
 
+> [!TIP]
+> **Prueba gratuita completa de 90 días (sin suscripción)**  
+> Tanto la edición de Mac App Store como los instaladores DMG independientes incluyen una **prueba gratuita de 90 días con todas las funciones**, sin pago inicial ni cobros recurrentes: solo realiza un pago único por la licencia perpetua si decide quedarse con ella.
+
 | Configuración de su Mac | Opción recomendada | Sistema mínimo requerido |
 | :--- | :--- | :--- |
 | **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 13.0 o posterior | **Mac App Store** (recomendada) o `macos-arm64` DMG | macOS 13.0 (App Store) / macOS 12.0 (DMG) |

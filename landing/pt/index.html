@@ -218,8 +218,8 @@
 
         /* Hero */
         .hero {
-            padding-top: 8rem;
-            padding-bottom: 5rem;
+            padding-top: 6.75rem;
+            padding-bottom: 4.5rem;
             text-align: center;
         }
 
@@ -231,12 +231,12 @@
             border-radius: 2rem;
             font-size: 0.875rem;
             font-weight: 600;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1.15rem;
         }
 
-        .hero p { margin-bottom: 2rem; }
+        .hero p { margin-bottom: 1.5rem; }
 
-        .hero-actions { display: flex; justify-content: center; gap: 1rem; margin-bottom: 4rem; }
+        .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; align-items: center; gap: 1rem; margin-bottom: 1.15rem; }
         .btn-primary {
             background-color: var(--accent-blue);
             color: white;
@@ -245,6 +245,10 @@
             text-decoration: none;
             font-weight: 600;
             font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
             transition: background-color 0.2s;
         }
         .btn-primary:hover { background-color: var(--accent-blue-hover); }
@@ -257,9 +261,53 @@
             text-decoration: none;
             font-weight: 600;
             font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
             transition: border-color 0.2s;
         }
         .btn-secondary:hover { border-color: var(--text-primary); }
+
+        .hero-trust-strip {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.25rem;
+            max-width: 960px;
+            margin: 0 auto 1rem auto;
+            list-style: none;
+            padding: 0;
+        }
+        .hero-trust-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+        .hero-trust-icon {
+            width: 16px;
+            height: 16px;
+            color: #10b981;
+            flex-shrink: 0;
+        }
+        .hero-quickstart {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            max-width: 860px;
+            margin: 0 auto 1.75rem auto;
+            padding: 0.6rem 1.15rem;
+            border-radius: 12px;
+            background: rgba(0, 113, 227, 0.06);
+            border: 1px solid rgba(0, 113, 227, 0.16);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: var(--text-primary);
+        }
 
         /* macOS Window */
         .mac-window {
@@ -698,6 +746,13 @@
             .lang-menu { background: rgba(30, 41, 59, 0.96); border-color: rgba(255,255,255,0.1); }
             .lang-item:hover { background: #334155; }
             .btn-secondary { background: transparent; color: white; border-color: #475569; }
+            .hero-trust-item { color: #cbd5e1; }
+            .hero-trust-icon { color: #34d399; }
+            .hero-quickstart {
+                background: rgba(96, 165, 250, 0.12);
+                border-color: rgba(96, 165, 250, 0.25);
+                color: #e2e8f0;
+            }
             .btn-app-store { background-color: var(--text-primary); color: #0f172a; }
             .btn-app-store:hover { background-color: #e2e8f0; }
             .btn-download { background-color: var(--accent-blue); color: white; }
@@ -833,6 +888,14 @@
             }
         }
         @media (max-width: 768px) {
+            .hero { padding-top: 5.75rem; }
+            .hero-trust-strip { gap: 0.45rem 0.9rem; }
+            .hero-quickstart {
+                text-align: left;
+                align-items: flex-start;
+                font-size: 0.85rem;
+                padding: 0.6rem 0.9rem;
+            }
             .who-grid {
                 grid-template-columns: 1fr;
                 gap: 1rem;
@@ -956,15 +1019,35 @@
         <p>Diga adeus às janelas dispersas do Finder e ao arrastar interminável do mouse. Combinando o fluxo de trabalho clássico do Commander totalmente pelo teclado com o design moderno Retina do macOS, orquestre dezenas de milhares de arquivos, leia mais de 30 formatos instantaneamente e sincronize entre servidores remotos—tudo sem sair do teclado.</p>
         
         <div class="hero-actions">
-            <a href="https://apps.apple.com/app/atbcmder/id6792398333" target="_blank" rel="noopener noreferrer" class="btn-primary">Baixar na Mac App Store</a>
-            <a href="/guide/pt/" class="btn-secondary">Guia do Usuário</a>
-            <a href="#dual-panel" class="btn-secondary">Explore 5 Fluxos de Trabalho Principais ↓</a>
+            <a href="https://apps.apple.com/app/atbcmder/id6792398333" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.32c.64-.78 1.08-1.85.96-2.92-.93.04-2.06.62-2.73 1.4-.59.69-1.11 1.78-.97 2.84 1.05.08 2.1-.54 2.74-1.32z"/></svg>
+                <span>Teste grátis por 90 dias (Mac App Store)</span>
+            </a>
+            <a href="/guide/pt/download/" class="btn-secondary">DMG para macOS (teste 90 dias) e Linux grátis</a>
         </div>
 
-        <div class="hotspot-container">
-            <span class="badge-hotspot">⚡ 100% Controlado pelo Teclado · Sem Tirar as Mãos da Posição Base</span>
-            <span class="badge-hotspot">📁 Mais de 30 formatos com visualização instantânea em menos de 100ms</span>
-            <span class="badge-hotspot">🌐 Conexões Diretas NAS & Servidor Remoto</span>
+        <ul class="hero-trust-strip" aria-label="Trial and privacy highlights">
+            <li class="hero-trust-item">
+                <svg class="hero-trust-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Teste gratuito completo de 90 dias · Sem pagamento imediato</span>
+            </li>
+            <li class="hero-trust-item">
+                <svg class="hero-trust-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Compra única de R$ 49,90, sem assinatura</span>
+            </li>
+            <li class="hero-trust-item">
+                <svg class="hero-trust-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Zero telemetria · 100% local</span>
+            </li>
+            <li class="hero-trust-item">
+                <svg class="hero-trust-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Linux Beta gratuito</span>
+            </li>
+        </ul>
+
+        <div class="hero-quickstart">
+            <span aria-hidden="true">💡</span>
+            <span>Experimente em 30 segundos após instalar: pressione Tab para alternar painéis e F3 para visualizar 30+ formatos — inclui tutorial interativo de 32 passos.</span>
         </div>
 
         <div class="mac-window mac-window--hero-video">

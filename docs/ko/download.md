@@ -12,6 +12,10 @@ ATBCmder에 관심을 가져주셔서 감사합니다! ATBCmder는 **macOS**(`ar
 > - **Mac App Store 버전**: **v3.2.0**부터 Mac App Store 배포판은 기본적으로 **Apple Silicon(`arm64`)** 전용으로 제공되며 최소 **macOS 13.0(Ventura) 이상**(macOS 14 Sonoma 및 macOS 15 Sequoia 포함)이 필요합니다.  
 > - **독립형 DMG 설치 프로그램**: 칩 아키텍처별로 분리된 **`arm64` DMG**(Apple Silicon) 및 **`x86_64` DMG**(Intel) 패키지로 제공되며 두 패키지 모두 **macOS 12.0(Monterey) 이상**을 지원합니다.
 
+> [!TIP]
+> **90일 전체 기능 무료 체험 (구독 없음)**  
+> Mac App Store 버전과 독립 실행형 DMG 설치 파일 모두 **90일 전체 기능 무료 체험**을 제공합니다. 다운로드 시 선결제나 자동 결제가 없으며, 마음에 드실 때 일회성 구매로 영구 라이선스를 이용하실 수 있습니다.
+
 | 사용자의 Mac 구성 | 권장 설치 방식 | 최소 시스템 요구 사항 |
 | :--- | :--- | :--- |
 | **Apple Silicon (M1 / M2 / M3 / M4)** + macOS 13.0 이상 | **Mac App Store**(권장) 또는 `macos-arm64` DMG | macOS 13.0 (App Store) / macOS 12.0 (DMG) |
